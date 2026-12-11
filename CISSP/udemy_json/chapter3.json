@@ -1,0 +1,1657 @@
+[
+ {
+  "id": "chapter3-Q1",
+  "question": "Matthew is the security administrator for a consulting firm and must enforce access controls that restrict users' access based upon their previous activity. For example, once a consultant accesses data belonging to Acme Cola, a consulting client, they may no longer access data belonging to any of Acme's competitors. What security model best fits Matthew's needs?",
+  "answers": [
+   "Clark-Wilson",
+   "Biba",
+   "Bell-LaPadula",
+   "Brewer-Nash"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The Brewer-Nash model allows access controls to change dynamically based upon a user’s actions. It is often used in environments like Matthew’s to implement a “Chinese wall” between data belonging to different clients.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q2",
+  "question": "Referring to the figure shown here, what is the earliest stage of a fire where it is possible to use detection technology to identify it? (The figure shows a temperature/time curve with four labeled stages: Stage 1: Incipient, Stage 2: Smoke, Stage 3: Flame, Stage 4: Heat.)",
+  "answers": [
+   "Incipient",
+   "Smoke",
+   "Flame",
+   "Heat"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Fires may be detected as early as the incipient stage. During this stage, air ionization takes place, and specialized incipient fire detection systems can identify these changes to provide early warning of a fire.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q3",
+  "question": "Ralph is designing a physical security infrastructure for a new computing facility that will remain largely unstaffed. He plans to implement motion detectors in the facility but would also like to include a secondary verification control for physical presence. Which one of the following would best meet his needs?",
+  "answers": [
+   "CCTV",
+   "IPS",
+   "Turnstiles",
+   "Faraday cages"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Closed-circuit television (CCTV) systems act as a secondary verification mechanism for physical presence because they allow security officials to view the interior of the facility when a motion alarm sounds to determine the current occupants and their activities.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q4",
+  "question": "Harry would like to retrieve a lost encryption key from a database that uses m of n control, with m = 4 and n = 8. What is the minimum number of escrow agents required to retrieve the key?",
+  "answers": [
+   "2",
+   "4",
+   "8",
+   "12"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In an m of n control system, at least m of n possible escrow agents must collaborate to retrieve an encryption key from the escrow database.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q5",
+  "question": "Fran's company is considering purchasing a web-based email service from a vendor and eliminating its own email server environment as a cost-saving measure. What type of cloud computing environment is Fran's company considering?",
+  "answers": [
+   "SaaS",
+   "IaaS",
+   "CaaS",
+   "PaaS"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "This is an example of a vendor offering a fully functional application as a web-based service. Therefore, it fits under the definition of software as a service (SaaS). In infrastructure as a service (IaaS), compute as a service (CaaS), and platform as a service (PaaS) approaches, the customer provides their own software. In this example, the vendor is providing the email software, so none of those choices is appropriate.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q6",
+  "question": "Bob is a security administrator with the federal government and wishes to choose a digital signature approach that is an approved part of the federal Digital Signature Standard under FIPS 186-4. Which one of the following encryption algorithms is not an acceptable choice for use in digital signatures?",
+  "answers": [
+   "DSA",
+   "HAVAL",
+   "RSA",
+   "ECDSA"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The Digital Signature Standard approves three encryption algorithms for use in digital signatures: the Digital Signature Algorithm (DSA); the Rivest, Shamir, Adleman (RSA) algorithm; and the Elliptic Curve DSA (ECDSA) algorithm. HAVAL is a hash function, not an encryption algorithm. While hash functions are used as part of the digital signature process, they do not provide encryption.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q7",
+  "question": "Harry would like to access a document owned by Sally and stored on a file server. Applying the subject/object model to this scenario, who or what is the subject of the resource request?",
+  "answers": [
+   "Harry",
+   "Sally",
+   "Server",
+   "Document"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In the subject/object model of access control, the user or process making the request for a resource is the subject of that request. In this example, Harry is requesting resource access and is, therefore, the subject.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q8",
+  "question": "Michael is responsible for forensic investigations and is investigating a medium-severity security incident that involved the defacement of a corporate website. The web server in question ran on a virtualization platform, and the marketing team would like to get the website up and running as quickly as possible. What would be the most reasonable next step for Michael to take?",
+  "answers": [
+   "Keep the website offline until the investigation is complete.",
+   "Take the virtualization platform offline as evidence.",
+   "Take a snapshot of the compromised system and use that for the investigation.",
+   "Ignore the incident and focus on quickly restoring the website."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Michael should conduct his investigation, but there is a pressing business need to bring the website back online. The most reasonable course of action would be to take a snapshot of the compromised system and use the snapshot for the investigation, restoring the website to operation as quickly as possible while using the results of the investigation to improve the security of the site.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q9",
+  "question": "Helen is a software engineer and is developing code that she would like to restrict to running within an isolated sandbox for security purposes. What software development technique is Helen using?",
+  "answers": [
+   "Bounds",
+   "Input validation",
+   "Confinement",
+   "TCB"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The use of a sandbox is an example of confinement, where the system restricts the access of a particular process to limit its ability to affect other processes running on the same system.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q10",
+  "question": "What concept describes the degree of confidence that an organization has that its controls satisfy security requirements?",
+  "answers": [
+   "Trust",
+   "Credentialing",
+   "Verification",
+   "Assurance"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Assurance is the degree of confidence that an organization has that its security controls are correctly implemented. It must be continually monitored and reverified.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q11",
+  "question": "What type of security vulnerability are developers most likely to introduce into code when they seek to facilitate their own access, for testing purposes, to software they developed?",
+  "answers": [
+   "Maintenance hook",
+   "Cross-site scripting",
+   "SQL injection",
+   "Buffer overflow"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Maintenance hooks, otherwise known as backdoors, provide developers with easy access to a system, bypassing normal security controls. If not removed prior to finalizing code, they pose a significant security vulnerability if an attacker discovers the maintenance hook.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q12",
+  "question": "In the figure shown here, Sally is blocked from reading the file due to the Biba integrity model. Sally has a Secret security clearance, and the file has a Confidential classification. What principle of the Biba model is being enforced? (The figure shows Sally issuing a read request to a Data File, with the request blocked.)",
+  "answers": [
+   "Simple Security Property",
+   "Simple Integrity Property",
+   "*-Security Property",
+   "*-Integrity Property"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The Simple Integrity Property states that an individual may not read a file classified at a lower security level than the individual’s security clearance.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q13",
+  "question": "Tom is responsible for maintaining the security of systems used to control industrial processes located within a power plant. What term is used to describe these systems?",
+  "answers": [
+   "POWER",
+   "SCADA",
+   "HAVAL",
+   "COBOL"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Supervisory control and data acquisition (SCADA) systems are used to control and gather data from industrial processes. They are commonly found in power plants and other industrial environments.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q14",
+  "question": "Sonia recently removed an encrypted hard drive from a laptop and moved it to a new device because of a hardware failure. She is having difficulty accessing encrypted content on the drive despite the fact that she knows the user's password. What hardware security feature is likely causing this problem?",
+  "answers": [
+   "TCB",
+   "TPM",
+   "NIACAP",
+   "RSA"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The Trusted Platform Module (TPM) is a hardware security technique that stores an encryption key on a chip on the motherboard and prevents someone from accessing an encrypted drive by installing it in another computer.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q15",
+  "question": "Chris wants to verify that a software package that he downloaded matches the original version. What hashing tool should he use if he believes that technically sophisticated attackers may have replaced the software package with a version containing a backdoor?",
+  "answers": [
+   "MD5",
+   "3DES",
+   "SHA1",
+   "SHA 256"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Intentional collisions have been created with MD5, and a real-world collision attack against SHA 1 was announced in early 2017. 3DES is not a hashing tool, leaving SHA 256 (sometimes called SHA 2) as the only real choice that Chris has in this list.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q16",
+  "question": "Alice and Bob would like to use an asymmetric cryptosystem to communicate with each other. They are located in different parts of the country but have exchanged encryption keys by using digital certificates signed by a mutually trusted certificate authority.\n\nIf Alice wishes to send Bob an encrypted message, what key does she use to encrypt the message?",
+  "answers": [
+   "Alice's public key",
+   "Alice's private key",
+   "Bob's public key",
+   "Bob's private key"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "In an asymmetric cryptosystem, the sender of a message always encrypts the message using the recipient’s public key.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q17",
+  "question": "Alice and Bob would like to use an asymmetric cryptosystem to communicate with each other. They are located in different parts of the country but have exchanged encryption keys by using digital certificates signed by a mutually trusted certificate authority.\n\nWhen Bob receives the encrypted message from Alice, what key does he use to decrypt the message?",
+  "answers": [
+   "Alice's public key",
+   "Alice's private key",
+   "Bob's public key",
+   "Bob's private key"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "When Bob receives the message, he uses his own private key to decrypt it. Since he is the only one with his private key, he is the only one who should be able to decrypt it, thus preserving confidentiality.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q18",
+  "question": "Alice and Bob would like to use an asymmetric cryptosystem to communicate with each other. They are located in different parts of the country but have exchanged encryption keys by using digital certificates signed by a mutually trusted certificate authority.\n\nWhich one of the following keys would Bob not possess in this scenario?",
+  "answers": [
+   "Alice's public key",
+   "Alice's private key",
+   "Bob's public key",
+   "Bob's private key"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Each user retains their private key as secret information. In this scenario, Bob would only have access to his own private key and would not have access to the private key of Alice or any other user.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q19",
+  "question": "Alice and Bob would like to use an asymmetric cryptosystem to communicate with each other. They are located in different parts of the country but have exchanged encryption keys by using digital certificates signed by a mutually trusted certificate authority.\n\nAlice would also like to digitally sign the message that she sends to Bob. What key should she use to create the digital signature?",
+  "answers": [
+   "Alice's public key",
+   "Alice's private key",
+   "Bob's public key",
+   "Bob's private key"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Alice creates the digital signature using her own private key. Then Bob, or any other user, can verify the digital signature using Alice’s public key.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q20",
+  "question": "What name is given to the random value added to a password in an attempt to defeat rainbow table attacks?",
+  "answers": [
+   "Hash",
+   "Salt",
+   "Extender",
+   "Rebar"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The salt is a random value added to a password before it is hashed by the operating system. The salt is then stored in a password file with the hashed password. This increases the complexity of cryptanalytic attacks by negating the usefulness of attacks that use precomputed hash values, such as rainbow tables.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q21",
+  "question": "Which one of the following is not an attribute of a hashing algorithm?",
+  "answers": [
+   "They require a cryptographic key.",
+   "They are irreversible.",
+   "It is very difficult to find two messages with the same hash value.",
+   "They take variable-length input."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Hash functions do not include any element of secrecy and, therefore, do not require a cryptographic key.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q22",
+  "question": "What type of fire suppression system fills with water when the initial stages of a fire are detected and then requires a sprinkler head heat activation before dispensing water?",
+  "answers": [
+   "Wet pipe",
+   "Dry pipe",
+   "Deluge",
+   "Preaction"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A preaction fire suppression system activates in two steps. The pipes fill with water once the early signs of a fire are detected. The system does not dispense water until heat sensors on the sprinkler heads trigger the second phase.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q23",
+  "question": "Susan would like to configure IPsec in a manner that provides confidentiality for the content of packets. What component of IPsec provides this capability?",
+  "answers": [
+   "AH",
+   "ESP",
+   "IKE",
+   "ISAKMP"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The Encapsulating Security Payload (ESP) protocol provides confidentiality and integrity for packet contents. It encrypts packet payloads and provides limited authentication and protection against replay attacks.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q24",
+  "question": "Which one of the following cryptographic goals protects against the risks posed when a device is lost or stolen?",
+  "answers": [
+   "Nonrepudiation",
+   "Authentication",
+   "Integrity",
+   "Confidentiality"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The greatest risk when a device is lost or stolen is that sensitive data contained on the device will fall into the wrong hands. Confidentiality protects against this risk.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q25",
+  "question": "What logical operation is described by the truth table shown here? (Input 1, Input 2 → Output: 0,0→0; 0,1→1; 1,0→1; 1,1→0)",
+  "answers": [
+   "OR",
+   "AND",
+   "XOR",
+   "NOR"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The exclusive or (XOR) operation is true when one and only one of the input values is true.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q26",
+  "question": "How many bits of keying material does the Data Encryption Standard use for encrypting information?",
+  "answers": [
+   "56 bits",
+   "64 bits",
+   "128 bits",
+   "256 bits"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "DES uses a 64-bit encryption key, but only 56 of those bits are actually used as keying material in the encryption operation. The remaining 8 bits are used to detect tampering or corruption of the key.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q28",
+  "question": "Florian and Tobias would like to begin communicating using a symmetric cryptosystem, but they have no prearranged secret and are not able to meet in person to exchange keys. What algorithm can they use to securely exchange the secret key?",
+  "answers": [
+   "IDEA",
+   "Diffie-Hellman",
+   "RSA",
+   "MD5"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The Diffie-Hellman algorithm allows for the secure exchange of symmetric encryption keys over a public network.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q29",
+  "question": "Under the Common Criteria, what element describes the security requirements for a product?",
+  "answers": [
+   "TCSEC",
+   "ITSEC",
+   "PP",
+   "ST"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Protection Profiles (PPs) specify the security requirements and protections that must be in place for a product to be accepted under the Common Criteria.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q30",
+  "question": "Which one of the following is not one of the basic requirements for a cryptographic hash function?",
+  "answers": [
+   "The function must work on fixed-length input.",
+   "The function must be relatively easy to compute for any input.",
+   "The function must be one way.",
+   "The function must be collision free."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Hash functions must be able to work on any variable-length input and produce a fixed-length output from that input, regardless of the length of the input.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q31",
+  "question": "How many possible keys exist for a cipher that uses a key containing 5 bits?",
+  "answers": [
+   "10",
+   "16",
+   "32",
+   "64"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Binary keyspaces contain a number of keys equal to two raised to the power of the number of bits. Two to the fifth power is 32, so a 5-bit keyspace contains 32 possible keys.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q32",
+  "question": "What cryptographic principle stands behind the idea that cryptographic algorithms should be open to public inspection?",
+  "answers": [
+   "Security through obscurity",
+   "Kerckhoff's principle",
+   "Defense in depth",
+   "Heisenburg principle"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Kerckhoff’s principle says that a cryptographic system should be secure even if everything about the system, except the key, is public knowledge.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q34",
+  "question": "Which one of the following does not describe a standard physical security requirement for wiring closets?",
+  "answers": [
+   "Place only in areas monitored by security guards.",
+   "Do not store flammable items in the closet.",
+   "Use sensors on doors to log entries.",
+   "Perform regular inspections of the closet."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "While it would be ideal to have wiring closets in a location where they are monitored by security staff, this is not feasible in most environments. Wiring closets must be distributed geographically in multiple locations across each building used by an organization.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q35",
+  "question": "In the figure shown here, Sally is blocked from writing to the data file by the Biba integrity model. Sally has a Secret security clearance, and the file is classified Top Secret. What principle is preventing her from writing to the file? (The figure shows Sally issuing a write request to a Data File, with the request blocked.)",
+  "answers": [
+   "Simple Security Property",
+   "Simple Integrity Property",
+   "*-Security Property",
+   "*-Integrity Property"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The *-Integrity Property states that a subject cannot modify an object at a higher integrity level than that possessed by the subject.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q36-1",
+  "question": "Which description best matches the architecture security concept “Time of check”?",
+  "answers": [
+   "A method used to pass information over a path not normally used for communication",
+   "The exploitation of the difference between time of check and time of use",
+   "The time at which the subject checks whether an object is available",
+   "The time at which a subject can access an object",
+   "An access method known only to the developer of the system",
+   "A method that can help prevent buffer overflow attacks"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The architecture security concepts match with the descriptions as follows: 1. Time of check: C. The time at which the subject checks whether an object is available. 2. Covert channel: A. A method used to pass information over a path not normally used for communication. 3. Time of use: D. The time at which a subject can access an object. 4. Maintenance hooks: E. An access method known only to the developer of the system. 5. Parameter checking: F. A method that can help prevent buffer overflow attacks. 6. Race condition: B. The exploitation of difference between time of check and time of use.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q36-2",
+  "question": "Which description best matches the architecture security concept “Covert channel”?",
+  "answers": [
+   "A method used to pass information over a path not normally used for communication",
+   "The exploitation of the difference between time of check and time of use",
+   "The time at which the subject checks whether an object is available",
+   "The time at which a subject can access an object",
+   "An access method known only to the developer of the system",
+   "A method that can help prevent buffer overflow attacks"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The architecture security concepts match with the descriptions as follows: 1. Time of check: C. The time at which the subject checks whether an object is available. 2. Covert channel: A. A method used to pass information over a path not normally used for communication. 3. Time of use: D. The time at which a subject can access an object. 4. Maintenance hooks: E. An access method known only to the developer of the system. 5. Parameter checking: F. A method that can help prevent buffer overflow attacks. 6. Race condition: B. The exploitation of difference between time of check and time of use.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q36-3",
+  "question": "Which description best matches the architecture security concept “Time of use”?",
+  "answers": [
+   "A method used to pass information over a path not normally used for communication",
+   "The exploitation of the difference between time of check and time of use",
+   "The time at which the subject checks whether an object is available",
+   "The time at which a subject can access an object",
+   "An access method known only to the developer of the system",
+   "A method that can help prevent buffer overflow attacks"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The architecture security concepts match with the descriptions as follows: 1. Time of check: C. The time at which the subject checks whether an object is available. 2. Covert channel: A. A method used to pass information over a path not normally used for communication. 3. Time of use: D. The time at which a subject can access an object. 4. Maintenance hooks: E. An access method known only to the developer of the system. 5. Parameter checking: F. A method that can help prevent buffer overflow attacks. 6. Race condition: B. The exploitation of difference between time of check and time of use.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q36-4",
+  "question": "Which description best matches the architecture security concept “Maintenance hooks”?",
+  "answers": [
+   "A method used to pass information over a path not normally used for communication",
+   "The exploitation of the difference between time of check and time of use",
+   "The time at which the subject checks whether an object is available",
+   "The time at which a subject can access an object",
+   "An access method known only to the developer of the system",
+   "A method that can help prevent buffer overflow attacks"
+  ],
+  "correct_response": "5",
+  "correct_letters": "E",
+  "overall_explanation": "The architecture security concepts match with the descriptions as follows: 1. Time of check: C. The time at which the subject checks whether an object is available. 2. Covert channel: A. A method used to pass information over a path not normally used for communication. 3. Time of use: D. The time at which a subject can access an object. 4. Maintenance hooks: E. An access method known only to the developer of the system. 5. Parameter checking: F. A method that can help prevent buffer overflow attacks. 6. Race condition: B. The exploitation of difference between time of check and time of use.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q36-5",
+  "question": "Which description best matches the architecture security concept “Parameter checking”?",
+  "answers": [
+   "A method used to pass information over a path not normally used for communication",
+   "The exploitation of the difference between time of check and time of use",
+   "The time at which the subject checks whether an object is available",
+   "The time at which a subject can access an object",
+   "An access method known only to the developer of the system",
+   "A method that can help prevent buffer overflow attacks"
+  ],
+  "correct_response": "6",
+  "correct_letters": "F",
+  "overall_explanation": "The architecture security concepts match with the descriptions as follows: 1. Time of check: C. The time at which the subject checks whether an object is available. 2. Covert channel: A. A method used to pass information over a path not normally used for communication. 3. Time of use: D. The time at which a subject can access an object. 4. Maintenance hooks: E. An access method known only to the developer of the system. 5. Parameter checking: F. A method that can help prevent buffer overflow attacks. 6. Race condition: B. The exploitation of difference between time of check and time of use.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q36-6",
+  "question": "Which description best matches the architecture security concept “Race condition”?",
+  "answers": [
+   "A method used to pass information over a path not normally used for communication",
+   "The exploitation of the difference between time of check and time of use",
+   "The time at which the subject checks whether an object is available",
+   "The time at which a subject can access an object",
+   "An access method known only to the developer of the system",
+   "A method that can help prevent buffer overflow attacks"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The architecture security concepts match with the descriptions as follows: 1. Time of check: C. The time at which the subject checks whether an object is available. 2. Covert channel: A. A method used to pass information over a path not normally used for communication. 3. Time of use: D. The time at which a subject can access an object. 4. Maintenance hooks: E. An access method known only to the developer of the system. 5. Parameter checking: F. A method that can help prevent buffer overflow attacks. 6. Race condition: B. The exploitation of difference between time of check and time of use.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q37",
+  "question": "What is the minimum number of independent parties necessary to implement the Fair Cryptosystems approach to key escrow?",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In the Fair Cryptosystem approach to key escrow, the secret keys used in communications are divided into two or more pieces, each of which is given to an independent third party.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q38",
+  "question": "In what state does a processor's scheduler place a process when it is prepared to execute but the CPU is not currently available?",
+  "answers": [
+   "Ready",
+   "Running",
+   "Waiting",
+   "Stopped"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The Ready state is used when a process is prepared to execute but the CPU is not available. The Running state is used when a process is executing on the CPU. The Waiting state is used when a process is blocked waiting for an external event. The Stopped state is used when a process terminates.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q39",
+  "question": "Alan is reviewing a system that has been assigned the EAL1 evaluation assurance level under the Common Criteria. What is the degree of assurance that he may have about the system?",
+  "answers": [
+   "It has been functionally tested.",
+   "It has been structurally tested.",
+   "It has been formally verified, designed, and tested.",
+   "It has been methodically designed, tested, and reviewed."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "EAL1 assurance applies when the system in question has been functionally tested. It is the lowest level of assurance under the Common Criteria.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q40",
+  "question": "Which one of the following components is used to assign classifications to objects in a mandatory access control system?",
+  "answers": [
+   "Security label",
+   "Security token",
+   "Security descriptor",
+   "Security capability"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Administrators and processes may attach security labels to objects that provide information on an object’s attributes. Labels are commonly used to apply classifications in a mandatory access control system.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q41",
+  "question": "What type of software program exposes the code to anyone who wishes to inspect it?",
+  "answers": [
+   "Closed source",
+   "Open source",
+   "Fixed source",
+   "Unrestricted source"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Open-source software exposes the source code to public inspection and modification. The open-source community includes major software packages such as the Linux operating system.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q42",
+  "question": "Adam recently configured permissions on an NTFS filesystem to describe the access that different users may have to a file by listing each user individually. What did Adam create?",
+  "answers": [
+   "An access control list",
+   "An access control entry",
+   "Role-based access control",
+   "Mandatory access control"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Adam created a list of individual users that may access the file. This is an access control list, which consists of multiple access control entries. It includes the names of users, so it is not role-based, and Adam was able to modify the list, so it is not mandatory access control.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q43",
+  "question": "Betty is concerned about the use of buffer overflow attacks against a custom application developed for use in her organization. What security control would provide the strongest defense against these attacks?",
+  "answers": [
+   "Firewall",
+   "Intrusion detection system",
+   "Parameter checking",
+   "Vulnerability scanning"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Parameter checking, or input validation, is used to ensure that input provided by users to an application matches the expected parameters for the application. Developers may use parameter checking to ensure that input does not exceed the expected length, preventing a buffer overflow attack.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q44",
+  "question": "Which one of the following terms is not used to describe a privileged mode of system operation?",
+  "answers": [
+   "User mode",
+   "Kernel mode",
+   "Supervisory mode",
+   "System mode"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Kernel mode, supervisory mode, and system mode are all terms used to describe privileged modes of system operation. User mode is an unprivileged mode.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q45",
+  "question": "James is working with a Department of Defense system that is authorized to simultaneously handle information classified at the Secret and Top Secret levels. What type of system is he using?",
+  "answers": [
+   "Single state",
+   "Unclassified",
+   "Compartmented",
+   "Multistate"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Multistate systems are certified to handle data from different security classifications simultaneously by implementing protection mechanisms that segregate data appropriately.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q46",
+  "question": "Kyle is being granted access to a military computer system that uses System High mode. What is not true about Kyle's security clearance requirements?",
+  "answers": [
+   "Kyle must have a clearance for the highest level of classification processed by the system, regardless of his access.",
+   "Kyle must have access approval for all information processed by the system.",
+   "Kyle must have a valid need to know for all information processed by the system.",
+   "Kyle must have a valid security clearance."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "For systems running in System High mode, the user must have a valid security clearance for all information processed by the system, access approval for all information processed by the system, and a valid need to know for some, but not necessarily all, information processed by the system.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q47",
+  "question": "Gary intercepts a communication between two individuals and suspects that they are exchanging secret messages. The content of the communication appears to be an ordinary photograph (a beach and cruise-ship scene). What type of technique may the individuals use to hide messages inside this image?",
+  "answers": [
+   "Visual cryptography",
+   "Steganography",
+   "Cryptographic hashing",
+   "Transport layer security"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Steganography is the art of using cryptographic techniques to embed secret messages within other content. Some steganographic algorithms work by making alterations to the least significant bits of the many bits that make up image files.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q48",
+  "question": "Which one of the following terms accurately describes the Caesar cipher?",
+  "answers": [
+   "Transposition cipher",
+   "Block cipher",
+   "Shift cipher",
+   "Strong cipher"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The Caesar cipher is a shift cipher that works on a stream of text and is also a substitution cipher. It is not a block cipher or a transposition cipher. It is extremely weak as a cryptographic algorithm.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q49",
+  "question": "In the ring protection model shown here, what ring contains the operating system's kernel? (The figure shows four concentric rings labeled, from outer to inner, Ring 3, Ring 2, Ring 1, Ring 0.)",
+  "answers": [
+   "Ring 0",
+   "Ring 1",
+   "Ring 2",
+   "Ring 3"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The kernel lies within the central ring, Ring 0. Conceptually, Ring 1 contains other operating system components. Ring 2 is used for drivers and protocols. User-level programs and applications run at Ring 3. Rings 0 through 2 run in privileged mode while Ring 3 runs in user mode. It is important to note that many modern operating systems do not fully implement this model.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q50",
+  "question": "In an infrastructure as a service (IaaS) environment where a vendor supplies a customer with access to storage services, who is normally responsible for removing sensitive data from drives that are taken out of service?",
+  "answers": [
+   "Customer's security team",
+   "Customer's storage team",
+   "Customer's vendor management team",
+   "Vendor"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "In an infrastructure as a service environment, security duties follow a shared responsibility model. Since the vendor is responsible for managing the storage hardware, the vendor would retain responsibility for destroying or wiping drives as they are taken out of service. However, it is still the customer’s responsibility to validate that the vendor’s sanitization procedures meet their requirements prior to utilizing the vendor’s storage services.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q51",
+  "question": "Which one of the following is an example of a code, not a cipher?",
+  "answers": [
+   "Data Encryption Standard",
+   "\"One if by land; two if by sea\"",
+   "Shifting letters by three",
+   "Word scramble"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The major difference between a code and a cipher is that ciphers alter messages at the character or bit level, not at the word level. DES, shift ciphers, and word scrambles all work at the character or bit level and are ciphers. “One if by land; two if by sea” is a message with hidden meaning in the words and is an example of a code.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q52",
+  "question": "Which one of the following systems assurance processes provides an independent third-party evaluation of a system's controls that may be trusted by many different organizations?",
+  "answers": [
+   "Certification",
+   "Definition",
+   "Verification",
+   "Accreditation"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The verification process is similar to the certification process in that it validates security controls. Verification may go a step further by involving a third-party testing service and compiling results that may be trusted by many different organizations. Accreditation is the act of management formally accepting an evaluating system, not evaluating the system itself.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q53",
+  "question": "Process __________ ensures that any behavior will affect only the memory and resources associated with a process.",
+  "answers": [
+   "Restriction",
+   "Isolation",
+   "Limitation",
+   "Parameters"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "When a process is confined within certain access bounds, that process runs in isolation. Isolation protects the operating environment, the operating system kernel, and other processes running on the system.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q54",
+  "question": "Harold is assessing the susceptibility of his environment to hardware failures and would like to identify the expected lifetime of a piece of hardware. What measure should he use for this?",
+  "answers": [
+   "MTTR",
+   "MTTF",
+   "RTO",
+   "MTO"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The mean time to failure (MTTF) provides the average amount of time before a device of that particular specification fails.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q55",
+  "question": "What type of fire extinguisher is useful only against common combustibles?",
+  "answers": [
+   "Class A",
+   "Class B",
+   "Class C",
+   "Class D"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Class A fire extinguishers are useful only against common combustible materials. They use water or soda acid as their suppressant. Class B extinguishers are for liquid fires. Class C extinguishers are for electrical fires, and Class D fire extinguishers are for combustible metals.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q56",
+  "question": "Gary is concerned about applying consistent security settings to the many mobile devices used throughout his organization. What technology would best assist with this challenge?",
+  "answers": [
+   "MDM",
+   "IPS",
+   "IDS",
+   "SIEM"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Mobile Device Management (MDM) products provide a consistent, centralized interface for applying security configuration settings to mobile devices.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q57",
+  "question": "Alice sent a message to Bob. Bob would like to demonstrate to Charlie that the message he received definitely came from Alice. What goal of cryptography is Bob attempting to achieve?",
+  "answers": [
+   "Authentication",
+   "Confidentiality",
+   "Nonrepudiation",
+   "Integrity"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Nonrepudiation occurs when the recipient of a message is able to demonstrate to a third party that the message came from the purported sender.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q58",
+  "question": "Rhonda is considering the use of new identification cards for physical access control in her organization. She comes across a military system that uses a United States Government Geneva Conventions Identification Card bearing the holder's photograph, name, affiliation, pay grade and rank, a printed barcode, and a gold embedded contact chip pad on the face of the card. What type of card is this?",
+  "answers": [
+   "Smart card",
+   "Proximity card",
+   "Magnetic stripe card",
+   "Phase three card"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The card shown in the image has a smart chip underneath the American flag. Therefore, it is an example of a smart card. This is the most secure type of identification card technology.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q59",
+  "question": "Gordon is concerned about the possibility that hackers may be able to use the Van Eck radiation phenomenon to remotely read the contents of computer monitors in his facility. What technology would protect against this type of attack?",
+  "answers": [
+   "TCSEC",
+   "SCSI",
+   "GHOST",
+   "TEMPEST"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The TEMPEST program creates technology that is not susceptible to Van Eck phreaking attacks because it reduces or suppresses natural electromagnetic emanations.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q60",
+  "question": "In the diagram shown here of security boundaries within a computer system, what component's name has been replaced with XXX? The diagram shows an outer region labelled User Space containing three boxes each labelled Process. Below that is a region labelled Kernel, and inside the Kernel sits a box labelled XXX, which in turn encloses a smaller box labelled Reference Monitor.",
+  "answers": [
+   "Kernel",
+   "TCB",
+   "Security perimeter",
+   "User execution"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The Trusted Computing Base (TCB) is a small subset of the system contained within the kernel that carries out critical system activities.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q61",
+  "question": "Sherry conducted an inventory of the cryptographic technologies in use within her organization and found the following algorithms and protocols in use. Which one of these technologies should she replace because it is no longer considered secure?",
+  "answers": [
+   "MD5",
+   "3DES",
+   "PGP",
+   "WPA2"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The MD5 hash algorithm has known collisions and, as of 2005, is no longer considered secure for use in modern environments.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q62",
+  "question": "What action can you take to prevent accidental data disclosure due to wear leveling on an SSD device before reusing the drive?",
+  "answers": [
+   "Reformatting",
+   "Disk encryption",
+   "Degaussing",
+   "Physical destruction"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Encrypting data on SSD drives does protect against wear leveling. Disk formatting does not effectively remove data from any device. Degaussing is only effective for magnetic media. Physically destroying the drive would not permit reuse.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q63",
+  "question": "Tom is a cryptanalyst and is working on breaking a cryptographic algorithm's secret key. He has a copy of an intercepted message that is encrypted, and he also has a copy of the decrypted version of that message. He wants to use both the encrypted message and its decrypted plaintext to retrieve the secret key for use in decrypting other messages. What type of attack is Tom engaging in?",
+  "answers": [
+   "Chosen ciphertext",
+   "Chosen plaintext",
+   "Known plaintext",
+   "Brute force"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "In a known plaintext attack, the attacker has a copy of the encrypted message along with the plaintext message used to generate that ciphertext.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q64",
+  "question": "A hacker recently violated the integrity of data in James's company by modifying a file using a precise timing attack. The attacker waited until James verified the integrity of a file's contents using a hash value and then modified the file between the time that James verified the integrity and read the contents of the file. What type of attack took place?",
+  "answers": [
+   "Social engineering",
+   "TOCTOU",
+   "Data diddling",
+   "Parameter checking"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In a time of check to time of use (TOCTOU) attack, the attacker exploits the difference in time between when a security control is verified and the data protected by the control is actually used.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q65",
+  "question": "What standard governs the creation and validation of digital certificates for use in a public key infrastructure?",
+  "answers": [
+   "X.509",
+   "TLS",
+   "SSL",
+   "802.1x"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The X.509 standard, developed by the International Telecommunications Union, contains the specification for digital certificates.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q66",
+  "question": "What is the minimum fence height that makes a fence difficult to climb easily, deterring most intruders?",
+  "answers": [
+   "3 feet",
+   "4 feet",
+   "5 feet",
+   "6 feet"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Fences designed to deter more than the casual intruder should be at least 6 feet high. If a physical security system is designed to deter even determined intruders, it should be at least 8 feet high and topped with three strands of barbed wire.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q67",
+  "question": "Johnson Widgets strictly limits access to total sales volume information, classifying it as a competitive secret. However, shipping clerks have unrestricted access to order records to facilitate transaction completion. A shipping clerk recently pulled all of the individual sales records for a quarter and totaled them up to determine the total sales volume. What type of attack occurred?",
+  "answers": [
+   "Social engineering",
+   "Inference",
+   "Aggregation",
+   "Data diddling"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "In an aggregation attack, individual(s) use their access to specific pieces of information to piece together a larger picture that they are not authorized to access.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q68",
+  "question": "What physical security control broadcasts false emanations constantly to mask the presence of true electromagnetic emanations from computing equipment?",
+  "answers": [
+   "Faraday cage",
+   "Copper-infused windows",
+   "Shielded cabling",
+   "White noise"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "While all of the controls mentioned protect against unwanted electromagnetic emanations, only white noise is an active control. White noise generates false emanations that effectively “jam” the true emanations from electronic equipment.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q69",
+  "question": "In a software as a service cloud computing environment, who is normally responsible for ensuring that appropriate firewall controls are in place to protect the application?",
+  "answers": [
+   "Customer's security team",
+   "Vendor",
+   "Customer's networking team",
+   "Customer's infrastructure management team"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In a software as a service environment, the customer has no access to any underlying infrastructure, so firewall management is a vendor responsibility under the cloud computing shared responsibility model.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q70",
+  "question": "Alice has read permissions on an object, and she would like Bob to have those same rights. Which one of the rules in the Take-Grant protection model would allow her to complete this operation?",
+  "answers": [
+   "Create rule",
+   "Remove rule",
+   "Grant rule",
+   "Take rule"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The grant rule allows a subject to grant rights that it possesses on an object to another subject.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q71",
+  "question": "As part of his incident response process, Charles securely wipes the drive of a compromised machine and reinstalls the operating system (OS) from original media. Once he is done, he patches the machine fully and applies his organization's security templates before reconnecting the system to the network. Almost immediately after the system is returned to service, he discovers that it has reconnected to the same botnet it was part of before. Where should Charles look for the malware that is causing this behavior?",
+  "answers": [
+   "The operating system partition",
+   "The system BIOS or firmware",
+   "The system memory",
+   "The installation media"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The system Charles is remediating may have a firmware or BIOS infection, with malware resident on the system board. While uncommon, this type of malware can be difficult to find and remove. Since he used original media, it is unlikely that the malware came from the software vendor. Charles wiped the system partition, and the system would have been rebooted before being rebuilt, thus clearing system memory.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q72",
+  "question": "Which one of the following computing models allows the execution of multiple concurrent tasks within a single process?",
+  "answers": [
+   "Multitasking",
+   "Multiprocessing",
+   "Multiprogramming",
+   "Multithreading"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Multithreading permits multiple tasks to execute concurrently within a single process. These tasks are known as threads and may be alternated between without switching processes.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q73",
+  "question": "Alan intercepts an encrypted message and wants to determine what type of algorithm was used to create the message. He first performs a frequency analysis and notes that the frequency of letters in the message closely matches the distribution of letters in the English language. What type of cipher was most likely used to create this message?",
+  "answers": [
+   "Substitution cipher",
+   "AES",
+   "Transposition cipher",
+   "3DES"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "This message was most likely encrypted with a transposition cipher. The use of a substitution cipher, a category that includes AES and 3DES, would change the frequency distribution so that it did not mirror that of the English language.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q74",
+  "question": "The Double DES (2DES) encryption algorithm was never used as a viable alternative to the original DES algorithm. What attack is 2DES vulnerable to that does not exist for the DES or 3DES approach?",
+  "answers": [
+   "Chosen ciphertext",
+   "Brute force",
+   "Man in the middle",
+   "Meet in the middle"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The meet-in-the-middle attack uses a known plaintext message and uses both encryption of the plaintext and decryption of the ciphertext simultaneously in a brute-force manner to identify the encryption key in approximately double the time of a brute-force attack against the basic DES algorithm.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q75",
+  "question": "Grace would like to implement application control technology in her organization. Users often need to install new applications for research and testing purposes, and she does not want to interfere with that process. At the same time, she would like to block the use of known malicious software. What type of application control would be appropriate in this situation?",
+  "answers": [
+   "Blacklisting",
+   "Graylisting",
+   "Whitelisting",
+   "Bluelisting"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The blacklisting approach to application control allows users to install any software they wish except for packages specifically identified by the administrator as prohibited. This would be an appropriate approach in a scenario where users should be able to install any nonmalicious software they wish to use.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q76",
+  "question": "Warren is designing a physical intrusion detection system for his data center and wants to include technology that issues an alert if the communications lines for the alarm system are unexpectedly cut. What technology would meet this requirement?",
+  "answers": [
+   "Heartbeat sensor",
+   "Emanation security",
+   "Motion detector",
+   "Faraday cage"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Heartbeat sensors send periodic status messages from the alarm system to the monitoring center. The monitoring center triggers an alarm if it does not receive a status message for a prolonged period of time, indicating that communications were disrupted.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q77",
+  "question": "John and Gary are negotiating a business transaction, and John must demonstrate to Gary that he has access to a system. He engages in an electronic version of the \"magic door\" scenario shown here, in which a person stands outside a ring-shaped cave with a single locked door deep inside it, and proves they can open that door by entering along one branch of the ring (path 1) and emerging from the other branch (path 2), without ever revealing the key or the secret itself. What technique is John using?",
+  "answers": [
+   "Split-knowledge proof",
+   "Zero-knowledge proof",
+   "Logical proof",
+   "Mathematical proof"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In a zero-knowledge proof, one individual demonstrates to another that they can achieve a result that requires sensitive information without actually disclosing the sensitive information.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q78",
+  "question": "Raj is selecting an encryption algorithm for use in his organization and would like to be able to vary the strength of the encryption with the sensitivity of the information. Which one of the following algorithms allows the use of different key strengths?",
+  "answers": [
+   "Blowfish",
+   "DES",
+   "Skipjack",
+   "IDEA"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Blowfish allows the user to select any key length between 32 and 448 bits.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q79",
+  "question": "Referring to the fire triangle shown here — a triangle whose three vertices are labelled Heat, Oxygen, and Fuel, with Chemical Reaction at its centre — which one of the following suppression materials attacks a fire by removing the fuel source?",
+  "answers": [
+   "Water",
+   "Soda acid",
+   "Carbon dioxide",
+   "Halon"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Soda acid and other dry powder extinguishers work to remove the fuel supply. Water suppresses temperature, while halon and carbon dioxide remove the oxygen supply from a fire.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q80",
+  "question": "Howard is choosing a cryptographic algorithm for his organization, and he would like to choose an algorithm that supports the creation of digital signatures. Which one of the following algorithms would meet his requirement?",
+  "answers": [
+   "RSA",
+   "DES",
+   "AES",
+   "Blowfish"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Digital signatures are possible only when using an asymmetric encryption algorithm. Of the algorithms listed, only RSA is asymmetric and supports digital signature capabilities.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q81",
+  "question": "Laura is responsible for securing her company's web-based applications and wishes to conduct an educational program for developers on common web application security vulnerabilities. Where can she turn for a concise listing of the most common web application issues?",
+  "answers": [
+   "CVE",
+   "NSA",
+   "OWASP",
+   "CSA"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The Open Web Application Security Project (OWASP) produces an annual list of the top ten web application security issues that developers and security professionals around the world rely upon for education and training purposes. The OWASP vulnerabilities form the basis for many web application security testing products.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q82",
+  "question": "The Bell-LaPadula and Biba models implement state machines in a fashion that uses what specific state machine model?",
+  "answers": [
+   "Information flow",
+   "Noninterference",
+   "Cascading",
+   "Feedback"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The information flow model applies state machines to the flow of information. The Bell-LaPadula model applies the information flow model to confidentiality while the Biba model applies it to integrity.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q83",
+  "question": "The ________ of a process consist(s) of the limits set on the memory addresses and resources that the process may access.",
+  "answers": [
+   "Perimeter",
+   "Confinement limits",
+   "Metes",
+   "Bounds"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Each process that runs on a system is assigned certain physical or logical bounds for resource access, such as memory.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q84",
+  "question": "What type of motion detector senses changes in the electromagnetic fields in monitored areas?",
+  "answers": [
+   "Infrared",
+   "Wave pattern",
+   "Capacitance",
+   "Photoelectric"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Capacitance motion detectors monitor the electromagnetic field in a monitored area, sensing disturbances that correspond to motion.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q85",
+  "question": "Which one of the following fire suppression systems uses a suppressant that is no longer manufactured due to environmental concerns?",
+  "answers": [
+   "FM-200",
+   "Argon",
+   "Inergen",
+   "Halon"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Halon fire suppression systems use a chlorofluorocarbon (CFC) suppressant material that was banned in the Montreal Protocol because it depletes the ozone layer.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q86",
+  "question": "Which one of the following statements is correct about the Biba model of access control?",
+  "answers": [
+   "It addresses confidentiality and integrity.",
+   "It addresses integrity and availability.",
+   "It prevents covert channel attacks.",
+   "It focuses on protecting objects from integrity threats."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The Biba model focuses only on protecting integrity and does not provide protection against confidentiality or availability threats. It also does not provide protection against covert channel attacks. The Biba model focuses on external threats and assumes that internal threats are addressed programmatically.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q87",
+  "question": "In Transport Layer Security, what type of key is used to encrypt the actual content of communications between a web server and a client?",
+  "answers": [
+   "Ephemeral session key",
+   "Client's public key",
+   "Server's public key",
+   "Server's private key"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In TLS, both the server and the client first communicate using an ephemeral symmetric session key. They exchange this key using asymmetric cryptography, but all encrypted content is protected using symmetric cryptography.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q88",
+  "question": "Beth would like to include technology in a secure area of her data center to protect against unwanted electromagnetic emanations. What technology would assist her with this goal?",
+  "answers": [
+   "Heartbeat sensor",
+   "Faraday cage",
+   "Piggybacking",
+   "WPA2"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A Faraday cage is a metal skin that prevents electromagnetic emanations from exiting. It is a rarely used technology because it is unwieldy and expensive, but it is quite effective at blocking unwanted radiation.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q89",
+  "question": "In a virtualized computing environment, what component is responsible for enforcing separation between guest machines?",
+  "answers": [
+   "Guest operating system",
+   "Hypervisor",
+   "Kernel",
+   "Protection manager"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The hypervisor is responsible for coordinating access to physical hardware and enforcing isolation between different virtual machines running on the same physical platform.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q90",
+  "question": "Rick is an application developer who works primarily in Python. He recently decided to evaluate a new service where he provides his Python code to a vendor who then executes it on their server environment. What type of cloud computing environment is this service?",
+  "answers": [
+   "SaaS",
+   "PaaS",
+   "IaaS",
+   "CaaS"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Cloud computing systems where the customer only provides application code for execution on a vendor-supplied computing platform are examples of platform as a service (PaaS) computing.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q91",
+  "question": "A software company developed two systems that share information. System A provides information to the input of System B, which then reciprocates by providing information back to System A as input. What type of composition theory best describes this practice?",
+  "answers": [
+   "Cascading",
+   "Feedback",
+   "Hookup",
+   "Elementary"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The feedback model of composition theory occurs when one system provides input for a second system and then the second system provides input for the first system. This is a specialized case of the cascading model, so the feedback model is the most appropriate answer.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q92",
+  "question": "Tommy is planning to implement a power conditioning UPS for a rack of servers in his data center. Which one of the following conditions will the UPS be unable to protect against if it persists for an extended period of time?",
+  "answers": [
+   "Fault",
+   "Blackout",
+   "Sag",
+   "Noise"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "UPSs are designed to protect against short-term power losses, such as power faults. When they conduct power conditioning, they are also able to protect against sags and noise. UPSs have limited-life batteries and are not able to maintain continuous operating during a sustained blackout.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q93",
+  "question": "Which one of the following humidity values is within the acceptable range for a data center operation?",
+  "answers": [
+   "0%",
+   "10%",
+   "25%",
+   "40%"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Data center humidity should be maintained between 40% and 60%. Values below this range increase the risk of static electricity, while values above this range may generate moisture that damages equipment.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q94",
+  "question": "Chris is designing a cryptographic system for use within his company. The company has 1,000 employees, and they plan to use an asymmetric encryption system. How many total keys will they need?",
+  "answers": [
+   "500",
+   "1,000",
+   "2,000",
+   "4,950"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Asymmetric cryptosystems use a pair of keys for each user. In this case, with 1,000 users, the system will require 2,000 keys.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q95",
+  "question": "What term is used to describe the formal declaration by a designated approving authority (DAA) that an information technology (IT) system is approved to operate in a specific environment?",
+  "answers": [
+   "Certification",
+   "Accreditation",
+   "Evaluation",
+   "Approval"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Accreditation is the formal approval by a DAA that an IT system may operate in a described risk environment.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q96",
+  "question": "Object-oriented programming languages use a black box approach to development, where users of an object do not necessarily need to know the object's implementation details. What term is used to describe this concept?",
+  "answers": [
+   "Layering",
+   "Abstraction",
+   "Data hiding",
+   "Process isolation"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Abstraction uses a black box approach to hide the implementation details of an object from the users of that object.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q97",
+  "question": "Todd wants to add a certificate to a certificate revocation list. What element of the certificate goes on the list?",
+  "answers": [
+   "Serial number",
+   "Public key",
+   "Digital signature",
+   "Private key"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The certificate revocation list contains the serial numbers of digital certificates issued by a certificate authority that have later been revoked.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q98",
+  "question": "Alison is examining a digital certificate presented to her by her bank's website. Which one of the following requirements is not necessary for her to trust the digital certificate?",
+  "answers": [
+   "She knows that the server belongs to the bank.",
+   "She trusts the certificate authority.",
+   "She verifies that the certificate is not listed on a CRL.",
+   "She verifies the digital signature on the certificate."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The point of the digital certificate is to prove to Alison that the server belongs to the bank, so she does not need to have this trust in advance. To trust the certificate, she must verify the CA’s digital signature on the certificate, trust the CA, verify that the certificate is not listed on a CRL, and verify that the certificate contains the name of the bank.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q99",
+  "question": "Which one of the following is an example of a covert timing channel when used to exfiltrate information from an organization?",
+  "answers": [
+   "Sending an electronic mail message",
+   "Posting a file on a peer-to-peer file sharing service",
+   "Typing with the rhythm of Morse code",
+   "Writing data to a shared memory space"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Covert channels use surreptitious communications’ paths. Covert timing channels alter the use of a resource in a measurable fashion to exfiltrate information. If a user types using a specific rhythm of Morse code, this is an example of a covert timing channel. Someone watching or listening to the keystrokes could receive a secret message with no trace of the message left in logs.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q100",
+  "question": "Which one of the following would be a reasonable application for the use of self-signed digital certificates?",
+  "answers": [
+   "E-commerce website",
+   "Banking application",
+   "Internal scheduling application",
+   "Customer portal"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Self-signed digital certificates should be used only for internal-facing applications, where the user base trusts the internally generated digital certificate.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q101",
+  "question": "Mike has been tasked with preventing an outbreak of malware like Mirai. What type of systems should be protected in his organization?",
+  "answers": [
+   "Servers",
+   "SCADA",
+   "Mobile devices",
+   "Internet of Things (IoT) devices"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Mirai targeted “Internet of Things” devices, including routers, cameras, and DVRs. As organizations bring an increasing number of devices like these into their corporate networks, protecting both internal and external targets from insecure, infrequently updated, and often vulnerable IoT devices is increasing important.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q102",
+  "question": "A component failure in the primary HVAC system leads to a high temperature alarm in the data center that Kim manages. After resolving the issue, what should Kim consider to prevent future issues like this?",
+  "answers": [
+   "A closed loop chiller",
+   "Redundant cooling systems",
+   "Swamp coolers",
+   "Relocating the data center to a colder climate"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A well-designed data center should have redundant systems and capabilities for each critical part of its infrastructure. That means that power, cooling, and network connectivity should all be redundant. Kim should determine how to ensure that a single system failure cannot take her data center offline.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q103",
+  "question": "As part of his team's forensic investigation process, Matt signs drives and other evidence out of storage before working with them. What type of documentation is he creating?",
+  "answers": [
+   "Criminal",
+   "Chain of custody",
+   "Civil",
+   "CYA"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Matt is helping to maintain the chain of custody documentation for his electronic evidence. This can be important if his organization needs to prove that the digital evidence they handled has not been tampered with. A better process would involve more than one person to ensure that no tampering was possible.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q104",
+  "question": "Lauren implements ASLR to help prevent system compromises. What technique has she used to protect her system?",
+  "answers": [
+   "Encryption",
+   "Mandatory access control",
+   "Memory address randomization",
+   "Discretionary access control"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Lauren has implemented address space layout randomization, a memory protection methodology that randomizes memory locations, which prevents attackers from using known address spaces and contiguous memory regions to execute code via overflow or stack smashing attacks.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q105",
+  "question": "During a system audit, Casey notices that the private key for her organization's web server has been stored in a public Amazon S3 storage bucket for more than a year. What should she do?",
+  "answers": [
+   "Remove the key from the bucket",
+   "Notify all customers that their data may have been exposed",
+   "Request a new certificate using a new key",
+   "Nothing, because the private key should be accessible for validation"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The first thing Casey should do is notify her management, but after that, replacing the certificate and using proper key management practices with the new certificate’s key should be at the top of her list.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q106",
+  "question": "Joanna wants to review the status of the industrial control systems her organization uses for building control. What type of systems should she inquire about access to?",
+  "answers": [
+   "SCADA",
+   "DSS",
+   "BAS",
+   "ICS-CSS"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Supervisory Control and Data Acquisition systems, or SCADA systems, provide a graphical interface to monitor industrial control systems (ICS). Joanna should ask about access to her organization’s SCADA systems.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q107",
+  "question": "After scanning all of the systems on his wireless network, Mike notices that one system is identified as an iOS device running a massively out-of-date version of Apple's mobile operating system. When he investigates further, he discovers that the device is an original iPad and that it cannot be updated to a current secure version of the operating system. What should Mike recommend?",
+  "answers": [
+   "Retire or replace the device",
+   "Isolate the device on a dedicated wireless network",
+   "Install a firewall on the tablet",
+   "Reinstall the OS"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "When operating system patches are no longer available for mobile devices, the best option is typically to retire or replace the device. Building isolated networks will not stop the device from being used for browsing or other purposes, which means it is likely to continue to be exposed to threats. Installing a firewall will not remediate the security flaws in the OS, although it may help somewhat. Finally, reinstalling the OS will not allow new updates or fix the root issue.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q108",
+  "question": "During a third-party vulnerability scan and security test, Danielle's employer recently discovered that the embedded systems that were installed to manage her company's new buildings have a severe remote access vulnerability. The manufacturer has gone out of business, and there is no patch or update for the devices. What should Danielle recommend that her employer do about the hundreds of devices that are vulnerable?",
+  "answers": [
+   "Identify a replacement device model and replace every device",
+   "Turn off all of the devices",
+   "Move the devices to a secured network segment",
+   "Reverse engineer the devices and build an in-house patch"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The most reasonable choice presented is to move the devices to a secure and isolated network segment. This will allow the devices to continue to serve their intended function while preventing them from being compromised. All of the other scenarios either create major new costs or deprive her organization of the functionality that the devices were purchased to provide.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q109",
+  "question": "Alex's employer creates most of their work output as PDF files. Alex is concerned about limiting the audience for the PDF files to those individuals who have paid for them. What technology can he use to most effectively control the access to and distribution of these files?",
+  "answers": [
+   "EDM",
+   "Encryption",
+   "Digital signatures",
+   "DRM"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Alex can use digital rights management technology to limit use of the PDFs to paying customers. While DRM is rarely a perfect solution, in this case, it may fit his organization’s needs. EDM is electronic dance music, which his customers may appreciate but which won’t solve the problem. Encryption and digital signatures can help to keep the files secure and to prove who they came from but won’t solve the rights management issue Alex is tackling.",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q110-1",
+  "question": "Which description best matches the security model “Clark-Wilson”?",
+  "answers": [
+   "This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality.",
+   "The * property of this model can be summarized as \"no write-up.\"",
+   "This model uses security labels to grant access to objects via transformation procedures and a restricted interface model.",
+   "This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions.",
+   "This integrity model focuses on preventing interference in support of integrity."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The security models match with the descriptions as follows: 1. Clark-Wilson: C. This model uses security labels to grant access to objects via transformation procedures and a restricted interface model. 2. Graham-Denning: D. This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions. 3. Bell-LaPadula: A. This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality. 4. Sutherland: E. This integrity model focuses on preventing interference in support of integrity. 5. Biba: B. The * property of this model can be summarized as “no write-up.”",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q110-2",
+  "question": "Which description best matches the security model “Graham-Denning”?",
+  "answers": [
+   "This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality.",
+   "The * property of this model can be summarized as \"no write-up.\"",
+   "This model uses security labels to grant access to objects via transformation procedures and a restricted interface model.",
+   "This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions.",
+   "This integrity model focuses on preventing interference in support of integrity."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The security models match with the descriptions as follows: 1. Clark-Wilson: C. This model uses security labels to grant access to objects via transformation procedures and a restricted interface model. 2. Graham-Denning: D. This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions. 3. Bell-LaPadula: A. This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality. 4. Sutherland: E. This integrity model focuses on preventing interference in support of integrity. 5. Biba: B. The * property of this model can be summarized as “no write-up.”",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q110-3",
+  "question": "Which description best matches the security model “Bell-LaPadula”?",
+  "answers": [
+   "This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality.",
+   "The * property of this model can be summarized as \"no write-up.\"",
+   "This model uses security labels to grant access to objects via transformation procedures and a restricted interface model.",
+   "This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions.",
+   "This integrity model focuses on preventing interference in support of integrity."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The security models match with the descriptions as follows: 1. Clark-Wilson: C. This model uses security labels to grant access to objects via transformation procedures and a restricted interface model. 2. Graham-Denning: D. This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions. 3. Bell-LaPadula: A. This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality. 4. Sutherland: E. This integrity model focuses on preventing interference in support of integrity. 5. Biba: B. The * property of this model can be summarized as “no write-up.”",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q110-4",
+  "question": "Which description best matches the security model “Sutherland”?",
+  "answers": [
+   "This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality.",
+   "The * property of this model can be summarized as \"no write-up.\"",
+   "This model uses security labels to grant access to objects via transformation procedures and a restricted interface model.",
+   "This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions.",
+   "This integrity model focuses on preventing interference in support of integrity."
+  ],
+  "correct_response": "5",
+  "correct_letters": "E",
+  "overall_explanation": "The security models match with the descriptions as follows: 1. Clark-Wilson: C. This model uses security labels to grant access to objects via transformation procedures and a restricted interface model. 2. Graham-Denning: D. This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions. 3. Bell-LaPadula: A. This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality. 4. Sutherland: E. This integrity model focuses on preventing interference in support of integrity. 5. Biba: B. The * property of this model can be summarized as “no write-up.”",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ },
+ {
+  "id": "chapter3-Q110-5",
+  "question": "Which description best matches the security model “Biba”?",
+  "answers": [
+   "This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality.",
+   "The * property of this model can be summarized as \"no write-up.\"",
+   "This model uses security labels to grant access to objects via transformation procedures and a restricted interface model.",
+   "This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions.",
+   "This integrity model focuses on preventing interference in support of integrity."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The security models match with the descriptions as follows: 1. Clark-Wilson: C. This model uses security labels to grant access to objects via transformation procedures and a restricted interface model. 2. Graham-Denning: D. This model focuses on the secure creation and deletion of subjects and objects using eight primary protection rules or actions. 3. Bell-LaPadula: A. This model blocks lower-classified objects from accessing higher-classified objects, thus ensuring confidentiality. 4. Sutherland: E. This integrity model focuses on preventing interference in support of integrity. 5. Biba: B. The * property of this model can be summarized as “no write-up.”",
+  "domain": "Security Architecture and Engineering (Domain 3)"
+ }
+]

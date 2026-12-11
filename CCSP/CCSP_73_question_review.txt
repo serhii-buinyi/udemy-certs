@@ -1,0 +1,593 @@
+CCSP review of 73 excluded questions
+Independent scoring recommendations. The official answer appendix was unavailable.
+
+chapter1-Q64   Restore A   (previous key A)
+The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “missing function level access control.” Which of these is a technique to reduce the potential for a missing function level access control?
+A. Run a process as both user and privileged user, and determine similarity.
+B. Run automated monitoring and audit scripts.
+C. Include browser buttons/navigation elements to secure functions.
+D. Enhance user training to include management personnel.
+Comparing access under two privilege levels can expose a missing authorization check. The stem explicitly identifies the 2013 OWASP list. [1]
+
+chapter1-Q71   Hold   (previous key B)
+The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “unvalidated redirects and forwards.” Which of the following is a good way to protect against this problem?
+A. HTML escape all HTML attributes.
+B. Train users to recognize unvalidated links.
+C. Block all inbound resource requests.
+D. Implement audit logging.
+User training can reduce exposure, but users generally cannot tell whether the server validated a redirect. Offer server-side destination validation. [1]
+
+chapter1-Q83   Restore A   (previous key A)
+Who should be involved in review and maintenance of user accounts/access?
+A. The user’s manager
+B. The security manager
+C. The accounting department
+D. The incident response team
+The user’s manager can confirm whether access still matches the employee’s duties. The question asks who should participate, so other reviewers can also be involved.
+
+chapter1-Q90   Hold   (previous key C)
+The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA’s Notorious Nine list, data breaches can be ________.
+A. Overt or covert
+B. International or subterranean
+C. From internal or external sources
+D. Voluminous or specific
+Internal and external sources are both plausible. Verify the attributed wording in the named CSA publication before scoring C.
+
+chapter1-Q138   Hold   (previous key C)
+A cloud data encryption situation where the cloud customer retains control of the encryption keys and the cloud provider only processes and stores the data could be considered a ________.
+A. Threat
+B. Risk
+C. Hybrid cloud deployment model
+D. Case of infringing on the rights of the provider
+Keeping encryption keys under customer control does not establish that two distinct clouds are combined. None of the options establishes a deployment model. [2]
+
+chapter2-Q14   Hold   (previous key A)
+Your organization is migrating the production environment to an IaaS cloud implementation. Your users will need to be able to get access to their data and share data with other users in a defined, structured motif. You should configure the cloud memory as ________.
+A. Object storage
+B. Volume storage
+C. Synthetic storage
+D. Databases
+Structure suggests a database, while shared access also fits object storage. Specify whether the application needs queries over records or retrieval of objects by key.
+
+chapter2-Q39   Hold   (previous key B)
+You are the security manager of a small firm that has just purchased a data loss prevention or data leak protection (DLP) solution to implement in your cloud-based production environment. In which of the following cases would you not have to get permission from the cloud provider to install and implement the tool?
+A. If it’s hardware based and your production environment is in an IaaS model
+B. If you purchased it from a vendor other than the cloud provider
+C. If it’s software based and your production environment is in a PaaS model
+D. If it affects all guest instances on any given host device
+Purchasing a third-party tool does not settle provider authorization. Specify the service boundary and provider policy.
+
+chapter2-Q44   Hold   (previous key A)
+You are the security manager of a small firm that has just purchased a DLP solution to implement in your cloud-based production environment. In order to get truly holistic coverage of your environment, you should be sure to include ________ as a step in the deployment process.
+A. Getting signed user agreements from all users
+B. Installation of the solution on all assets in the cloud data center
+C. Adoption of the tool in all routers between your users and the cloud provider
+D. All of your customers to install the tool
+Signed agreements do not establish monitoring coverage. Identify the customer-controlled assets and available telemetry.
+
+chapter2-Q62   Restore A   (previous key A)
+Event monitoring tools (solutions variously referred to as SIEM/SEM/SIM) can aid in which of the following efforts?
+A. Detecting ambient heating/ventilation/air conditioning (HVAC) problems
+B. Ensuring proper cloud migration
+C. Deciding risk parameters
+D. Protecting all physical entry points against the threat of fire
+A monitoring system can detect an HVAC problem if it receives environmental sensor events. The question asks what monitoring can aid.
+
+chapter2-Q97   Hold   (previous key D)
+An organization’s data classification scheme must include which of the following categories?
+A. File size
+B. Origin of the data
+C. Sensitivity of the data
+D. Whatever the data owner decides
+Sensitivity is a common classification basis, but the required categories depend on policy and applicable requirements. Neither unrestricted owner discretion nor a universal category follows.
+
+chapter2-Q98   Restore A   (previous key A)
+Classification is usually considered a facet of data ________.
+A. Security
+B. Labeling
+C. Control
+D. Markup
+Data classification guides the selection of security controls. Labeling records or communicates an assigned classification.
+
+chapter2-Q107   Hold   (previous key B)
+In a personally identifiable information (PII) context, which of the following is not normally considered “processing”?
+A. Storing
+B. Viewing
+C. Destroying
+D. Printing
+Viewing can constitute consultation. Storage, consultation, and destruction are explicitly included in GDPR processing. Replace the distractors or change the stem. [3]
+
+chapter2-Q112   Hold   (previous key B)
+If your organization collects/creates privacy data associated with European Union (EU) citizens, and you operate in the cloud, you must prevent your provider from storing/ moving/processing that data where?
+A. Argentina
+B. The United States
+C. Japan
+D. Israel
+A destination alone cannot establish a blanket transfer prohibition. State the applicable transfer mechanism and recipient. [4]
+
+chapter2-Q120   Hold   (previous key D)
+The Cloud Security Alliance’s (CSA’s) Cloud Controls Matrix (CCM) addresses all the following security architecture elements except ________.
+A. Physical security
+B. IaaS
+C. Application security
+D. Business drivers
+The question mixes architecture elements with service models. Cite the relevant CCM version and distinguish its control domains from its applicability columns.
+
+chapter2-Q128   Hold   (previous key D)
+In a data retention policy, what is perhaps the most crucial element?
+A. Location of the data archive
+B. Frequency of backups
+C. Security controls in long-term storage
+D. Data recovery procedures
+Archive security and recoverability support different retention objectives. Specify the objective before asking for the most important element.
+
+chapter3-Q25   Hold   (previous key B)
+Typically, which form of cloud storage is used in the near term for snapshotted virtual machine (VM) images?
+A. Volume storage
+B. Object storage
+C. Logical unit number (LUN)
+D. Block storage
+Snapshot backing storage is an implementation detail. Name the platform and distinguish an underlying storage service from the volume being snapshotted.
+
+chapter3-Q30   Restore B   (previous key B)
+In a managed cloud services arrangement, who creates governance that will determine which controls are selected for the environment and how they are deployed?
+A. The cloud provider
+B. The cloud customer
+C. The regulator(s)
+D. The end user
+The customer sets governance requirements for its own organization. The provider can operate controls under the agreement.
+
+chapter3-Q39   Hold   (previous key C)
+A user signs on to a cloud-based social media platform. In another browser tab, the user finds an article worth posting to the social media platform. The user clicks on the platform’s icon listed on the article’s website, and the article is automatically posted to the user’s account on the social media platform. This is an example of what?
+A. Single sign-on
+B. Insecure direct identifiers
+C. Identity federation
+D. Cross-site scripting
+Posting on a user’s behalf demonstrates delegated authorization. The scenario establishes neither federated authentication nor single sign-on.
+
+chapter3-Q63   Hold   (previous key C)
+In addition to BCDR, what other benefit can your data archive/backup provide?
+A. Physical security enforcement
+B. Access control methodology
+C. Security control against data breach
+D. Identity management testing
+A backup supports recovery from loss or corruption. It cannot by itself undo unauthorized disclosure. Specify the security objective.
+
+chapter3-Q71   Restore A   (previous key A)
+Which of the following is probably the most important activity, of those listed?
+A. Regularly update the BCDR plan/process.
+B. Have contact information for all personnel in the organization.
+C. Have contact information for essential BCDR personnel.
+D. Have contact information for local law enforcement.
+Keeping the recovery plan current covers changes to personnel, contacts, dependencies, and recovery procedures.
+
+chapter3-Q74   Hold   (previous key C)
+Which of the following probably poses the most significant risk to the organization?
+A. Not having essential BCDR personnel available during a contingency
+B. Not including all BCDR elements in the cloud contract
+C. Returning to normal operations too soon
+D. Telecommunications outages
+Ranking premature failback against loss of personnel or communications requires impact and likelihood information.
+
+chapter3-Q75   Hold   (previous key C)
+Which of the following probably poses the most significant risk to the organization?
+A. Lack of data confidentiality during a contingency
+B. Lack of regulatory compliance during a contingency
+C. Returning to normal operations too late
+D. Lack of encrypted communications during a contingency
+Ranking delayed failback against confidentiality or compliance failures requires recovery objectives and consequences.
+
+chapter3-Q110   Hold   (previous key C)
+A cloud provider will probably require all of the following except ________ before a customer conducts a penetration test.
+A. Notice
+B. Description of scope of the test
+C. Location of the launch point
+D. Knowledge of time frame/duration
+Testing rules vary by provider, service, and activity. No listed exception is universal.
+
+chapter3-Q134   Hold   (previous key A)
+What is the optimal number of entrances to the cloud data center campus?
+A. One
+B. Two
+C. Three
+D. Four
+Site access control, emergency egress, and resilience requirements can justify different entrance counts.
+
+chapter3-Q135   Hold   (previous key D)
+The cloud data center campus physical access point should include all of the following except ________.
+A. Reception area
+B. Video surveillance
+C. Badging procedure
+D. Mantrap structures
+The design boundary matters. A campus gate and an entrance to a secure interior zone have different access-control requirements.
+
+chapter3-Q143   Hold   (previous key D)
+It is best to use variables in ________.
+A. Baseline configurations
+B. Security control implementations
+C. Contract language
+D. BCDR tests
+Recovery exercises can vary scenarios, but configuration baselines can also use variables. Specify what is being varied.
+
+chapter4-Q17   Hold   (previous key A)
+Where are business requirements most likely to be mapped to software construction?
+A. Define
+B. Design
+C. Test
+D. Secure Operations
+Defining requirements and translating them into a design are distinct activities. Name the lifecycle framework and the intended deliverable.
+
+chapter4-Q70   Hold   (previous key B)
+Training programs should be tracked and monitored in order to fulfill both ________ and ________ requirements. Choose the best response.
+A. Business, security
+B. Regulatory, legal
+C. User, managerial
+D. Vendor, supplier
+Tracking training can support every cited pair in some organizations. Specify the audit or contractual obligation.
+
+chapter4-Q73   Hold   (previous key D)
+Why is cloud security training particularly important for software developers?
+A. Software developers are the mainstay of every cloud environment.
+B. You can’t have a cloud environment without software developers.
+C. Security controls cannot be added to software after the fact and must be included from the very first steps of software development.
+D. Most modern software developers don’t understand how the code underlying the libraries they use actually works.
+The keyed option makes an unsupported claim about most developers. Another option incorrectly says later remediation is impossible.
+
+chapter4-Q89   Hold   (previous key A)
+You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a BYOD workforce that work equally from the company offices and their own homes or other locations. The policies also allow users to select which APIs they install and use on their own devices in order to access and manipulate company data. Of the following, what is a security control you’d like to implement to offset the risk(s) incurred by this practice?
+A. Regular and widespread integrity checks on sampled data throughout the managed environment
+B. More extensive and granular background checks on all employees, particularly new hires
+C. Inclusion of references to all applicable regulations in the policy documents
+D. Increased enforcement of separation of duties for all workflows
+Sampled integrity checks address unauthorized changes. The scenario also allows other threats, so specify the risk the control must reduce.
+
+chapter4-Q90   Hold   (previous key C)
+You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a BYOD workforce that work equally from the company offices and their own homes or other locations. The policies also allow users to select which APIs they install and use on their own devices in order to access and manipulate company data. Of the following, what is a security control you’d like to implement to offset the risk(s) incurred by this practice?
+A. Enact secure connections between the user devices and the cloud environment using end-to-end encryption.
+B. Enact secure connections between the user devices and the cloud environment using link encryption.
+C. Employ additional user training.
+D. Tunnel all connections with a VPN.
+Encryption, tunneling, and training address different BYOD risks. Specify interception, user error, or untrusted application access.
+
+chapter4-Q110   Hold   (previous key A)
+Dynamic testing of software is perhaps most useful for ________.
+A. Simulating negative test cases
+B. Finding errors in the source code
+C. Determining the effect of social engineering
+D. Penetration tests
+Dynamic testing can exercise negative cases and can form part of a penetration test. The stem lacks a criterion for choosing.
+
+chapter5-Q6   Hold   (previous key B)
+Which of the following factors would probably most affect the design of a cloud data center?
+A. Geographic location
+B. Functional purpose
+C. Cost
+D. Intended customers
+Functional purpose is a reasonable design input, but neither workload requirements nor constraints establish which factor dominates.
+
+chapter5-Q9   Hold   (previous key D)
+You are the security officer for a small cloud provider offering public cloud IaaS; your clients are predominantly from the education sector, located in North America. Of the following technology architecture traits, which is probably the one your organization would most likely want to focus on?
+A. Reducing mean time to repair (MTTR)
+B. Reducing mean time between failure (MTBF)
+C. Reducing the recovery time objective (RTO)
+D. Automating service enablement
+An education-sector customer base alone establishes no priority between provisioning speed and recovery time.
+
+chapter5-Q13   Hold   (previous key B)
+You are the security manager for a small retail business involved mainly in direct e-commerce transactions with individual customers (members of the public). The bulk of your market is in Asia, but you do fulfill orders globally. Your company has its own data center located within its headquarters building in Hong Kong, but it also uses a public cloud environment for contingency backup and archiving purposes. Your cloud provider is changing its business model at the end of your contract term, and you have to find a new provider. In choosing providers, which Tier of the Uptime Institute rating system should you be looking for?
+A. 1
+B. 3
+C. 4
+D. 8
+A tier decision needs the required maintenance and fault-tolerance capabilities. Retail geography supplies neither.
+
+chapter5-Q14   Hold   (previous key C)
+You are the security manager for a small retail business involved mainly in direct e-commerce transactions with individual customers (members of the public). The bulk of your market is in Asia, but you do fulfill orders globally. Your company has its own data center located within its headquarters building in Hong Kong, but it also uses a public cloud environment for contingency backup and archiving purposes. Your cloud provider is changing its business model at the end of your contract term, and you have to find a new provider. In choosing providers, which of the following functionalities will you consider absolutely essential?
+A. DDoS protections
+B. Constant data mirroring
+C. Encryption
+D. Hashing
+Encryption is reasonable for confidential backups. The scenario omits data classification, integrity requirements, and the threat to prioritize.
+
+chapter5-Q17   Hold   (previous key C)
+When designing a cloud data center, which of the following aspects is not necessary to ensure continuity of operations during contingency operations?
+A. Access to clean water
+B. Broadband data connection
+C. Extended battery backup
+D. Physical access to the data center
+Cooling, power autonomy, communications, and staffing depend on the facility design and contingency duration.
+
+chapter5-Q18   Hold   (previous key D)
+You are the security manager for a small surgical center. Your organization is reviewing upgrade options for its current, on-premises data center. In order to best meet your needs, which one of the following options would you recommend to senior management?
+A. Building a completely new data center
+B. Leasing a data center that is currently owned by another firm
+C. Renting private cloud space in a Tier 2 data center
+D. Staying with the current data center
+No workload, availability target, capacity gap, or budget distinguishes the four facility options.
+
+chapter5-Q20   Hold   (previous key B)
+When building a new data center in a rural setting, which of the following is probably the most restrictive aspect?
+A. Natural disasters
+B. Staffing
+C. Availability of emergency services
+D. Municipal codes
+Rural staffing, emergency response, and local restrictions can each constrain a site. Supply site-specific facts.
+
+chapter5-Q24   Hold   (previous key B)
+Setting thermostat controls by measuring the ________ temperature will result in the highest energy costs.
+A. Server inlet
+B. Return air
+C. Under-floor
+D. External ambient
+Energy use depends on setpoints, airflow, and control strategy. Sensor location alone cannot establish the highest cost.
+
+chapter5-Q25   Hold   (previous key D)
+Heating, ventilation, and air conditioning (HVAC) systems cool the data center by pushing warm air into ________.
+A. The server inlets
+B. Underfloor plenums
+C. HVAC intakes
+D. The outside world
+Return-air paths and heat rejection depend on the cooling design. Expelling indoor air outdoors is not universal.
+
+chapter5-Q36   Hold   (previous key D)
+Which of these characteristics of a virtualized network adds risks to the cloud environment?
+A. Redundancy
+B. Scalability
+C. Pay-per-use
+D. Self-service
+Self-service can enable unauthorized changes, but scalability can also amplify exposure. Specify the threat under evaluation.
+
+chapter5-Q45   Hold   (previous key D)
+Which of the following cloud data center functions do not have to be performed on isolated networks?
+A. Customer access provision
+B. Management system control interface
+C. Storage controller access
+D. Customer production activities
+Customer production networks can require isolation too. Specify whether isolation means separating management traffic or separating tenants.
+
+chapter5-Q50   Hold   (previous key D)
+When cloud computing professionals use the term ping, power, pipe, which of the following characteristics is not being described?
+A. Logical connectivity
+B. Human interaction
+C. Electricity
+D. HVAC
+The shorthand lacks an agreed mapping to these four choices in the stem. Define each term or ask about a specific utility.
+
+chapter5-Q54   Hold   (previous key A)
+What aspect of data center planning occurs first?
+A. Logical design
+B. Physical design
+C. Audit
+D. Policy revision
+Logical design may precede physical design, but a defined planning lifecycle is needed to order policy review and audit.
+
+chapter5-Q64   Hold   (previous key D)
+A loosely coupled storage cluster will have performance and capacity limitations based on the ________.
+A. Physical backplane connecting it
+B. Total number of nodes in the cluster
+C. Amount of usage demanded
+D. The performance and capacity in each node
+Per-node capability and node count can both constrain a cluster. Specify the bottleneck and scaling assumption.
+
+chapter5-Q70   Hold   (previous key B)
+A honeypot can be used for all the following purposes except ________.
+A. Gathering threat intelligence
+B. Luring attackers
+C. Distracting attackers
+D. Delaying attackers
+Luring attackers is a purpose of a honeypot. The other listed uses are also plausible, leaving no clear exception.
+
+chapter5-Q77   Hold   (previous key B)
+When applying patches, it is necessary to do all of the following except ________.
+A. Test the patch in a sandbox that simulates the production environment
+B. Put the patch through the formal change management process
+C. Be prepared to roll back to the last known good build
+D. Inform users of any impact/interruptions
+Formal change control is compatible with patching, including emergency change procedures. No universal exception follows.
+
+chapter5-Q101   Hold   (previous key C)
+You are a consultant, performing an external security review on a large manufacturing firm. You determine that its newest assembly plant, which cost $24 million, could be completely destroyed by a fire but that a fire suppression system could effectively protect the plant. The fire suppression system costs $15 million. An insurance policy that would cover the full replacement cost of the plant costs $1 million per month. What is the annual rate of occurrence (ARO) in this scenario?
+A. 12
+B. $24 million
+C. 1
+D. $10 million
+The scenario gives asset value and costs, but no fire frequency. Neither annual insurance cost nor payment count determines ARO.
+
+chapter5-Q102   Restore D   (previous key D)
+You are a consultant performing an external security review on a large manufacturing firm. You determine that its newest assembly plant, which cost $24 million, could be completely destroyed by a fire but that a fire suppression system could effectively protect the plant. The fire suppression system costs $15 million. An insurance policy that would cover the full replacement cost of the plant costs $1 million per month. What would you recommend?
+A. Accept the risk of fire, and save money by not spending anything on controls/ countermeasures.
+B. Get the fire suppression system.
+C. Get the insurance policy.
+D. It is impossible to decide from this information.
+The costs alone do not establish the best risk treatment. Fire frequency, control effectiveness, and the comparison period affect the decision.
+
+chapter6-Q18   Hold   (previous key D)
+Which of the following countries does not have a federal privacy law that complies with the EU Data Directive/Privacy Regulation?
+A. Argentina
+B. Israel
+C. Australia
+D. Brazil
+The question conflates national privacy legislation, substantive compliance, and an EU adequacy finding. Ask about one legal test on a stated date. [4]
+
+chapter6-Q34   Hold   (previous key D)
+An audit scoping statement might include constraints on all of the following aspects of an environment except ________.
+A. Limitation on destructive techniques
+B. Prohibition of all personnel interviews
+C. Prohibition on access to the production environment
+D. Mandate of particular time zone review
+Scope can address methods, interviews, environments, and time windows. An unusual constraint can still be agreed.
+
+chapter6-Q43   Hold   (previous key D)
+You are the security manager for a retail sales company that uses an SaaS public cloud service. One of your employees uploads sensitive information they were not authorized to put in the cloud. An administrator working for the cloud provider accesses that information and uses it for an illegal purpose, benefiting the administrator and causing harm to your organization. After you perform all the incident-response activity related to the situation, your organization determines that the price of the damage was US$125,000. Your organization sues the cloud provider, and the jury determines that your organization shares in the blame (liability) for the loss because it was your employee performing an unauthorized action that created the situation. If the jury determines that 25 percent of the evidence shows that the situation was your organization’s fault and 75 percent of the evidence shows that the situation was the cloud provider’s fault, what is the likely outcome?
+A. Your organization owes the cloud provider $31,250
+B. The cloud provider owes your organization $93,750
+C. Neither side owes the other party anything
+D. The cloud provider owes your organization $125,000
+Under proportional allocation, 75% of $125,000 is $93,750 (B). The stem supplies no governing liability rule, so the award cannot be keyed as written.
+
+chapter6-Q63   Hold   (previous key A)
+Which of the following is probably the most volatile form of data that might serve a forensic purpose?
+A. Virtual instance RAM
+B. Hardware RAM
+C. Hypervisor logs
+D. Drive storage
+Guest RAM and physical RAM can both be volatile. Specify an event such as instance termination and what remains collectible.
+
+chapter6-Q65   Correct to D   (previous key C)
+The Reporting phase of forensic investigation usually involves presenting findings to ________.
+A. Senior management
+B. Regulators
+C. The court
+D. Stakeholders
+Stakeholders is the inclusive audience. A court is one possible recipient, while operational investigations may report to incident responders or management. [5]
+
+chapter7-Q17   Hold   (previous key C)
+Bob is designing a data center to support his organization, a financial services firm. What Uptime Institute Tier rating should Bob try to attain in order to meet his company’s needs without adding extraneous costs?
+A. 1
+B. 2
+C. 3
+D. 4
+Industry alone does not specify a facility tier. State whether concurrent maintainability or fault tolerance is required.
+
+chapter7-Q48   Hold   (previous key B)
+All of the following are activities that should be performed when capturing and maintaining an accurate, secure system baseline except ________.
+A. Remove all nonessential programs from the baseline image
+B. Exclude the target system you intend to baseline from any scheduled updates/patching used in production systems
+C. Include the baseline image in the asset inventory/configuration management database
+D. Configure the host OS according to the baseline requirements
+Temporarily freezing a reference image can be appropriate. Distinguish image capture from ongoing patching of production systems.
+
+chapter7-Q58   Hold   (previous key C)
+You are the security manager for a small European appliance rental company. The senior management of your company is considering cloud migration for the production environment, which handles marketing, billing, and logistics. Which cloud deployment model should you be most likely to recommend?
+A. Private cloud
+B. Community cloud
+C. Public cloud
+D. Hybrid cloud
+Marketing, billing, and logistics can run under several deployment models. Add tenancy, control, or economic requirements.
+
+chapter7-Q69   Hold   (previous key A)
+You are the security manager for a small application development company. Your company is considering the use of the cloud for software testing purposes. Which of the following traits of cloud functionality is probably the most crucial, in terms of deciding which cloud provider you will choose?
+A. Portability
+B. Interoperability
+C. Resiliency
+D. Governance
+Portability concerns moving a workload. Interoperability concerns systems working together. Specify which property the testing workflow depends on.
+
+chapter7-Q87   Restore D   (previous key D)
+Which of the following common aspects of cloud computing can aid in audit efforts?
+A. Scalability
+B. Virtualization
+C. Multitenancy
+D. Metered self-service
+Usage metering provides records that can support an audit. NIST calls the underlying cloud characteristic measured service. [2]
+
+chapter7-Q100   Hold   (previous key B)
+In container virtualization, unlike standard virtualization, what is not included?
+A. Hardware emulation
+B. OS replication
+C. A single kernel
+D. The possibility for multiple containers
+Typical containers share a host kernel and do not emulate hardware. A and B therefore both fit the comparison.
+
+chapter7-Q121   Hold   (previous key A)
+You are the security director for a chain of automotive repair centers across several states. Your company uses a cloud SaaS provider, for business functions that cross several of the locations of your facilities, such as: 1) ordering parts 2) logistics and inventory 3) billing, and 4) marketing. The manager at one of your newest locations reports that there is a competing car repair company that has a logo that looks almost exactly like the one your company uses. What will most likely affect the determination of who has ownership of the logo?
+A. Whoever first used the logo
+B. The jurisdiction where both businesses are using the logo simultaneously
+C. Whoever first applied for legal protection of the logo
+D. Whichever entity has the most customers that recognize the logo
+Trademark priority depends on the jurisdiction and relevant facts. Specify the jurisdiction and whether priority of use or registration is being tested.
+
+chapter7-Q124   Hold   (previous key B)
+Which of the following countries has a national privacy law that conforms to EU legislation?
+A. The United States
+B. Australia
+C. Jamaica
+D. Honduras
+A national privacy law and EU adequacy are different criteria. Replace the comparison with a dated, precisely defined legal question. [4]
+
+chapter8-Q4   Hold   (previous key A)
+You are the IT director for an automotive parts supply distribution service; your company wants to operate a production environment in the cloud. Your company wants to install its own software solutions in a managed environment to decrease the cost of purchasing and maintaining the hardware of a data center. You should most likely be considering a(n) ________ offering.
+A. IaaS
+B. PaaS
+C. SaaS
+D. Hybrid
+IaaS can support installing arbitrary software, while PaaS can run customer applications. Specify whether the customer needs guest OS control. [2]
+
+chapter8-Q15   Restore C   (previous key C)
+What is the business advantage of shifting from capital expenditure in an on-premises environment to the operating expenditures of a cloud environment?
+A. Reduces the overall cost
+B. Reduces tax exposure
+C. Reduces cash flow risks
+D. Increases profit
+Removing a large upfront hardware purchase can reduce short-term cash-flow pressure. Total cost, profit, and tax savings are not guaranteed.
+
+chapter8-Q18   Hold   (previous key B)
+Which technology is most associated with tunneling?
+A. IPSec
+B. GRE
+C. IaaS
+D. XML
+GRE is a tunneling protocol, and IPsec also supports tunnel mode. Ask which protocol encapsulates traffic without inherently providing encryption.
+
+chapter8-Q40   Hold   (previous key C)
+You are the security officer for a company operating a production environment in the cloud. Your company’s assets have a high degree of sensitivity/value, and your company has decided to retain control/ownership of the encryption key management system. In order to do so, your company will have to have which of the following cloud service/ deployment models?
+A. Public
+B. IaaS
+C. Hybrid
+D. SaaS
+Customer-managed keys do not require hybrid cloud or a particular service model. None of the four options is necessary. [2]
+
+chapter8-Q94   Hold   (previous key D)
+You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting a customer-facing production environment. Many of your end users are located in the European Union and will provide personal data as they utilize your software. Your company will not be allowed to use a cloud data center in which of the following countries?
+A. Japan
+B. Australia
+C. Belgium
+D. Chile
+The available destinations alone do not determine whether a transfer is permitted. Specify the recipient and legal basis. [4]
+
+chapter8-Q95   Hold   (previous key C)
+You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting a customer-facing production environment. Many of your end users are located in the European Union, and will provide personal data as they utilize your software. Your company will not be allowed to use a cloud data center in which of the following countries?
+A. Argentina
+B. Israel
+C. Korea
+D. Switzerland
+A country-only prohibition omits transfer mechanisms and the scope of any adequacy decision. [4]
+
+chapter8-Q96   Hold   (previous key D)
+You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting a customer-facing production environment. Many of your end users are located in the European Union and will provide personal data as they utilize your software. Your company will not be allowed to use a cloud data center in which of the following countries?
+A. Canada
+B. Singapore
+C. France
+D. Kenya
+A country without an adequacy decision can still receive data under other lawful mechanisms. No single prohibition follows. [4]
+
+chapter8-Q100   Hold   (previous key C)
+In order for American companies to process personal data belonging to EU citizens, they must comply with the Privacy Shield program. The program is administered by the US Department of Transportation and the ________.
+A. US State Department
+B. Fish and Wildlife Service
+C. Federal Trade Commission
+D. Federal Communication Commission
+The mandatory Privacy Shield premise is obsolete. A historical question would need to distinguish program administration from enforcement. [4]
+
+chapter8-Q105   Hold   (previous key D)
+A cloud provider might only release SOC 2, Type 2 reports to ________.
+A. Regulators
+B. The public
+C. Potential customers
+D. Current customers
+Eligibility to receive a restricted-use SOC 2 report depends on the intended users and their knowledge. Customer status alone does not settle it.
+
+chapter8-Q115   Hold   (previous key D)
+Which of the following is an example of true multifactor authentication?
+A. Having a login that requires both a password and a PIN
+B. Using a thumbprint and voice recognition software for access control
+C. Presenting a credit card along with a Social Security card
+D. Signing a personal check
+Signing a check does not establish that two independent authentication factors were verified. Offer an example such as a hardware key plus a PIN.
+
+References
+[1] OWASP Top 10 (2013) https://wiki.owasp.org/images/f/f8/OWASP_Top_10_-_2013.pdf
+[2] NIST definition of cloud computing https://csrc.nist.gov/pubs/sp/800/145/final
+[3] GDPR Article 4(2) https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng
+[4] European Commission, international transfer mechanisms https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/rules-international-data-transfers_en
+[5] NIST SP 800-86, section 3.4 https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf

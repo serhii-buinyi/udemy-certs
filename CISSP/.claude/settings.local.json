@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 append_q.py ch11_batch3.json)",
+      "Bash(python3 append_q.py ch11_batch4.json)",
+      "Bash(grep -n -A6 '^## Q3 \\\\|^## Q3$\\\\|^## Q4 \\\\|^## Q7 ' chapter12_practice_test4_questions_answers.md)",
+      "Bash(python3 append_q.py ch12_batch2.json)",
+      "Bash(python3 append_q.py ch12_batch3.json)",
+      "Bash(python3 append_q.py ch12_batch4.json)",
+      "Bash(python3 append_q.py ch12_batch6.json)",
+      "Bash(python3 append_q.py ch12_batch7.json)",
+      "Bash(python3 append_q.py ch12_batch10.json)",
+      "Bash(python3 append_q.py ch12_batch11.json)",
+      "Bash(python3 append_q.py ch12_batch13.json)",
+      "Bash(python3 append_q.py ch9_batch1.json)",
+      "Bash(python3 append_q.py ch9_batch4.json)",
+      "Bash(python3 append_q.py ch9_batch6.json)",
+      "Bash(python3 append_q.py ch7_batch1.json)"
+    ]
+  }
+}

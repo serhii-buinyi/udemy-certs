@@ -1,0 +1,1570 @@
+[
+ {
+  "id": "chapter4-Q1",
+  "question": "ISO 27034 mandates a framework for application security within an organization. According to the standard, each organization should have a(n) ________, and each application within the organization should have its own ________.",
+  "answers": [
+   "Organizational Normative Framework (ONF), Application Normative Framework (ANF)",
+   "Application Normative Framework (ANF), Organizational Normative Framework (ONF)",
+   "Standard Application Security (SAS), Application Normative Framework (ANF)",
+   "Organizational Normative Framework (ONF), Standard Application Security (SAS)"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The whole organization has one big rulebook (ONF). Each app has its own small rule card taken from it (ANF). The organizational normative framework establishes common application security rules. An application normative framework selects and adapts those rules for one application.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q2",
+  "question": "According to ISO 27034, there is one Organizational Normative Framework (ONF) in the organization, and ________ Application Normative Framework (ANF(s)) for each application within that organization.",
+  "answers": [
+   "Many",
+   "Three",
+   "No",
+   "One"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "One app gets one rule card. So each application has one ANF. The organizational normative framework establishes common application security rules. An application normative framework selects and adapts those rules for one application.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q3",
+  "question": "What language is used in the simple object access protocol (SOAP) application design protocol?",
+  "answers": [
+   "HTML",
+   "X.509",
+   "XML",
+   "HTTP"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "SOAP messages are written in XML, like letters that must follow a strict form. XML represents structured data using named elements and attributes. A SOAP envelope and a SAML assertion can both use XML while serving different purposes.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q4",
+  "question": "Typically, REST interactions do not require ________.",
+  "answers": [
+   "Credentials",
+   "Sessions",
+   "Servers",
+   "Clients"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "REST doesn't remember you between visits. Each request carries everything needed, so no session is required. SOAP defines an XML messaging envelope. REST organizes interactions around resources and can use multiple representations, including JSON and XML.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q5",
+  "question": "REST APIs use ________ protocol verbs.",
+  "answers": [
+   "HTML",
+   "HTTP",
+   "XML",
+   "ASCII"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "REST uses the web's action words: GET, POST, PUT and DELETE. Those belong to HTTP. HTTP defines application messages such as requests with methods, paths, and headers. Inspecting those fields requires more protocol knowledge than filtering only on a port number.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q6",
+  "question": "The architecture of the World Wide Web, as it works today, is ________.",
+  "answers": [
+   "JSON",
+   "DoS",
+   "REST",
+   "XML"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The web works in the REST style: ask for a thing by its address and get it. SOAP defines an XML messaging envelope. REST organizes interactions around resources and can use multiple representations, including JSON and XML.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q7",
+  "question": "RESTful responses can come from the server in ________ or ________ formats.",
+  "answers": [
+   "XML, JSON",
+   "HTTP, X.509",
+   "ASCII, text",
+   "HTML, XML"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "REST answers usually come in XML or JSON, two ways of neatly writing data. SOAP defines an XML messaging envelope. REST organizes interactions around resources and can use multiple representations, including JSON and XML.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q8",
+  "question": "Which of the following is an informal industry term for moving applications from a legacy environment into the cloud?",
+  "answers": [
+   "Instantiation",
+   "Porting",
+   "Grandslamming",
+   "Forklifting"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Forklifting means picking up the whole thing and putting it down elsewhere, like moving a box without unpacking. Evaluate identity, dependencies, logging, and performance in the target environment. Moving the same application binary does not guarantee that the original operating assumptions still hold.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q9",
+  "question": "Developers creating software for the cloud environment should bear in mind cloud-specific risks such as ________ and ________.",
+  "answers": [
+   "DoS and DDoS",
+   "Multitenancy and third-party administrators",
+   "Unprotected servers and unprotected clients",
+   "Default configurations and user error"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In the cloud you share with strangers, and strangers run the machines. App builders must plan for both. Evaluate identity, dependencies, logging, and performance in the target environment. Moving the same application binary does not guarantee that the original operating assumptions still hold.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q10",
+  "question": "When an organization considers cloud migrations, the organization’s software developers will need to know which ________ and which ________ the organization will be using, in order to properly and securely create suitable applications.",
+  "answers": [
+   "Geographic location, native language",
+   "Legal restrictions, specific ISP",
+   "Service model, deployment model",
+   "Available bandwidth, telecommunications country code"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Builders must know which cloud kind (IaaS, PaaS, SaaS) and whether it's public or private, like knowing the size of a lot before building a house. Evaluate identity, dependencies, logging, and performance in the target environment. Moving the same application binary does not guarantee that the original operating assumptions still hold.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q11",
+  "question": "Which of the following is perhaps the best method for reducing the risk of a specific application not delivering the proper level of functionality and performance when it is moved from the legacy environment into the cloud?",
+  "answers": [
+   "Remove the application from the organization’s production environment, and replace it with something else.",
+   "Negotiate and conduct a trial run in the cloud environment for that application before permanently migrating.",
+   "Make sure the application is fully updated and patched according to all vendor specifications.",
+   "Run the application in an emulator."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Try the shoes on before you buy them. A trial run shows whether the app works in the cloud. Evaluate identity, dependencies, logging, and performance in the target environment. Moving the same application binary does not guarantee that the original operating assumptions still hold.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q12",
+  "question": "Software developers designing applications for the cloud should expect to include options to ensure all of the following capabilities except ________.",
+  "answers": [
+   "Encryption of data at rest",
+   "Encryption of data in transit",
+   "Data masking",
+   "Hashing database fields"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Locking stored data, locking moving data and masking are expected. Hashing each database field would make it hard to use. Evaluate identity, dependencies, logging, and performance in the target environment. Moving the same application binary does not guarantee that the original operating assumptions still hold.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q13",
+  "question": "In a PaaS model, who should most likely be responsible for the security of the applications in the production environment?",
+  "answers": [
+   "Cloud customer",
+   "Cloud provider",
+   "Regulator",
+   "Programmers"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In PaaS you bring the app, so you guard it. The provider guards the platform underneath. Evaluate identity, dependencies, logging, and performance in the target environment. Moving the same application binary does not guarantee that the original operating assumptions still hold.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q14",
+  "question": "In the testing phase of the software development life cycle (SDLC), software performance and ________ should both be reviewed.",
+  "answers": [
+   "Quality",
+   "Brevity",
+   "Requirements",
+   "Security"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A toy should work well and also be safe. Test both performance and security. Evaluate identity, dependencies, logging, and performance in the target environment. Moving the same application binary does not guarantee that the original operating assumptions still hold.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q15",
+  "question": "Regardless of which model the organization uses for system development, in which phase of the SDLC will user input be requested and considered?",
+  "answers": [
+   "Define",
+   "Design",
+   "Develop",
+   "Detect"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In Define you ask the users, \"what do you want?\" It's like taking the order before cooking. During requirements definition, stakeholders clarify what the application must accomplish and what constraints apply. Those requirements later become criteria for design and acceptance.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q16",
+  "question": "Which phase of the SDLC is most likely to involve crypto-shredding?",
+  "answers": [
+   "Define",
+   "Design",
+   "Test",
+   "Disposal"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Disposal is throwing away, and crypto-shredding is the safe way to throw away data. Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q17",
+  "question": "Where are business requirements most likely to be mapped to software construction?",
+  "answers": [
+   "Define",
+   "Design",
+   "Test",
+   "Secure Operations"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In Define you turn what the business wants into what the software must do. **⚠️ Less certain:** Design (B) is plausible, but the book's index marks Define on this page.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q18",
+  "question": "All of the following are usually nonfunctional requirements except ________.",
+  "answers": [
+   "Color",
+   "Sound",
+   "Security",
+   "Function"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Function is what it does. Color, sound and security describe how it looks or behaves. Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q19",
+  "question": "Designers making applications for the cloud have to take into consideration risks and operational constraints that did not exist or were not as pronounced in the legacy environment. Which of the following is an element cloud app designers may have to consider incorporating in software for the cloud that might not have been as important in the legacy environment?",
+  "answers": [
+   "IAM capability",
+   "DDoS resistance",
+   "Encryption for data at rest and in motion",
+   "Field validation"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Data sits and travels in other people's places, so locking it matters more. Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q20",
+  "question": "Designers making applications for the cloud have to take into consideration risks and operational constraints that did not exist or were not as pronounced in the legacy environment. Which of the following is an element cloud app designers may have to consider incorporating in software for the cloud that might not have been as important in the legacy environment?",
+  "answers": [
+   "Application isolation",
+   "Inference framing",
+   "Known secure library components",
+   "Testing that uses known bad data"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "With neighbors on the same machine, each app needs its own walls. Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q21",
+  "question": "Designers making applications for the cloud have to take into consideration risks and operational constraints that did not exist or were not as pronounced in the legacy environment. Which of the following is an element cloud app designers may not be able to use as readily in the cloud environment as it was deployed in the legacy environment?",
+  "answers": [
+   "Cryptography",
+   "STRIDE testing",
+   "Field validation",
+   "Logging"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Logs may live on the provider's machines, so you can't always get them. Useful records identify who performed which action, when it happened, and what resource was affected. Time synchronization and integrity protection make later reconstruction more reliable.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q22",
+  "question": "All of these can affect the quality of service expected from an application except ________.",
+  "answers": [
+   "Encryption",
+   "Egress monitoring",
+   "Anti-malware tools",
+   "Use of known secure libraries/components"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Safe building blocks don't slow you down. Locking, checking and scanning take time. Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q23",
+  "question": "The possibility that a user could gain access or control of an application so as to take on administrator or management capabilities is called ________.",
+  "answers": [
+   "Inversion",
+   "Spoofing",
+   "Repudiation",
+   "Escalation of privilege"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Going from normal user to boss without permission is escalation of privilege, like a student sneaking into the principal's chair. STRIDE classifies threats by their effect. For example, unauthorized privilege gain is elevation of privilege; modifying stored data without authorization is tampering.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q24",
+  "question": "Which of the following is not checked when using the STRIDE threat model?",
+  "answers": [
+   "The ability of users to gain administrative access rights without proper permission",
+   "The ability of internal personnel to trigger business continuity/disaster recovery activities",
+   "The ability of a participant in a transaction to refute that they’ve taken part in the transaction",
+   "The ability of an unauthorized user to pretend to be an authorized user"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "STRIDE looks at pretending, changing, denying, leaking, blocking and gaining power. Starting emergency plans isn't in it. STRIDE classifies threats by their effect. For example, unauthorized privilege gain is elevation of privilege; modifying stored data without authorization is tampering.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q25",
+  "question": "It is very likely that your organization’s users will utilize unapproved APIs, especially in a BYOD environment, because ________.",
+  "answers": [
+   "Users are constantly trying to break the security of your environment",
+   "APIs can’t ever be secure",
+   "Hackers are constantly infiltrating all APIs",
+   "Users enhance their productivity however they can"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "People aren't bad; they just want to finish work faster, so they grab any handy tool. Identify the asset and the unwanted action first. For example, unauthorized privilege gain needs an access control, while reconstructing actions later needs attributable event records.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q26",
+  "question": "Many current software developers are not aware of security problems within the programs they’re creating because ________.",
+  "answers": [
+   "Young programmers are not nearly as disciplined in their coding practices as older programmers",
+   "Many current programmers don’t write code line by line and instead use code component libraries",
+   "Coding languages have not been secure for 20 years",
+   "Users are not clear in defining their requirements at the outset of the SDLC"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Many builders use ready-made blocks and don't look inside, so they don't see the cracks. Identify the asset and the unwanted action first. For example, unauthorized privilege gain needs an access control, while reconstructing actions later needs attributable event records.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q27",
+  "question": "What is the most secure form of code testing and review?",
+  "answers": [
+   "Open source",
+   "Proprietary/internal",
+   "Neither open source nor proprietary",
+   "Combination of open source and proprietary"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Your own team looks closely and the whole world looks too. More eyes find more bugs. Identify the asset and the unwanted action first. For example, unauthorized privilege gain needs an access control, while reconstructing actions later needs attributable event records.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q28",
+  "question": "What is the major difference between authentication/authorization?",
+  "answers": [
+   "Code verification/code implementation",
+   "Identity validation/access permission",
+   "Inverse incantation/obverse instantiation",
+   "User access/privileged access"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Authentication asks \"who are you?\" and authorization asks \"what may you do?\" Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q29",
+  "question": "Access should be based on ________.",
+  "answers": [
+   "Regulatory mandates",
+   "Business needs and acceptable risk",
+   "User requirements and management requests",
+   "Optimum performance and security provision"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Give a key only if the job needs it and the danger is acceptable. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q30",
+  "question": "Who should determine which users have access to which specific objects?",
+  "answers": [
+   "The cloud provider",
+   "Senior management",
+   "Data owners",
+   "System administrators"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The owner of the toys decides who may play with them. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q31",
+  "question": "All of the following are identity federation standards commonly found in use today except ________.",
+  "answers": [
+   "WS-Federation",
+   "OpenID",
+   "OAuth",
+   "PGP"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "PGP is for scrambling emails. The others help websites share logins. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q32",
+  "question": "Which of the following is a federation standard/protocol that does not rely on SOAP/ SAML/XML?",
+  "answers": [
+   "WS-Federation",
+   "OpenID Connect",
+   "SOC 2",
+   "OWASP"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "OpenID Connect uses simpler JSON messages and OAuth, not the heavy XML ones. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q33",
+  "question": "Authentication mechanisms typically include any or all of the following except ________.",
+  "answers": [
+   "Something you know",
+   "Someone you know",
+   "Something you have",
+   "Something you are"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Proof comes from what you know, have or are. Your friend isn't a proof. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q34",
+  "question": "Which of the following constitutes a multifactor authentication process/procedure?",
+  "answers": [
+   "Using an ATM to get cash with your credit/debit card",
+   "Using a password and PIN to log in to a website",
+   "Presenting a voice sample and fingerprint to access a secure facility",
+   "Displaying a Social Security card and a credit card"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The card is something you have and the PIN is something you know. Two different kinds make multifactor. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q35",
+  "question": "Typically, multifactor authentication should be used ________.",
+  "answers": [
+   "In every IT transaction",
+   "For high-risk operations and data that is particularly sensitive",
+   "When remote users are logging into the cloud environment",
+   "Only in the legacy environment"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Extra checks are for treasure, not for every cookie. Use them where danger is high. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q36",
+  "question": "A web application firewall (WAF) usually operates at layer ________ of the OSI model.",
+  "answers": [
+   "2",
+   "3",
+   "7",
+   "Q"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Layer 7 is the application layer, where web pages live. That's where a WAF works. An application-layer control can interpret a request's structure and operation. Its visibility depends on the supported protocol and where any traffic encryption terminates.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q37",
+  "question": "A web application firewall (WAF) can understand and act on ________ traffic.",
+  "answers": [
+   "Malicious",
+   "SMTP",
+   "ICMP",
+   "HTTP"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A web application firewall can interpret HTTP methods, paths, headers, and request bodies. That lets it apply rules about application content that a firewall filtering only by IP address and port cannot apply.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q38",
+  "question": "WAFs can be used to reduce the likelihood that ________ attacks will be successful.",
+  "answers": [
+   "Social engineering",
+   "Physical theft",
+   "Obverse inflection",
+   "Cross-site scripting"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A WAF reads web traffic and can spot sneaky scripts like cross-site scripting. An application-layer control can interpret a request's structure and operation. Its visibility depends on the supported protocol and where any traffic encryption terminates.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q39",
+  "question": "A database activity monitor (DAM) tool usually operates at layer ________ of the OSI model.",
+  "answers": [
+   "2",
+   "3",
+   "7",
+   "Q"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A DAM understands database talk, which happens at layer 7, the application layer. An application-layer control can interpret a request's structure and operation. Its visibility depends on the supported protocol and where any traffic encryption terminates.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q40",
+  "question": "Database activity monitors (DAMs) can be used to reduce the potential success of ________ attacks.",
+  "answers": [
+   "SQL injection",
+   "Cross-site scripting",
+   "Insecure direct-object reference",
+   "Social engineering"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "A DAM watches the questions sent to the database, so it can stop SQL injection. An application-layer control can interpret a request's structure and operation. Its visibility depends on the supported protocol and where any traffic encryption terminates.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q41",
+  "question": "This security tool can do content inspection of SFTP communications.",
+  "answers": [
+   "WAF",
+   "DAM",
+   "XML gateway",
+   "SSO"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "An XML gateway can look inside transferred files such as SFTP traffic. An application-layer control can interpret a request's structure and operation. Its visibility depends on the supported protocol and where any traffic encryption terminates.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q42",
+  "question": "In order to deploy a set of microservices to clients instead of building one monolithic application, it is best to use a(n) ________ to coordinate client requests.",
+  "answers": [
+   "XML gateway",
+   "API gateway",
+   "WAF",
+   "DAM"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "An API gateway is like a receptionist who sends each visitor to the right little office. An application-layer control can interpret a request's structure and operation. Its visibility depends on the supported protocol and where any traffic encryption terminates.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q43",
+  "question": "Firewalls can detect attack traffic by using all these methods except ________.",
+  "answers": [
+   "Known past behavior in the environment",
+   "Identity of the malicious user",
+   "Point of origination",
+   "Signature matching"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A firewall sees where traffic is from and what it looks like, but not the name of the bad person. An application-layer control can interpret a request's structure and operation. Its visibility depends on the supported protocol and where any traffic encryption terminates.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q44",
+  "question": "TLS provides ________ and ________ for communications.",
+  "answers": [
+   "Privacy, security",
+   "Security, optimization",
+   "Privacy, integrity",
+   "Enhancement, privacy"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "TLS hides messages (privacy) and makes sure nobody changed them (integrity). Transport encryption protects a connection between its endpoints. Data can be exposed again after it reaches an endpoint unless separate controls protect it there.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q45",
+  "question": "TLS uses a new ________ for each secure connection.",
+  "answers": [
+   "Symmetric key",
+   "Asymmetric key",
+   "Public-private key pair",
+   "Inverse comparison"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Each new chat gets a fresh shared secret key, so stealing an old one doesn't help. Transport encryption protects a connection between its endpoints. Data can be exposed again after it reaches an endpoint unless separate controls protect it there.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q46",
+  "question": "A virtual private network is used to protect data in transit by ________.",
+  "answers": [
+   "Securing each end of a client-server connection",
+   "Creating an encrypted tunnel between two endpoints",
+   "Encrypting databases",
+   "Restricting key access to only eight parties"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A VPN is a secret tunnel: whatever goes through it can't be seen from outside. Transport encryption protects a connection between its endpoints. Data can be exposed again after it reaches an endpoint unless separate controls protect it there.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q47",
+  "question": "The process of tokenization can be most likened to ________.",
+  "answers": [
+   "Taking a ticket at the sandwich shop and waiting to be called",
+   "Giving your car to a valet and getting a ticket in return",
+   "Buying a ticket to see a movie",
+   "Being issued a ticket by a traffic cop"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "You hand over your valuable car and get a worthless ticket. Only the valet can match the ticket to the car. A token substitutes for the sensitive value. Masking changes what a user or test system sees; preserving format can allow an application to function with reduced exposure.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q48",
+  "question": "Typically, masking data is a way to ________.",
+  "answers": [
+   "Obscure data content while retaining format",
+   "Obscure data format while retaining content",
+   "Secure data content by obscuring access credentials",
+   "Secure data content by obscuring access permissions"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Masking hides the real thing but keeps the shape, like showing ****1234 for a card. A token substitutes for the sensitive value. Masking changes what a user or test system sees; preserving format can allow an application to function with reduced exposure.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q49",
+  "question": "Sandboxing can often be used for ________.",
+  "answers": [
+   "Optimizing the production environment by moving processes that are not frequently used into the sandbox",
+   "Allowing secure remote access for users who need resources in the cloud environment",
+   "Running malware for analysis purposes",
+   "Creating secure subnets of the production environment"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A sandbox is a safe box where a bad bug can wriggle and be studied without escaping. An isolated execution environment limits interaction with the surrounding system. Its network access, credentials, and available data still need deliberate restrictions.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q50",
+  "question": "Sandboxing can often be used for ________.",
+  "answers": [
+   "Testing user awareness and training",
+   "Testing security response capabilities",
+   "Testing software before putting it into production",
+   "Testing regulatory response to new configurations and modifications"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Try new software in the sandbox first, so it can't break real things. An isolated execution environment limits interaction with the surrounding system. Its network access, credentials, and available data still need deliberate restrictions.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q51",
+  "question": "Application virtualization can typically be used for ________.",
+  "answers": [
+   "Running an application in a non-native environment",
+   "Installing updates to a system’s OS",
+   "Preventing escalation of privilege by untrusted users",
+   "Enhancing performance of systems"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "It lets an app run somewhere it wasn't made for, like wearing a space suit underwater. An isolated execution environment limits interaction with the surrounding system. Its network access, credentials, and available data still need deliberate restrictions.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q52",
+  "question": "Application virtualization can typically be used for ________.",
+  "answers": [
+   "Denying access to untrusted users",
+   "Detecting and mitigating DDoS attacks",
+   "Replacing encryption as a necessary control",
+   "Running an application on an endpoint without installing it"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "You can use the app without putting it on your computer, like watching a movie without owning the disc. An isolated execution environment limits interaction with the surrounding system. Its network access, credentials, and available data still need deliberate restrictions.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q53",
+  "question": "Any organization that complies with ISO 27034 will have a maximum of ________ ONF(s).",
+  "answers": [
+   "0",
+   "1",
+   "5",
+   "25"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "One organization, one big rulebook: just one ONF. The organizational normative framework establishes common application security rules. An application normative framework selects and adapts those rules for one application.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q54",
+  "question": "Under ISO 27034, every application within a given organization will have an attendant set of controls assigned to it; the controls for a given application are listed in the ________.",
+  "answers": [
+   "ONF",
+   "ANF",
+   "TTF",
+   "FTP"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The ANF is the app's own card listing its safety controls. The organizational normative framework establishes common application security rules. An application normative framework selects and adapts those rules for one application.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q55",
+  "question": "Static application security testing (SAST) is usually considered a ________ form of testing.",
+  "answers": [
+   "White-box",
+   "Black-box",
+   "Gray-box",
+   "Parched field"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "White-box means you can see inside. SAST reads the code itself. Static analysis inspects an artifact such as source code. Dynamic analysis interacts with running software and can observe failures that depend on configuration or runtime state.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q56",
+  "question": "SAST examines ________.",
+  "answers": [
+   "Software outcomes",
+   "User performance",
+   "System durability",
+   "Source code"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "SAST examines source code, like a teacher checking your written work before you read it aloud. Static analysis inspects an artifact such as source code. Dynamic analysis interacts with running software and can observe failures that depend on configuration or runtime state.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q57",
+  "question": "Dynamic application security testing (DAST) is usually considered a ________ form of testing.",
+  "answers": [
+   "White-box",
+   "Black-box",
+   "Gray-box",
+   "Parched field"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Black-box means you can't see inside. DAST only tries buttons and watches what happens. Static analysis inspects an artifact such as source code. Dynamic analysis interacts with running software and can observe failures that depend on configuration or runtime state.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q58",
+  "question": "DAST checks software functionality in ________.",
+  "answers": [
+   "The production environment",
+   "A runtime state",
+   "The cloud",
+   "An IaaS configuration"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Runtime means while it's running, like testing a bike by riding it. Static analysis inspects an artifact such as source code. Dynamic analysis interacts with running software and can observe failures that depend on configuration or runtime state.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q59",
+  "question": "Vulnerability scans are dependent on ________ in order to function.",
+  "answers": [
+   "Privileged access",
+   "Vulnerability signatures",
+   "Malware libraries",
+   "Forensic analysis"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Scanners look for known bad patterns, like matching wanted posters. Signature-based scanning looks for recognized patterns and can miss unfamiliar flaws. Exercise expected and unexpected inputs to complement the findings of automated scans.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q60",
+  "question": "Due to their reliance on vulnerability signatures, vulnerability scanners will not detect ________.",
+  "answers": [
+   "User error",
+   "Improper control selection",
+   "Cloud vulnerabilities",
+   "Unknown vulnerabilities"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "If nobody has made a wanted poster yet, the scanner doesn't know the crook. Signature-based scanning looks for recognized patterns and can miss unfamiliar flaws. Exercise expected and unexpected inputs to complement the findings of automated scans.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q61",
+  "question": "Penetration testing is a(n) ________ form of security assessment.",
+  "answers": [
+   "Active",
+   "Comprehensive",
+   "Total",
+   "Inexpensive"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Pen testing really tries to break in, rather than only looking. That's active. Signature-based scanning looks for recognized patterns and can miss unfamiliar flaws. Exercise expected and unexpected inputs to complement the findings of automated scans.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q62",
+  "question": "Dynamic software security testing should include ________.",
+  "answers": [
+   "Source code review",
+   "User training",
+   "Penetration testing",
+   "Known bad data"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Give it bad input on purpose, like pouring sand in a toy, to see if it breaks. Signature-based scanning looks for recognized patterns and can miss unfamiliar flaws. Exercise expected and unexpected inputs to complement the findings of automated scans.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q63",
+  "question": "According to OWASP recommendations, active software security testing should include all of the following except ________.",
+  "answers": [
+   "Information gathering",
+   "User surveys",
+   "Configuration and deployment management testing",
+   "Identity management testing"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Asking users' opinions doesn't test security. The others are on OWASP's list. Static analysis examines code without executing it. Dynamic analysis observes a running application; coverage measurements show which code or paths tests exercised.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q64",
+  "question": "According to OWASP recommendations, active software security testing should include all of the following except ________.",
+  "answers": [
+   "Authentication testing",
+   "Authorization testing",
+   "Session management testing",
+   "Privacy review testing"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Privacy review isn't one of OWASP's testing groups; login, permission and session tests are. Static analysis examines code without executing it. Dynamic analysis observes a running application; coverage measurements show which code or paths tests exercised.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q65",
+  "question": "According to OWASP recommendations, active software security testing should include all of the following except ________.",
+  "answers": [
+   "Session initiation testing",
+   "Input validation testing",
+   "Testing for error handling",
+   "Testing for weak cryptography"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "\"Session initiation\" isn't in the list; OWASP has session management instead. Static analysis examines code without executing it. Dynamic analysis observes a running application; coverage measurements show which code or paths tests exercised.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q66",
+  "question": "According to OWASP recommendations, active software security testing should include all of the following except ________.",
+  "answers": [
+   "Business logic testing",
+   "Client-side testing",
+   "Intuition testing",
+   "Information gathering"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "There's no \"intuition testing.\" Tests use evidence, not feelings. Static analysis examines code without executing it. Dynamic analysis observes a running application; coverage measurements show which code or paths tests exercised.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q67",
+  "question": "Static software security testing typically uses ________ as a measure of how thorough the testing was.",
+  "answers": [
+   "Number of testers",
+   "Flaws detected",
+   "Code coverage",
+   "Malware hits"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Code coverage is how much of the code was read, like how many pages of a book you read. Executing a line demonstrates that it was reached. Exercising alternative branches or paths provides different evidence; neither measurement alone proves correct behavior.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q68",
+  "question": "Dynamic software security testing typically uses ________ as a measure of how thorough the testing was.",
+  "answers": [
+   "User coverage",
+   "Code coverage",
+   "Path coverage",
+   "Total coverage"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Path coverage is how many different routes through the program were tried, like paths in a maze. Executing a line demonstrates that it was reached. Exercising alternative branches or paths provides different evidence; neither measurement alone proves correct behavior.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q69",
+  "question": "Software security testing should involve both known good and known bad data in order to simulate both ________ and ________.",
+  "answers": [
+   "Managers, users",
+   "Regulators, users",
+   "Vendors, users",
+   "Users, attackers"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Good data acts like normal users and bad data acts like attackers. Executing a line demonstrates that it was reached. Exercising alternative branches or paths provides different evidence; neither measurement alone proves correct behavior.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q70",
+  "question": "Training programs should be tracked and monitored in order to fulfill both ________ and ________ requirements. Choose the best response.",
+  "answers": [
+   "Business, security",
+   "Regulatory, legal",
+   "User, managerial",
+   "Vendor, supplier"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Keeping records proves to the law and its inspectors that people were trained. **⚠️ Less certain:** Business/security (A) is arguable; the wording is vague.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q71",
+  "question": "Training is typically for ________.",
+  "answers": [
+   "All personnel",
+   "Specific personnel",
+   "Management personnel",
+   "HR personnel"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Training teaches a skill to those who need it, like piano lessons for piano players. Role-specific training teaches a person how to perform a task securely. Awareness material helps a broader audience recognize when a security decision or escalation is needed.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q72",
+  "question": "Awareness training is typically for ________.",
+  "answers": [
+   "All personnel",
+   "Specific personnel",
+   "Management personnel",
+   "HR personnel"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Awareness is for everyone, like a fire safety poster. Role-specific training teaches a person how to perform a task securely. Awareness material helps a broader audience recognize when a security decision or escalation is needed.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q73",
+  "question": "Why is cloud security training particularly important for software developers?",
+  "answers": [
+   "Software developers are the mainstay of every cloud environment.",
+   "You can’t have a cloud environment without software developers.",
+   "Security controls cannot be added to software after the fact and must be included from the very first steps of software development.",
+   "Most modern software developers don’t understand how the code underlying the libraries they use actually works."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Builders use ready-made blocks without knowing what's inside, so training helps. **⚠️ Less certain:** C is arguable and the book may prefer it, but \"cannot be added later\" is literally untrue.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q74",
+  "question": "Software developers should receive cloud-specific training that highlights the specific challenges involved with having a production environment that operates in the cloud. One of these challenges is ________.",
+  "answers": [
+   "The massive additional hacking threat, especially from foreign sources",
+   "The prevalent use of encryption in all data life cycle phases",
+   "Drastic increase of risk due to DDoS attacks",
+   "Additional regulatory mandates"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In the cloud, data is locked nearly all the time, so builders must learn to handle locked data. Role-specific training teaches a person how to perform a task securely. Awareness material helps a broader audience recognize when a security decision or escalation is needed.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q75",
+  "question": "Software developers should receive cloud-specific training that highlights the specific challenges involved with having a production environment that operates in the cloud. One of these challenges is ________.",
+  "answers": [
+   "Lack of management oversight",
+   "Additional workload in creating governance for two environments (the cloud data center and client devices)",
+   "Increased threat of malware",
+   "The need for process isolation"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Because programs share machines with strangers, they must be kept apart. Role-specific training teaches a person how to perform a task securely. Awareness material helps a broader audience recognize when a security decision or escalation is needed.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q76",
+  "question": "Which security technique is most preferable when creating a limited functionality for customer service personnel to review account data related to sales made to your clientele?",
+  "answers": [
+   "Anonymization",
+   "Masking",
+   "Encryption",
+   "Training"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Show the helper only a covered version, such as the last four digits. They can still help without seeing everything. Masking obscures sensitive values while preserving enough structure for a specific use. For testing, confirm that the replacement values still exercise realistic validation rules.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q77",
+  "question": "At which phase of the software development life cycle (SDLC) is user involvement most crucial?",
+  "answers": [
+   "Define",
+   "Design",
+   "Develop",
+   "Test"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "At Define you learn what users want. If you get that wrong, everything after is wrong. During requirements definition, stakeholders clarify what the application must accomplish and what constraints apply. Those requirements later become criteria for design and acceptance.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q78",
+  "question": "At which phase of the SDLC should security personnel first be involved?",
+  "answers": [
+   "Define",
+   "Design",
+   "Develop",
+   "Test"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Invite the safety people at the very beginning, like planning exits before building the house. During requirements definition, stakeholders clarify what the application must accomplish and what constraints apply. Those requirements later become criteria for design and acceptance.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q79",
+  "question": "At which phase of the SDLC is it probably most useful to involve third-party personnel?",
+  "answers": [
+   "Define",
+   "Design",
+   "Develop",
+   "Test"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Someone else should check your homework. Outside testers see mistakes you miss. Users help define acceptable behavior, developers implement it, and independent tests provide evidence about the result. Involve security early enough to influence the design.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q80",
+  "question": "In SDLC implementations that include a Secure Operations phase, which of the following security techniques/tools are implemented during that phase?",
+  "answers": [
+   "Vulnerability assessments and penetration testing",
+   "Performance testing and security control validation",
+   "Requirements fulfillment testing",
+   "Threat modeling and secure design review"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Once it's running, keep checking for holes by scanning and testing. Users help define acceptable behavior, developers implement it, and independent tests provide evidence about the result. Involve security early enough to influence the design.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q81",
+  "question": "A cloud environment that lacks security controls is vulnerable to exploitation, data loss, and interruptions. Conversely, excessive use of security controls ________.",
+  "answers": [
+   "Can lead to data breaches",
+   "Causes electromagnetic interference",
+   "Will affect quality of service",
+   "Can cause regulatory noncompliance"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Security controls consume resources and can add latency. For example, inspecting every application request takes processing time. Measure the resulting response time against the service target when deciding how much inspection to deploy.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q82",
+  "question": "A cloud environment that lacks security controls is vulnerable to exploitation, data loss, and interruptions. Conversely, excessive use of security controls ________.",
+  "answers": [
+   "Can lead to DDoS",
+   "Allows malware infections",
+   "Increases the risk of adverse environmental effects",
+   "Is an unnecessary expense"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Buying ten locks for one little box is a waste of money. Evaluate a proposed control against the actual workflow. A control that blocks approved work can introduce downtime or encourage users to adopt unmonitored alternatives.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q83",
+  "question": "A cloud environment that lacks security controls is vulnerable to exploitation, data loss, and interruptions. Conversely, excessive use of security controls ________.",
+  "answers": [
+   "Can lead to customer dissatisfaction",
+   "Is a risk to health and human safety",
+   "Brings down the organization’s stock price",
+   "Negates the need for insurance"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "If customers must solve five puzzles to enter, they'll get upset. Evaluate a proposed control against the actual workflow. A control that blocks approved work can introduce downtime or encourage users to adopt unmonitored alternatives.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q84",
+  "question": "You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a bring your own device (BYOD) workforce that work equally from the company offices and their own homes or other locations. The policies also dictate which APIs can be utilized to access and manipulate company data and the process for getting an API added to the list of approved programs. You conduct an approved scan of the company data set in the cloud, with the provider’s permission. This allows you to catalog all APIs that have accessed and manipulated company data through authorized user accounts in the last month. The scan reveals that 300 different APIs were used by authorized personnel. Of these, 30 had been approved by the company and were on the list. Of the following, what is the most reasonable immediate action?",
+  "answers": [
+   "Delete accounts of all users who had utilized unapproved APIs to access company data.",
+   "Suspend access for all users who had utilized unapproved APIs to access company data.",
+   "Block all unapproved APIs from accessing company data.",
+   "Notify whomever you report to in the company hierarchy, and suggest bringing the matter to the attention of senior management immediately."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "First tell your bosses. Breaking people's tools suddenly could stop the whole company. Before changing a BYOD policy, establish what data the devices handle and how employees actually use them. That evidence helps match the control to the risk and avoid disrupting legitimate work.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q85",
+  "question": "You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a BYOD workforce that work equally from the company offices and their own homes or other locations. The policies also dictate which APIs can be utilized to access and manipulate company data and the process for getting an API added to the list of approved programs. You conduct an approved scan of the company data set in the cloud, with the provider’s permission. This allows you to catalog all APIs that have accessed and manipulated company data through authorized user accounts in the last month. The scan reveals that 300 different APIs were used by authorized personnel. Of these, 30 had been approved by the company and were on the list. You’ve brought the matter to the attention of the CEO, who understands the issue and asks for your recommendation. What is probably the best suggestion?",
+  "answers": [
+   "Gather more data about how users are utilizing the APIs and for what purposes.",
+   "Delete accounts of all users who had utilized unapproved APIs to access company data.",
+   "Suspend access for all users who had utilized unapproved APIs to access company data.",
+   "Block all unapproved APIs from accessing company data."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Ask why before acting. Learn what people do and why they need these tools. Before changing a BYOD policy, establish what data the devices handle and how employees actually use them. That evidence helps match the control to the risk and avoid disrupting legitimate work.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q86",
+  "question": "You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a BYOD workforce that work equally from the company offices and their own homes or other locations. The policies also dictate which APIs can be utilized to access and manipulate company data and the process for getting an API added to the list of approved programs. You conduct an approved scan of the company data set in the cloud, with the provider’s permission. This allows you to catalog all APIs that have accessed and manipulated company data through authorized user accounts in the last month. The scan reveals that 300 different APIs were used by authorized personnel. Of these, 30 had been approved by the company and were on the list. Upon performing an information-gathering investigation at the behest of the CEO, you determine that these APIs increased productivity 387 percent over the period since they were adopted, at a cost that is negligible compared to shepherding even one API through the company’s current approval process. What is your suggestion on how to handle the situation?",
+  "answers": [
+   "Retroactively put all the APIs currently in use through the formal approval process, and require that all future APIs users want to install also get approved.",
+   "Have the CEO waive formal approval processing for all APIs currently in use, granting them approval, but require all future APIs be approved through that process.",
+   "Punish all employees who have installed or used any of the rogue APIs for violating company policy.",
+   "Change the policy."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The rule is slower and worse than what people do, so it's the rule that should be changed. Before changing a BYOD policy, establish what data the devices handle and how employees actually use them. That evidence helps match the control to the risk and avoid disrupting legitimate work.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q87",
+  "question": "You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a BYOD workforce that work equally from the company offices and their own homes or other locations. The policies also dictate which APIs can be utilized to access and manipulate company data, and the process for getting an API added to the list of approved programs. After finding that users were routinely violating the API approval process but that the result of their violation was a massive increase in productivity and no appreciable increase in company expense, the CEO changed the company policies to allow users to select APIs with which to access and manipulate company data. As a subject matter expert, what should you also recommend to the CEO?",
+  "answers": [
+   "Reward the users who committed the infractions, for aiding the company even when they were violating the policy.",
+   "Replace all the personnel that violated the policy, and have the new personnel use the new policy from their start of hire.",
+   "Restrict user access to possible APIs.",
+   "Augment the current set of security controls used by the company in order to offset risks posed by the anticipated use of even more APIs from unknown sources."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "If more doors are allowed, add more guards. Strengthen the controls for the new risk. Before changing a BYOD policy, establish what data the devices handle and how employees actually use them. That evidence helps match the control to the risk and avoid disrupting legitimate work.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q88",
+  "question": "You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a BYOD workforce that work equally from the company offices and their own homes or other locations. The policies also allow users to select which APIs they install and use on their own devices in order to access and manipulate company data. Of the following, what is a security control you’d like to implement to offset the risk(s) incurred by this practice?",
+  "answers": [
+   "Encrypt all routers between mobile users and the cloud.",
+   "Use additional anti-malware detection capabilities on both user devices and the environment to which they connect.",
+   "Implement strong multifactor authentication on all user-owned devices.",
+   "Employ regular performance monitoring in the cloud environment to ensure that the cloud provider is meeting the SLA targets."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Unknown tools may carry germs, so scan both the devices and the place they connect to. Before changing a BYOD policy, establish what data the devices handle and how employees actually use them. That evidence helps match the control to the risk and avoid disrupting legitimate work.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q89",
+  "question": "You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a BYOD workforce that work equally from the company offices and their own homes or other locations. The policies also allow users to select which APIs they install and use on their own devices in order to access and manipulate company data. Of the following, what is a security control you’d like to implement to offset the risk(s) incurred by this practice?",
+  "answers": [
+   "Regular and widespread integrity checks on sampled data throughout the managed environment",
+   "More extensive and granular background checks on all employees, particularly new hires",
+   "Inclusion of references to all applicable regulations in the policy documents",
+   "Increased enforcement of separation of duties for all workflows"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Strange tools may change data wrongly, so regularly check that data is still correct. **⚠️ Less certain:** Separation of duties helps too, but A targets this risk directly.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q90",
+  "question": "You are the security manager for an online retail sales company with 100 employees and a production environment hosted in a PaaS model with a major cloud provider. Your company policies have allowed for a BYOD workforce that work equally from the company offices and their own homes or other locations. The policies also allow users to select which APIs they install and use on their own devices in order to access and manipulate company data. Of the following, what is a security control you’d like to implement to offset the risk(s) incurred by this practice?",
+  "answers": [
+   "Enact secure connections between the user devices and the cloud environment using end-to-end encryption.",
+   "Enact secure connections between the user devices and the cloud environment using link encryption.",
+   "Employ additional user training.",
+   "Tunnel all connections with a VPN."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Teach users how to choose and use tools safely, since they're the ones choosing. **⚠️ Less certain:** Encryption (A) is arguable, but it doesn't fix bad APIs on devices.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q91",
+  "question": "Users in your organization have been leveraging APIs for enhancing their productivity in the cloud environment. In order to ensure that you are securing API access to the production environment, you should deploy ________ and ________.",
+  "answers": [
+   "SSL and message-level cryptography",
+   "TLS and message-level cryptography",
+   "SSL and whole drive encryption",
+   "TLS and whole drive encryption"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "TLS protects the road and message-level encryption protects the letter. SSL is old and broken. Identify the asset and the unwanted action first. For example, unauthorized privilege gain needs an access control, while reconstructing actions later needs attributable event records.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q92",
+  "question": "We implement IAM in order to control access between subjects and objects. What is the ultimate purpose of this effort?",
+  "answers": [
+   "Identification. Determine who the specific, individual subjects are.",
+   "Authentication. Verify and validate any identification assertions.",
+   "Authorization. Grant subjects permissions to objects once they’ve been authenticated.",
+   "Accountability. Be able to reconstruct a narrative of who accessed what."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "All of this is done so that later we can say who did what. That's accountability. Identify the asset and the unwanted action first. For example, unauthorized privilege gain needs an access control, while reconstructing actions later needs attributable event records.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q93",
+  "question": "________ is perhaps the main external factor driving IAM efforts.",
+  "answers": [
+   "Regulation",
+   "Business need",
+   "The evolving threat landscape",
+   "Monetary value"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "From outside, laws are the main thing making companies control access. Identify the asset and the unwanted action first. For example, unauthorized privilege gain needs an access control, while reconstructing actions later needs attributable event records.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q94",
+  "question": "Whether in a cloud or legacy environment, it is important to implement both ________ and ________ access controls.",
+  "answers": [
+   "Internal and managed",
+   "Provider and customer",
+   "Physical and logical",
+   "Administrative and technical"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Guard both real doors (physical) and computer doors (logical). Identify the asset and the unwanted action first. For example, unauthorized privilege gain needs an access control, while reconstructing actions later needs attributable event records.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q95",
+  "question": "Access to specific data sets should be granted by ________.",
+  "answers": [
+   "The data subjects",
+   "The data owners",
+   "The data processors",
+   "The data regulators"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The data owner determines who has a business need to access a dataset. An administrator can implement that decision by assigning permissions, and the owner can review those assignments when roles change.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q96",
+  "question": "Access should be granted based on all of the following except ________.",
+  "answers": [
+   "Policy",
+   "Business needs",
+   "Performance",
+   "Acceptable risk"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "How fast a person or machine is doesn't earn access. Rules, need and safe risk do. Identify the asset and the unwanted action first. For example, unauthorized privilege gain needs an access control, while reconstructing actions later needs attributable event records.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q97",
+  "question": "Federation allows ________ across organizations.",
+  "answers": [
+   "Role replication",
+   "Encryption",
+   "Policy",
+   "Access"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Federation lets you use your one login to access things at other organizations. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q98",
+  "question": "Federation should be ________ to the users.",
+  "answers": [
+   "Hostile",
+   "Proportional",
+   "Transparent",
+   "Expensive"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Transparent means users don't notice it, like clean glass. Authentication establishes an identity, and authorization evaluates the requested action. A federated login or a second factor strengthens identity assurance but does not grant every permission.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q99",
+  "question": "A web application firewall (WAF) understands which protocol(s)?",
+  "answers": [
+   "All protocols that use the Internet as a medium",
+   "TLS",
+   "HTTP",
+   "FTP"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A WAF understands HTTP, the language of websites. HTTP defines application messages such as requests with methods, paths, and headers. Inspecting those fields requires more protocol knowledge than filtering only on a port number.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q100",
+  "question": "Web application firewalls and database activity monitors function at levels ________ and ________ of the OSI model, respectively.",
+  "answers": [
+   "1 and 7",
+   "7 and 1",
+   "7 and 7",
+   "3 and 4"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Both work at layer 7, the top layer, where apps talk. An application-layer control can interpret a request's structure and operation. Its visibility depends on the supported protocol and where any traffic encryption terminates.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q101",
+  "question": "What can tokenization be used for?",
+  "answers": [
+   "Encryption",
+   "Compliance with PCI DSS",
+   "Enhancing the user experience",
+   "Giving management oversight to e-commerce functions"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Swapping card numbers for tokens helps follow card rules (PCI DSS). A token substitutes for the sensitive value. Masking changes what a user or test system sees; preserving format can allow an application to function with reduced exposure.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q102",
+  "question": "Merchants who accept credit card payments can avoid some of the compliance burden for PCI DSS by outsourcing the tokenization function to ________.",
+  "answers": [
+   "A third party",
+   "The data owner",
+   "The data subject",
+   "The PCI Security Standards Council"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "If a trusted helper holds the real card numbers, you have fewer to protect. A token substitutes for the sensitive value. Masking changes what a user or test system sees; preserving format can allow an application to function with reduced exposure.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q103",
+  "question": "Which of the following is an example of useful and sufficient data masking of the string “CCSP”?",
+  "answers": [
+   "XCSP",
+   "PSCC",
+   "TtLp",
+   "3X91"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "It keeps the same shape, four letters, but shows none of the original. The first two choices give clues and the last adds numbers. A token substitutes for the sensitive value. Masking changes what a user or test system sees; preserving format can allow an application to function with reduced exposure.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q104",
+  "question": "A cloud-based sandbox should not be used for ________.",
+  "answers": [
+   "Application interoperability testing",
+   "Processing sensitive data",
+   "Application security testing",
+   "Malware analysis"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A sandbox is for playing and testing, so don't bring the family jewels there. An isolated execution environment limits interaction with the surrounding system. Its network access, credentials, and available data still need deliberate restrictions.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q105",
+  "question": "Which of the following should occur at each stage of the SDLC?",
+  "answers": [
+   "Added functionality",
+   "Management review",
+   "Verification and validation",
+   "Repurposing of any newly developed components"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "At each step ask \"did we build it right?\" and \"is it the right thing?\" Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q106",
+  "question": "Software that includes security elements from the outset of the SDLC process will be ________.",
+  "answers": [
+   "More secure in deployment",
+   "Less secure in deployment",
+   "More likely to malfunction",
+   "Less likely to malfunction"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Putting seat belts in while building the car makes it safer than tying them on later. Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q107",
+  "question": "Software that includes security elements from the outset of the SDLC process will ________.",
+  "answers": [
+   "Be less expensive to operate securely in the production environment",
+   "Be more expensive to operate securely in the production environment",
+   "Not be interoperable with other software and systems in the production environment",
+   "Have a greater likelihood of interoperability with other software and systems in the production environment"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Safety built in from the start is cheaper than fixing things later. Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q108",
+  "question": "The inclusion of security controls in the software design process is dictated by ________.",
+  "answers": [
+   "NIST 800-37",
+   "AICPA",
+   "ISO 27034",
+   "HIPAA"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "ISO 27034 is the standard about building security into applications. The organizational normative framework establishes common application security rules. An application normative framework selects and adapts those rules for one application.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q109",
+  "question": "Software development should be perceived as ________.",
+  "answers": [
+   "Including all members of the organization",
+   "The paramount goal of the organization",
+   "The greatest risk to the organization",
+   "A life cycle"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Software is born, used, cared for and retired. That's a life cycle. Early requirements define what must be protected and how success will be tested. A measurable requirement can be checked again before release and during operation.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q110",
+  "question": "Dynamic testing of software is perhaps most useful for ________.",
+  "answers": [
+   "Simulating negative test cases",
+   "Finding errors in the source code",
+   "Determining the effect of social engineering",
+   "Penetration tests"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "While it runs, you can do naughty things to it and see how it reacts. **⚠️ Less certain:** Pen testing (D) also fits in practice; the wording is debatable.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q111",
+  "question": "The employment of users in dynamic software testing should best be augmented by ________.",
+  "answers": [
+   "Having the developers review the code",
+   "Having the developers perform dynamic testing",
+   "Using automated agents to perform dynamic testing",
+   "Social engineering"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Robots can press more buttons, faster than people. They help users find more problems. Static analysis examines code without executing it. Dynamic analysis observes a running application; coverage measurements show which code or paths tests exercised.",
+  "domain": "Cloud Application Security (Domain 4)"
+ },
+ {
+  "id": "chapter4-Q112",
+  "question": "Why do developers have an inherent conflict of interest in testing software they’ve created?",
+  "answers": [
+   "They are notoriously bad, as a group, at testing.",
+   "They work for the same department as the testing personnel.",
+   "They have a vested interest in having the software perform well.",
+   "They are never trained on testing procedures."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "You want your own drawing to win. It's hard to judge your own work fairly. Static analysis examines code without executing it. Dynamic analysis observes a running application; coverage measurements show which code or paths tests exercised.",
+  "domain": "Cloud Application Security (Domain 4)"
+ }
+]

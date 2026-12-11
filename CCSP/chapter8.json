@@ -1,0 +1,1752 @@
+[
+ {
+  "id": "chapter8-Q1",
+  "question": "You are the IT director for an automotive parts supply distribution service; your company wants to operate a production environment in the cloud. In reviewing provider options, management considers an offer from Skyline Cloud Partners, who has contracts with several cloud providers and data centers and has offered to tailor a package of services for your company’s needs. In this case, Skyline Cloud Partners is considered a ________.",
+  "answers": [
+   "Cloud provider",
+   "Cloud customer",
+   "Cloud reseller",
+   "Cloud database"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A reseller buys from many farms and sells you a ready basket. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q2",
+  "question": "You are the IT director for an automotive parts supply distribution service; your company wants to operate a production environment in the cloud. Management has expressed a concern that any cloud provider the company chooses will have your company at a disadvantage; that your company will be at great risk because the provider will have your data and operational capability, and that the provider could hold the data “hostage” in order to raise the price of the service dramatically at the end of the contract term. To address management’s concerns, you should try to find a cloud offering that places a great deal of emphasis on the ________ trait of cloud computing.",
+  "answers": [
+   "Resource pooling",
+   "Scalability",
+   "Portability",
+   "Metered service"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Portability is the ability to move a workload or its data to another environment. A practical test is to export a dataset, import it elsewhere, and check whether its structure and meaning survive the move.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q3",
+  "question": "You are the IT director for an automotive parts supply distribution service; your company wants to operate a production environment in the cloud. As you consider possible providers, you are careful to check that they each offer the essential traits of cloud computing. These include all of the following except ________.",
+  "answers": [
+   "Broad network access",
+   "Metered service",
+   "On-demand self-service",
+   "Automatic anti-malware and intrusion prevention"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Free guards are nice, but aren't part of what makes a cloud. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q4",
+  "question": "You are the IT director for an automotive parts supply distribution service; your company wants to operate a production environment in the cloud. Your company wants to install its own software solutions in a managed environment to decrease the cost of purchasing and maintaining the hardware of a data center. You should most likely be considering a(n) ________ offering.",
+  "answers": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "Hybrid"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "You bring your own software and rent the machines. That's IaaS. **⚠️ Less certain:** PaaS (B) also allows your own apps; the stress is on hardware cost.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q5",
+  "question": "If a company wanted to retain some of its own internal legacy hardware but use the cloud as a means of performing software testing functions, which service and deployment models should it probably use?",
+  "answers": [
+   "PaaS, hybrid",
+   "IaaS, private",
+   "PaaS, community",
+   "SaaS, hybrid"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Some at home means hybrid, and testing software means PaaS. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q6",
+  "question": "A company wants to absolutely minimize their involvement in administration of IT; which combination of cloud service model and deployment should it consider?",
+  "answers": [
+   "IaaS, private",
+   "PaaS, private",
+   "SaaS, private",
+   "SaaS, public"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Public SaaS does nearly everything for you. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q7",
+  "question": "During a cost-benefit analysis, your company determines that it spends a disproportionate amount of money on software licensing and administration. Which cloud model may best help your company to reduce these costs?",
+  "answers": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "Hybrid"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "In SaaS the software comes with its license. With SaaS the provider operates the application. The customer still manages responsibilities such as user access, tenant settings, and appropriate use of its data.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q8",
+  "question": "Your company does not have a well-trained, experienced IT staff and is reluctant to spend more money on training personnel (in recent company history, personnel have received training and then immediately quit the company to work for competitors). If senior management considers cloud migration, which deployment model would probably best suit their needs?",
+  "answers": [
+   "Public",
+   "Private",
+   "Community",
+   "Hybrid"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Public cloud needs the fewest skills from you. Public cloud infrastructure is offered for use by multiple customers. Each customer relies on logical isolation and the contractual scope of the purchased service.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q9",
+  "question": "Your company operates under a high degree of regulatory scrutiny. Senior management wants to migrate to a cloud environment but is concerned that providers will not meet the company’s compliance needs. Which deployment model would probably best suit the company’s needs?",
+  "answers": [
+   "Public",
+   "Private",
+   "Community",
+   "Hybrid"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "With private you set the rules, so it's easier to follow the laws. A private cloud is provisioned for exclusive use by one organization. Ownership and physical location are separate questions; a third party can host it.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q10",
+  "question": "Your company operates in a highly competitive market, with extremely high-value data assets. Senior management wants to migrate to a cloud environment but is concerned that providers will not meet the company’s security needs. Which deployment model would probably best suit the company’s needs?",
+  "answers": [
+   "Public",
+   "Private",
+   "Community",
+   "Hybrid"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Precious treasure goes into your own private safe. A private cloud is provisioned for exclusive use by one organization. Ownership and physical location are separate questions; a third party can host it.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q11",
+  "question": "Your company operates in a highly cooperative market, with a high degree of information sharing between participants. Senior management wants to migrate to a cloud environment but is concerned that providers will not meet the company’s collaboration needs. Which deployment model would probably best suit the company’s needs?",
+  "answers": [
+   "Public",
+   "Private",
+   "Community",
+   "Hybrid"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Friends who share a lot use a community cloud. A community cloud is reserved for organizations with shared concerns, such as mission or compliance needs. Membership and governance distinguish it from a broadly available public service.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q12",
+  "question": "Your company maintains an on-premises data center for daily production activities but wants to use a cloud service to augment this capability during times of increased demand (cloud bursting). Which deployment model would probably best suit the company’s needs?",
+  "answers": [
+   "Public",
+   "Private",
+   "Community",
+   "Hybrid"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Cloud bursting adds capacity from another environment when local demand exceeds available resources. When a private cloud and public cloud are connected for this purpose, the deployment is hybrid.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q13",
+  "question": "A company is considering a cloud migration to a PaaS environment. Which of the following facts might make the company less likely to choose the cloud environment?",
+  "answers": [
+   "The company wants to reduce overhead costs.",
+   "The company operates proprietary software.",
+   "The company hopes to reduce energy costs related to operation of a data center.",
+   "The company is seeking to enhance its BCDR capabilities."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Special software may not work on the provider's platform. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q14",
+  "question": "Which mechanism best aids to ensure that the cloud customer receives dependable, consistent performance in the cloud environment?",
+  "answers": [
+   "Audits",
+   "The SLA",
+   "Regulators",
+   "Training"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The SLA is the promise of how well it'll work. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q15",
+  "question": "What is the business advantage of shifting from capital expenditure in an on-premises environment to the operating expenditures of a cloud environment?",
+  "answers": [
+   "Reduces the overall cost",
+   "Reduces tax exposure",
+   "Reduces cash flow risks",
+   "Increases profit"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Removing a large upfront hardware purchase can reduce short-term cash-flow pressure. Total cost, profit, and tax savings are not guaranteed. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q16",
+  "question": "A host-based firewall in a virtualized cloud environment might have aspects of all the following types of controls except ________.",
+  "answers": [
+   "Administrative",
+   "Deterrent",
+   "Corrective",
+   "Preventive"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "A firewall is a machine's tool, not a written rule, so it's not administrative. Identify the protocol's input and the assurance it provides. Identity assertions, encrypted transport, and inspection of application commands operate at different points in a system.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q17",
+  "question": "A virtual network interface card (NIC) exists at layer ________ of the OSI model.",
+  "answers": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Network cards work at layer 2, even pretend ones. Identify the protocol's input and the assurance it provides. Identity assertions, encrypted transport, and inspection of application commands operate at different points in a system.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q18",
+  "question": "Which technology is most associated with tunneling?",
+  "answers": [
+   "IPSec",
+   "GRE",
+   "IaaS",
+   "XML"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "GRE's whole job is wrapping messages to make tunnels. **⚠️ Less certain:** IPSec (A) can tunnel too, but it's mainly for protection.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q19",
+  "question": "Secure Shell (SSH) tunneling can include all of the following services except ________.",
+  "answers": [
+   "Remote log-on",
+   "Content filtering",
+   "Port forwarding",
+   "Command execution"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "SSH opens a safe tunnel, but doesn't check what's inside. Identify the protocol's input and the assurance it provides. Identity assertions, encrypted transport, and inspection of application commands operate at different points in a system.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q20",
+  "question": "Transport Layer Security (TLS) is a session encryption tool that uses ________ encryption to create a ________ session key.",
+  "answers": [
+   "Symmetric, symmetric",
+   "Asymmetric, symmetric",
+   "Asymmetric, asymmetric",
+   "Symmetric, asymmetric"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "TLS uses two-key (asymmetric) magic to share one quick (symmetric) key. Identify the protocol's input and the assurance it provides. Identity assertions, encrypted transport, and inspection of application commands operate at different points in a system.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q21",
+  "question": "Which of the following architecture frameworks was designed for service delivery entities, from the perspective of how they serve customers?",
+  "answers": [
+   "SABSA",
+   "ITIL",
+   "COBIT (Control Objectives for Information and Related Technologies)",
+   "TOGAF (The Open Group Architecture Framework)"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "ITIL describes practices for managing and delivering IT services. The clue is the focus on the service customers receive, including how the provider manages incidents and changes.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q22",
+  "question": "The Cloud Security Alliance (CSA) created the Trusted Cloud Initiative (TCI) to define principles of cloud computing that providers should strive for in order to foster a clear understanding of the cloud marketplace and to enhance that market. Which of the following is not one of the CSA’s TCI fundamental principles?",
+  "answers": [
+   "Delegate or federate access control when appropriate.",
+   "Ensure the [trusted cloud] architecture is resilient, elastic, and flexible.",
+   "Ensure the [trusted cloud] architecture addresses and supports multiple levels of protection.",
+   "Provides economical services to all customers, regardless of point of origin."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Being cheap for everyone isn't one of the principles. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q23",
+  "question": "DLP solutions typically involve all of the following aspects except ________.",
+  "answers": [
+   "Data discovery",
+   "Tokenization",
+   "Monitoring",
+   "Enforcement"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "DLP finds, watches and stops. Swapping data for tokens is a different tool. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q24",
+  "question": "A typical DLP tool can enhance the organization’s efforts at accomplishing what legal task?",
+  "answers": [
+   "Evidence collection",
+   "Delivering testimony",
+   "Criminal prosecution",
+   "Enforcement of intellectual property rights"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "DLP can search and find data needed as proof. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q25",
+  "question": "Which of the following activities can enhance the usefulness and abilities of a DLP solution?",
+  "answers": [
+   "Perform emergency egress training for all personnel.",
+   "Require data owners/stewards/custodians to properly classify and label data at time of creation/collection.",
+   "Require senior management to participate in all security functions, including initial, recurring, and refresher training.",
+   "Display security guidance in a variety of formats, including a web page, banner, posters, and hard-copy material."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "If papers are labeled, the guard knows which to stop. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q26",
+  "question": "Data archiving can also provide what production capability?",
+  "answers": [
+   "Enhanced database mechanisms",
+   "Near-term data recovery",
+   "New data-driven business workflows",
+   "Greater management insight into productivity"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "If you lose something recent, you can get it back from the saved copy. Retention rules should identify the data owner, retention trigger, duration, and disposition. A preserved archive must also remain accessible and readable when it is needed.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q27",
+  "question": "Data archiving can be required for regulatory compliance, as a legal mandate. What other business function is also often tied to archiving?",
+  "answers": [
+   "Marketing",
+   "BCDR",
+   "Personnel development",
+   "Intellectual property protection"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Archives help you recover after a disaster. Retention rules should identify the data owner, retention trigger, duration, and disposition. A preserved archive must also remain accessible and readable when it is needed.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q28",
+  "question": "Which of the following is probably most important to include in a data archiving policy?",
+  "answers": [
+   "Data format and type",
+   "Data classification",
+   "Encryption procedures and standards",
+   "Data audit and review processes"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Write the format and type down, so you can still read it later. Retention rules should identify the data owner, retention trigger, duration, and disposition. A preserved archive must also remain accessible and readable when it is needed.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q29",
+  "question": "The destruction of a cloud customer’s data can be required by all of the following except ________.",
+  "answers": [
+   "Statute",
+   "Regulation",
+   "The cloud provider’s policy",
+   "Contract"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The provider can't decide to destroy your data. Laws and contracts can require it. Retention rules should identify the data owner, retention trigger, duration, and disposition. A preserved archive must also remain accessible and readable when it is needed.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q30",
+  "question": "Which of the following data storage types is most associated with SaaS?",
+  "answers": [
+   "Content delivery network (CDN)",
+   "Databases",
+   "Volume storage",
+   "Data warehousing"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "SaaS often delivers content such as videos, and a CDN does that. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q31",
+  "question": "You are the security manager for a bookkeeping firm that is considering moving to a cloud-based production environment. In selecting a cloud provider, your company is reviewing many criteria. One of these is enhancing the company’s BCDR capabilities. You want to ensure that the cloud provider you select will allow for migration to an alternate provider in the event of contingencies. The provider you choose should be able to support a migration to an alternate provider within ________.",
+  "answers": [
+   "24 hours",
+   "1 hour",
+   "Your company’s recovery time objective (RTO)",
+   "Your company’s recovery point objective (RPO)"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "You must be working again within your own time goal, the RTO. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q32",
+  "question": "In which phase of the Cloud Secure Data Life Cycle does data leave the production environment and go into long-term storage?",
+  "answers": [
+   "Store",
+   "Use",
+   "Share",
+   "Archive"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Archiving moves information out of routine production use into longer-term retention. Retrieval time may be longer, but the organization still needs a way to locate and read the archived records.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q33",
+  "question": "In which phase of the Cloud Secure Data Life Cycle should classifications and labels be assigned to data?",
+  "answers": [
+   "Create",
+   "Store",
+   "Use",
+   "Share"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Classifying data when it is created allows protection to follow the data from the start. A label can later guide access decisions, sharing restrictions, and retention rules.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q34",
+  "question": "Which of the following is not included in the OWASP Top Ten web application security threats?",
+  "answers": [
+   "Injection",
+   "Cross-site scripting",
+   "Internal theft",
+   "Sensitive data exposure"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "OWASP is about web holes, not about workers stealing things. Link a security requirement to a testable outcome. Code review, application testing, and configuration checks supply different evidence about whether that outcome was achieved.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q35",
+  "question": "Your organization is developing software for wide use by the public. You have decided to test it in a cloud environment, in a PaaS model. Which of the following should be of particular concern to your organization for this situation?",
+  "answers": [
+   "Vendor lock-in",
+   "Backdoors",
+   "Regulatory compliance",
+   "High-speed network connectivity"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Builders may leave a secret door when testing. Find it before selling. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q36",
+  "question": "Which of the following management risks can make an organization’s cloud environment unviable?",
+  "answers": [
+   "Insider trading",
+   "VM sprawl",
+   "Hostile takeover",
+   "Improper personnel selection"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Too many machines make a mess and cost lots. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q37",
+  "question": "You are the security manager for a company that is considering cloud migration to an IaaS environment. You are assisting your company’s IT architects in constructing the environment. Which of the following options do you recommend?",
+  "answers": [
+   "Unrestricted public access",
+   "Use of a Type I hypervisor",
+   "Use of a Type II hypervisor",
+   "Enhanced productivity without encryption"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A Type 1 hypervisor runs directly on the host hardware, removing the general-purpose host OS layer associated with a Type 2 design. Its security still depends on patching, configuration, and protection of management access.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q38",
+  "question": "Your company uses a managed cloud service provider to host the production environment. The provider has notified you, along with several other of the provider’s customers, that an engineer working for the provider has been using administrative access to steal sensitive data and has been selling it to your competitors. Some of this sensitive data included personally identifiable information (PII) related to your employees. Your company’s general counsel informs you that there are at least three jurisdictions involved that have laws requiring data breach notification for PII. Who has legal liability for the costs involved with making the required notifications?",
+  "answers": [
+   "The cloud provider",
+   "Your company",
+   "The ISP",
+   "Your regulators"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "It's your people's information, so you must pay to tell them. Distinguish the person the information concerns from the organizations that decide how to use it or process it on another party's behalf. Responsibility depends on the activity and the legal context.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q39",
+  "question": "Which of the following techniques is not recommended for privileged user management?",
+  "answers": [
+   "Increased password/phrase complexity",
+   "More frequent password/phrase changes",
+   "More detailed background checks",
+   "Less detailed audit trail"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Privileged accounts can change settings that affect many users or tenants. Use individually attributable access, authorize elevation for a defined purpose, and review the resulting administrative activity.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q40",
+  "question": "You are the security officer for a company operating a production environment in the cloud. Your company’s assets have a high degree of sensitivity/value, and your company has decided to retain control/ownership of the encryption key management system. In order to do so, your company will have to have which of the following cloud service/ deployment models?",
+  "answers": [
+   "Public",
+   "IaaS",
+   "Hybrid",
+   "SaaS"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Keys at home and data in the cloud: part and part, so hybrid. **⚠️ Less certain:** Loose use of \"hybrid,\" but the book's index supports it.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q41",
+  "question": "Which security principle dictates that encryption key management/storage should be isolated from the data encrypted with those keys?",
+  "answers": [
+   "Least privilege",
+   "Two-person integrity",
+   "Compartmentalization",
+   "Separation of duties"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Separate jobs: one keeps the box, another keeps the key. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q42",
+  "question": "Which cloud data storage technique involves encrypting a data set, then splitting the data into pieces, splitting the key into pieces, then signing the data pieces and key pieces and distributing them to various cloud storage locations?",
+  "answers": [
+   "RAID",
+   "Secret sharing made short (SSMS)",
+   "Homomorphic encryption",
+   "Asymmetric encryption"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "SSMS locks it, cuts it up, cuts the key up too, and hides all the pieces. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q43",
+  "question": "Which theoretical technique would allow encrypted data to be manipulated without decrypting it first?",
+  "answers": [
+   "RAID",
+   "Secret sharing made short (SSMS)",
+   "Homomorphic encryption",
+   "Asymmetric encryption"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Homomorphic lets you work on it while it's still locked. Supported calculations take place directly on ciphertext. Decrypting the output yields the corresponding result without revealing the original input to the party doing the calculation.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q44",
+  "question": "Which theoretical technology would allow superposition of physical states to increase both computing capacity and encryption keyspace?",
+  "answers": [
+   "All-or-nothing-transform with Reed-Solomon (AONT-RS)",
+   "Quantum computing",
+   "Filigree investment",
+   "Sharding"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Quantum computers use being in many states at once. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q45",
+  "question": "In a virtualized environment, suspended VM instances at rest are subject to increased risk because ________.",
+  "answers": [
+   "There is no way to encrypt instances at rest",
+   "Insider threats are greater for data storage locations than processing locations",
+   "The instances are saved as image snapshots and highly portable",
+   "They are unprotected unless multifactor authentication is required"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Sleeping machines are files that can be carried away. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q46",
+  "question": "In a virtualized cloud environment, the management plane is usually responsible for provisioning virtual machine instances with all of the following resources except ________.",
+  "answers": [
+   "CPU",
+   "Memory",
+   "User interface",
+   "Permanent storage"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "It gives brain, memory and storage. How it looks to the user isn't its job. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q47",
+  "question": "Which of the following BCDR testing methodologies is least intrusive?",
+  "answers": [
+   "Walk-through",
+   "Simulation",
+   "Tabletop",
+   "Full test"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A tabletop exercise walks participants through a disruption and asks how they would respond. It reveals gaps in responsibilities and decisions without actually failing over the production service.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q48",
+  "question": "In order for an organization to determine if its backup solution is adequate for meeting the RPO, what must be done?",
+  "answers": [
+   "Conduct full backups at least daily.",
+   "Use a data mirroring solution.",
+   "Put all backups in the cloud.",
+   "Practice a restore from backup."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Restore a backup and identify the latest valid transaction in the recovered copy. Compare that point with the simulated failure time to check whether the actual data loss falls within the recovery point objective.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q49",
+  "question": "Which common characteristic of the cloud data center also serves customer BCDR needs?",
+  "answers": [
+   "Multitenancy",
+   "Virtualization",
+   "Redundancy",
+   "Software-defined networking"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Spare everything helps in emergencies too. A recovery exercise should verify the age of the restored data and the time to resume the business function. A technically successful restore may still miss either objective.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q50",
+  "question": "Which phase of the BCDR process can result in a second disaster?",
+  "answers": [
+   "Event anticipation",
+   "Creating BCDR plans and policy",
+   "Return to normal operations",
+   "Incident initiation"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Going back wrongly may cause a second disaster. A recovery exercise should verify the age of the restored data and the time to resume the business function. A technically successful restore may still miss either objective.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q51",
+  "question": "Which process artifact aids the organization in determining the critical assets/functions that need to continue operations during a BCDR contingency?",
+  "answers": [
+   "SOC 2, Type 2",
+   "Business impact analysis (BIA)",
+   "Qualitative risk analysis report",
+   "Annual loss expectancy (ALE) calculation"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A business impact analysis identifies critical functions, their dependencies, and the consequences of interruption. Those findings help set restoration priorities and recovery targets.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q52",
+  "question": "In general, a cloud BCDR solution will be ________ than a physical solution.",
+  "answers": [
+   "Slower",
+   "Less expensive",
+   "Larger",
+   "More difficult to engineer"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Borrowing is cheaper than building a second place. A recovery exercise should verify the age of the restored data and the time to resume the business function. A technically successful restore may still miss either objective.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q53",
+  "question": "Which of the following is not a common federation technology?",
+  "answers": [
+   "WS-Federation",
+   "OWASP",
+   "OpenID",
+   "OAuth"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "OWASP is about web safety; the rest are for shared logins. Identify the protocol's input and the assurance it provides. Identity assertions, encrypted transport, and inspection of application commands operate at different points in a system.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q54",
+  "question": "Which of the following is an audit report on the design of an organization’s controls?",
+  "answers": [
+   "SOC 1",
+   "SOC 2, Type 1",
+   "SOC 3",
+   "SOC 4"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A Type 1 report examines the description and design of controls as of a specified date. Evidence that controls operated effectively over a period is the distinguishing feature of a Type 2 report.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q55",
+  "question": "Which of the following is not usually suitable for inclusion in an SLA for managed cloud services?",
+  "answers": [
+   "Service availability",
+   "Number of users/virtual machines",
+   "Background checks for provider personnel",
+   "Amount of cloud storage"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Checking workers isn't a number to measure monthly, so it's not for the SLA. Check what the assurance evidence actually covers. A provider report, product evaluation, contract metric, and compliance mapping each support a different decision.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q56",
+  "question": "Which of the following is not a typical physical access control mechanism in the cloud data center?",
+  "answers": [
+   "Cage locks",
+   "Video surveillance",
+   "Rack locks",
+   "Fire suppression"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Putting out fires isn't keeping people out. Facility and infrastructure controls address different failure modes. Trace the path of air, power, traffic, or workload placement to identify what the proposed control can affect.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q57",
+  "question": "Which of the following cloud environment accounts should only be granted on a temporary basis?",
+  "answers": [
+   "Remote users",
+   "Senior management",
+   "Internal users",
+   "External vendors"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Visitors get visitor badges for a short time. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q58",
+  "question": "Which of the following attack vectors is new to the cloud environment and was not typically found in an on-premises, legacy environments?",
+  "answers": [
+   "DDoS",
+   "Guest escape",
+   "Internal threats",
+   "Inadvertent disclosure"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "You had no neighbors at home, so escaping to neighbors is new. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q59",
+  "question": "Which of the following is a file server that provides data access to multiple, heterogeneous machines/users on the network?",
+  "answers": [
+   "Storage area network (SAN)",
+   "Network-attached storage (NAS)",
+   "Hardware security module (HSM)",
+   "Content delivery network (CDN)"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A NAS is a shared bookshelf for all kinds of computers. Identify the protocol's input and the assurance it provides. Identity assertions, encrypted transport, and inspection of application commands operate at different points in a system.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q60",
+  "question": "You are the security manager for a retail company that is considering cloud migration to a public, SaaS solution both for your current internal production environment (an on-premises data center) and host your e-commerce presence. Which of the following is a new concern you should bring up to senior management for them to consider before the migration?",
+  "answers": [
+   "Regulatory compliance for your credit card processing transactions",
+   "Inadvertent disclosure by internal (company) personnel",
+   "Data disclosure through insufficiently isolated resources",
+   "Malicious intrusion by external entities"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Sharing with strangers is new; the rest you had before. Separate the role of the supplier from the service being purchased. Evaluate who operates each layer and which costs or operational duties the customer retains.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q61",
+  "question": "When a data center is configured such that the backs of the devices face each other and the ambient temperature in the work area is cool, it is called ________.",
+  "answers": [
+   "Hot aisle containment",
+   "Cold aisle containment",
+   "Thermo-optimized",
+   "HVAC modulated"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Hot backs face each other, so the hot aisle is closed in and the room is cool. Trace supply air from the plenum to the equipment inlet and hot exhaust back to the cooling system. Cable openings that short-circuit this path reduce the cooling available to the servers.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q62",
+  "question": "Disciplined cable management is crucial for cloud data centers because it provides greater assurance of only authorized lines operating in the environment and ________.",
+  "answers": [
+   "Reduces unproductive HVAC activity",
+   "Reduces the risk of slip, trip, and fall hazard",
+   "Greatly reduces the environmental footprint",
+   "Ensures regulatory compliance"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Messy wires block cold air, so the cooler works for nothing. Trace supply air from the plenum to the equipment inlet and hot exhaust back to the cooling system. Cable openings that short-circuit this path reduce the cooling available to the servers.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q63",
+  "question": "In order to optimize air flow within a data center according to industry standards, a raised floor used as an air plenum must have at least ________ of clearance.",
+  "answers": [
+   "One foot",
+   "One meter",
+   "24 inches",
+   "30 inches"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The exercise uses 24 inches as its assumed plenum clearance. In facility design, the required clearance depends on airflow, obstructions, equipment, and applicable specifications. Treat the number as a scenario assumption.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q64",
+  "question": "Raised flooring can serve as both an air plenum and ________.",
+  "answers": [
+   "A convenient location for RAID arrays",
+   "Cool storage for data center personnel meals",
+   "A conduit for running cable",
+   "Disaster shelter locations"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Raised floors can provide a route for cabling as well as a supply-air plenum. Cable bundles must be arranged to preserve the airflow paths needed for cooling.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q65",
+  "question": "Typically, when raised flooring is used as an air plenum, ________ air is directed through it.",
+  "answers": [
+   "Warm",
+   "Cold",
+   "Bleed",
+   "Exhaust"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In an underfloor supply design, cooled air travels through the plenum and enters the cold aisle through floor openings. Server fans draw it through the equipment and exhaust warm air into the hot aisle.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q66",
+  "question": "There are two general types of smoke detectors. One type uses a light source to detect the presence of particulate matter resulting from a fire, and the other uses ________.",
+  "answers": [
+   "Electric pulses",
+   "Small amounts of radioactive material",
+   "Fiber-optic mechanisms",
+   "A water-pressure plate"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "An ionization smoke detector uses a small radioactive source to ionize air between electrodes. Smoke changes the electrical current; a photoelectric detector instead senses changes in light.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q67",
+  "question": "Fire suppression systems are often linked to a detection system. Common detection systems include all of the following except ________.",
+  "answers": [
+   "Heat",
+   "Pressure",
+   "Flame",
+   "Smoke"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Fire makes heat, light and smoke, not pressure. A detector signals that fire may be present, while a suppression agent acts on the fire. Clean-agent selection also considers occupied-space safety, equipment effects, and environmental properties.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q68",
+  "question": "FM-200 has all the following properties except ________.",
+  "answers": [
+   "It’s nontoxic at levels used for fire suppression",
+   "It’s gaseous at room temperature",
+   "It may deplete the Earth’s ozone layer",
+   "It does not leave a film or coagulant after use"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "FM-200 is a gaseous clean agent with zero ozone-depletion potential. Ozone depletion and global warming potential measure different environmental effects, so that property alone does not establish low climate impact.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q69",
+  "question": "FM-200 has all the following properties except ________.",
+  "answers": [
+   "It is colorless",
+   "It leaves a faint chemical residue after use",
+   "It is liquid when stored",
+   "It is non-conducive"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "FM-200 is a gaseous agent and normally leaves no extinguishing-agent residue after discharge. That characteristic matters around electronics, though a real fire can still leave smoke, soot, or decomposition products.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q70",
+  "question": "DHCP servers in a network will provide the clients with all of the following except ________.",
+  "answers": [
+   "A temporary IP address",
+   "Encryption protocols",
+   "A default gateway",
+   "Time server synchronization"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "DHCP leases network configuration such as an IP address, subnet mask, default gateway, and DNS server addresses. It does not supply application encryption keys or authenticate the contents of later traffic.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q71",
+  "question": "You are the security officer for a cloud deployment. In order to isolate data in transit, you can choose to implement all of the following techniques/technologies except ________.",
+  "answers": [
+   "DNSSEC",
+   "TLS",
+   "IDS/IPS",
+   "IPSec"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "IDS/IPS watches traffic; it doesn't separate it. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q72",
+  "question": "All of the following techniques are used in OS hardening except ________.",
+  "answers": [
+   "Removing default accounts",
+   "Disallowing local save of credentials",
+   "Removing unnecessary services",
+   "Preventing all administrative access"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Somebody must still be able to fix it, so you can't lock out every admin. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q73",
+  "question": "You are performing an audit of the security controls used in a cloud environment. Which of the following would best serve your purpose?",
+  "answers": [
+   "The business impact analysis (BIA)",
+   "A copy of the VM baseline configuration",
+   "The latest version of the company’s financial records",
+   "A SOC 3 report from another (external) auditor"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The baseline shows how it should be, so you can compare. Locate the control at a point where it can observe or enforce the policy. A network-only control, for example, may lack visibility into data kept or processed entirely on an endpoint.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q74",
+  "question": "In a cloud environment, prior to putting a node into maintenance mode, all of the following actions should be taken except ________.",
+  "answers": [
+   "Prevent any new users from logging on/creating any new instances",
+   "Migrate any existing guest VMs to another node",
+   "Disable alerts from host-based IDS/IPS/firewalls",
+   "Disable logging functions/tools"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Keep logging active during host maintenance so operators can reconstruct migrations, shutdowns, and configuration changes. Verify that events are forwarded before taking the host offline.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q75",
+  "question": "A cloud provider conducting scheduled maintenance of the environment should do all the following except ________.",
+  "answers": [
+   "Notify any customers who may be affected",
+   "Require reverification of all user accounts",
+   "Follow approved change-management procedures/processes",
+   "Confirm that remaining resources are sufficient to manage the minimum load as dictated by SLAs"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "No need to make everybody prove themselves again. Facility and infrastructure controls address different failure modes. Trace the path of air, power, traffic, or workload placement to identify what the proposed control can affect.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q76",
+  "question": "Which of the following is characterized by a set maximum capacity?",
+  "answers": [
+   "A secret-sharing-made-short (SSMS) bit-splitting implementation",
+   "A tightly coupled cloud storage cluster",
+   "A loosely coupled cloud storage cluster",
+   "A public-key infrastructure"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In a tight team everything must match, so it can only grow so much. Facility and infrastructure controls address different failure modes. Trace the path of air, power, traffic, or workload placement to identify what the proposed control can affect.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q77",
+  "question": "Which of the following is an open-source cloud-based software project characterized by a toolset that includes components called Nova, Neutron, Heat, Ironic, and Cinder?",
+  "answers": [
+   "OWASP",
+   "OAuth",
+   "OpenStack",
+   "Apache"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "OpenStack is an infrastructure platform composed of services. Nova provides compute, Neutron networking, and Cinder block storage. Recognizing those roles distinguishes the platform from a single hypervisor.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q78",
+  "question": "You are the security directory for a call center that provides live support for customers of various vendors. Your staff handles calls regarding refunds, complaints, and the use of products customers have purchased. In order to process refunds, your staff will have access to purchase information, determine which credit card the customer used, and will need to identify specific elements of personal data. How should you best protect this sensitive data, and still accomplish the purpose?",
+  "answers": [
+   "Encrypt the data while it is at rest, but allow the call center personnel to decrypt it for refund transactions.",
+   "Encrypt the data while call center personnel are performing their operations.",
+   "Mask the data while call center personnel are performing their operations.",
+   "Have the call center personnel request the pertinent information from the customer for every refund transaction."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Cover most of the number and show only the part needed. Retention rules should identify the data owner, retention trigger, duration, and disposition. A preserved archive must also remain accessible and readable when it is needed.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q79",
+  "question": "Which of the following is not typically included as a basic phase of the software development life cycle?",
+  "answers": [
+   "Define",
+   "Design",
+   "Describe",
+   "Develop"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Lifecycle models commonly include requirements, design, implementation, testing, deployment, and retirement. The exact labels vary; the distractor is “Describe” in the model this question uses.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q80",
+  "question": "What is the most important input to the SDLC?",
+  "answers": [
+   "Senior management direction",
+   "Legislation/regulation",
+   "Investor oversight",
+   "Business requirements"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Business requirements define the problem the software must solve and the constraints within which it must operate. They give the team a basis for design decisions and acceptance tests.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q81",
+  "question": "Which of the following can be included in the cloud security architecture as a means to identify and deter hostile SQL commands?",
+  "answers": [
+   "Web application firewall (WAF)",
+   "API gateway",
+   "Data leak protection (DLP)",
+   "Database activity monitor (DAM)"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A DAM watches the database and stops bad commands. Link a security requirement to a testable outcome. Code review, application testing, and configuration checks supply different evidence about whether that outcome was achieved.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q82",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Which cloud service/deployment model would probably best suit your needs?",
+  "answers": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "Community"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A managed platform lets developers deploy test applications without maintaining the underlying operating system. The service model is PaaS; the deployment choice separately determines who shares the environment.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q83",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Which of the following tools/technologies/techniques may be very useful for your purposes?",
+  "answers": [
+   "Data leak protection (DLP)",
+   "Digital rights management (DRM)",
+   "Sandboxing",
+   "Web application firewall (WAF)"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A sandbox isolates an application so testers can observe its behavior under controlled conditions. Restrict its network paths and credentials so test activity cannot change production data.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q84",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Previous releases have shipped with major flaws that were not detected in the testing phase; leadership wants to avoid repeating that problem. What tool/technique/technology might you suggest to aid in identifying programming errors?",
+  "answers": [
+   "Vulnerability scans",
+   "Open source review",
+   "SOC audits",
+   "Regulatory review"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Independent reviewers can notice assumptions or error paths the author overlooked. Reviewing code alongside representative tests helps distinguish a suspected defect from intended behavior.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q85",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Previous releases have shipped with major flaws that were not detected in the testing phase; leadership wants to avoid repeating that problem. It is important to prevent ________ from being present during the testing.",
+  "answers": [
+   "Senior management",
+   "Marketing department personnel",
+   "Finance analysts",
+   "Programmers who worked on the software"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The makers shouldn't grade their own work. Link a security requirement to a testable outcome. Code review, application testing, and configuration checks supply different evidence about whether that outcome was achieved.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q86",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Management is interested in adopting an Agile development style. When you explain what impact this will have, you note that ________ may be decreased by this option.",
+  "answers": [
+   "Speed of development",
+   "Thoroughness of documentation",
+   "Availability of prototypes",
+   "Customer collaboration"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Agile development values working software and feedback. Documentation can be lighter, but security requirements, key design decisions, and evidence needed for maintenance still have to be recorded.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q87",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Management is interested in adopting an Agile development style. In order for this to happen, the company will have to increase the involvement of ________.",
+  "answers": [
+   "Security personnel",
+   "Budget and finance representatives",
+   "Members of the user group",
+   "Senior management"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Frequent feedback from users helps the team test whether each increment meets the business need. A misunderstanding discovered after one iteration costs less to correct than one discovered after the final release.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q88",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Management is interested in adopting an Agile development style. This will be typified by which of the following traits?",
+  "answers": [
+   "Reliance on a concrete plan formulated during the Define phase",
+   "Rigorous, repeated security testing",
+   "Isolated programming experts for specific functional elements",
+   "Short, iterative work periods"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Iterative development revisits assumptions as the team learns. Incremental delivery makes a small piece of working functionality available for feedback before the whole product is complete.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q89",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Management is interested in adopting an Agile development style. This will be typified by which of the following traits?",
+  "answers": [
+   "Daily meetings",
+   "A specific shared toolset",
+   "Defined plans that dictate all efforts",
+   "Addressing customer needs with an exhaustive initial contract"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "A daily coordination meeting is characteristic of Scrum. Its purpose is to inspect progress and adapt the near-term plan; other Agile methods can use different meeting practices.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q90",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. The back end of the software will have the data structured in a way to optimize XML requests. Which API programming style should programmers most likely concentrate on for the front-end interface?",
+  "answers": [
+   "SOAP",
+   "REST",
+   "SAML",
+   "DLP"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "SOAP defines an XML messaging envelope. That makes XML a relevant clue when an interface must exchange structured SOAP messages; SOAP is a messaging protocol rather than a user-interface design language.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q91",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. You recommend the use of STRIDE threat modeling to assess potential risks associated with the software. Which of the following is not addressed by STRIDE?",
+  "answers": [
+   "External parties presenting false credentials",
+   "External parties illicitly modifying information",
+   "Participants able to deny a transaction",
+   "Users unprepared for secure operation by lack of training"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "STRIDE covers spoofing, tampering, repudiation, information disclosure, denial of service, and elevation of privilege. Training can mitigate some threats, but training is not itself a STRIDE category.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q92",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Management has decided that the company will deploy encryption, DLP, and DRM in the cloud environment for additional protection. When consulting with management, you explain that these tools will be most likely to reduce ________.",
+  "answers": [
+   "External threats",
+   "Internal threats",
+   "Software vulnerabilities",
+   "Quality of service"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A security tool can introduce processing overhead or latency. Measure the effect under representative load because the actual performance cost depends on configuration and placement.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q93",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting its testing environment. Your company has, and wishes to retain, ISO 27034 certification. For every new application it creates, it will also have to create a(n) ________.",
+  "answers": [
+   "Organizational normative framework (ONF)",
+   "Application normative framework (ANF)",
+   "Intrinsic normative framework (INF)",
+   "SOC 3 report"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "An application normative framework selects the organizational security rules and controls that apply to a particular application. Applications with different data or trust boundaries can need different selections.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q94",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting a customer-facing production environment. Many of your end users are located in the European Union and will provide personal data as they utilize your software. Your company will not be allowed to use a cloud data center in which of the following countries?",
+  "answers": [
+   "Japan",
+   "Australia",
+   "Belgium",
+   "Chile"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "In the book's list Chile had no accepted law. **⚠️ Less certain:** Dated: only Belgium is in the EU; Japan is now approved. Australia has no formal decision either.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q95",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting a customer-facing production environment. Many of your end users are located in the European Union, and will provide personal data as they utilize your software. Your company will not be allowed to use a cloud data center in which of the following countries?",
+  "answers": [
+   "Argentina",
+   "Israel",
+   "Korea",
+   "Switzerland"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "When the book was written, Korea wasn't accepted. **⚠️ Less certain:** Dated: South Korea received EU approval in December 2021.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q96",
+  "question": "You are the security manager for a software development firm. Your company is interested in using a managed cloud service provider for hosting a customer-facing production environment. Many of your end users are located in the European Union and will provide personal data as they utilize your software. Your company will not be allowed to use a cloud data center in which of the following countries?",
+  "answers": [
+   "Canada",
+   "Singapore",
+   "France",
+   "Kenya"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Kenya had no privacy law then. **⚠️ Less certain:** Singapore isn't formally approved either, and Kenya passed a law in 2019.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q97",
+  "question": "Which of the following is not a core principle included in the OECD privacy guidelines?",
+  "answers": [
+   "The individual must have the ability to refrain from sharing their data.",
+   "The individual must have the ability to correct errors in their data.",
+   "The individual must be able to request a purge of their data.",
+   "The entity holding the data must secure it."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Asking for everything to be erased is a GDPR idea, not a core OECD one. Distinguish the person the information concerns from the organizations that decide how to use it or process it on another party's behalf. Responsibility depends on the activity and the legal context.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q98",
+  "question": "Who is the entity identified by personal data?",
+  "answers": [
+   "The data owner",
+   "The data processor",
+   "The data custodian",
+   "The data subject"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The data subject is the individual identified or identifiable from the data. The organization holding the records may instead be a controller or processor, depending on what decisions it makes.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q99",
+  "question": "What is the current EU privacy legislation that restricts dissemination of personal data outside the EU?",
+  "answers": [
+   "The EU Data Directive",
+   "Privacy Shield",
+   "The General Data Protection Regulation",
+   "Sarbanes-Oxley"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "GDPR Chapter V governs qualifying transfers of personal data outside the relevant European area. A transfer can use a recognized mechanism such as an adequacy decision or appropriate safeguards.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q100",
+  "question": "In order for American companies to process personal data belonging to EU citizens, they must comply with the Privacy Shield program. The program is administered by the US Department of Transportation and the ________.",
+  "answers": [
+   "US State Department",
+   "Fish and Wildlife Service",
+   "Federal Trade Commission",
+   "Federal Communication Commission"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The Federal Trade Commission shared the job with Transportation. **⚠️ Less certain:** Dated: Privacy Shield was struck down in 2020; Commerce ran the list.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q101",
+  "question": "In addition to the Privacy Shield program, what other means can non-EU companies use, to be allowed to process personal data of EU citizens?",
+  "answers": [
+   "Enhanced security controls",
+   "Standard contractual clauses",
+   "Increased oversight",
+   "Modified legal regulation"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Standard contractual clauses are a recognized transfer safeguard when used under the applicable conditions. The question references the former EU–US Privacy Shield adequacy decision, which was invalidated in 2020.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q102",
+  "question": "Which entity is legally responsible for the protection of personal data?",
+  "answers": [
+   "The data subject",
+   "The data controller",
+   "The data processor",
+   "The data steward"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The controller determines the purposes and means of processing and must meet the obligations that accompany that role. A processor also has duties of its own; delegating operations does not eliminate accountability.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q103",
+  "question": "When a company is first starting and has no defined processes and little documentation, it can be said to be at level ________ of the Capability Maturity Model.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "At the initial maturity level, outcomes depend heavily on individual effort and processes may be inconsistent. Higher maturity requires repeatable practices and evidence that they are actually followed.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q104",
+  "question": "Which of the following standards addresses a company’s entire security program, involving all aspects of various security disciplines?",
+  "answers": [
+   "ISO 27001",
+   "ISO 27002",
+   "NIST 800-37",
+   "SSAE 16"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "ISO 27001 covers the whole security program. ISO/IEC 27001 sets requirements for an information security management system. An assessment considers the certified scope and how the organization manages security risks within it.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q105",
+  "question": "A cloud provider might only release SOC 2, Type 2 reports to ________.",
+  "answers": [
+   "Regulators",
+   "The public",
+   "Potential customers",
+   "Current customers"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "It has deep secrets, so it's shown just to customers. **⚠️ Less certain:** Serious prospects may see it too under an NDA.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q106",
+  "question": "A cloud provider’s SOC 1 report may not be useful to customers interested in determining the provider’s security posture because the SOC 1 report only contains information about ________.",
+  "answers": [
+   "Sales projections",
+   "Financial reporting",
+   "Previous customer satisfaction",
+   "Process definition"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A SOC 1 report covers controls relevant to user entities' internal control over financial reporting. For assurance about security or availability, request evidence scoped to those criteria.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q107",
+  "question": "The Payment Card Industry Data Security Standard requires different levels of activity based on participants’ ________.",
+  "answers": [
+   "Number of personnel",
+   "Branch Locations",
+   "Number of transactions per year",
+   "Preferred banking institutions"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The question uses payment transaction volume to distinguish merchant levels. Validation obligations can vary with payment-brand rules, so identify the applicable program before assigning a level.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q108",
+  "question": "Which IT product review framework is intended to determine the accuracy of vendor claims regarding security functions of the product?",
+  "answers": [
+   "Intertek",
+   "FIPS 140-2",
+   "PCI DSS",
+   "Common Criteria"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Common Criteria checks whether products do what they claim. A maturity model describes how consistently a process is performed. An assurance report, product evaluation, and provider registry entry each describe different evidence and scope.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q109",
+  "question": "What is the lowest level of cryptographic security for a cryptographic module, according to the FIPS 140-2 standard?",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In the FIPS 140-2 framework named in the question, Level 1 is the lowest of four levels. Validation concerns a defined cryptographic module and configuration rather than every security property of a product containing it.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q110",
+  "question": "What is the highest level of the Cloud Security Alliance’s Security, Trust, and Assurance Registry certification program for cloud service providers?",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "This question uses a historical three-level CSA STAR model and asks for the highest level in that model. Program structures can change, so distinguish the model named in study material from a provider's actual registry entry.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q111",
+  "question": "Every cloud service provider that opts to join the CSA STAR program registry must complete a ________.",
+  "answers": [
+   "SOC 2, Type 2 audit report",
+   "Consensus Assessment Initiative Questionnaire (CAIQ)",
+   "NIST 800-37 RMF audit",
+   "ISO 27001 ISMS review"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The Consensus Assessments Initiative Questionnaire (CAIQ) lets a provider describe its controls in a structured format. A completed self-assessment supplies the provider's claims; independent assessment supplies a different level of assurance.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q112",
+  "question": "The term cloud carrier most often refers to ________.",
+  "answers": [
+   "The cloud provider",
+   "The cloud customer",
+   "An ISP",
+   "A cloud manager"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A cloud carrier provides the network connection that transports the service between provider and customer. An ISP can play this role even when a different company hosts and operates the application.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q113",
+  "question": "In a centralized broker identity federation, which entity typically creates and sends the SAML token?",
+  "answers": [
+   "The cloud provider",
+   "The ISP",
+   "The broker",
+   "The cloud customer"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The broker is the trusted helper who sends the token. Identify the protocol's input and the assurance it provides. Identity assertions, encrypted transport, and inspection of application commands operate at different points in a system.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q114",
+  "question": "Which of the following tools incorporates and references the requirements listed in all the others?",
+  "answers": [
+   "ISO 27001",
+   "CSA Cloud Controls Matrix",
+   "FedRAMP",
+   "ENISA"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The Cloud Controls Matrix maps cloud control objectives to other frameworks. A mapping helps identify overlap, but it does not demonstrate that a provider implemented a particular control.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q115",
+  "question": "Which of the following is an example of true multifactor authentication?",
+  "answers": [
+   "Having a login that requires both a password and a PIN",
+   "Using a thumbprint and voice recognition software for access control",
+   "Presenting a credit card along with a Social Security card",
+   "Signing a personal check"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The check is something you have, and your signature shows who you are. **⚠️ Less certain:** All the others use one kind of proof twice.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q116",
+  "question": "Which of the following is appropriate to include in an SLA?",
+  "answers": [
+   "That the provider deliver excellent uptime",
+   "That the provider only host the customer’s data within specific jurisdictions",
+   "That any conflicts arising from the contract be settled within a particular jurisdiction",
+   "The specific amount of data that can be uploaded to the cloud environment in any given month"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A measurable SLA term identifies the service outcome, how it is measured, and the evaluation period. For availability, the parties also need to define what counts as downtime.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q117",
+  "question": "Which of the following is not typically included in the list of critical assets specified for continuity during BCDR contingency operations?",
+  "answers": [
+   "Systems",
+   "Data",
+   "Cash",
+   "Personnel"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Cash isn't usually listed. Systems, data and people are. A recovery exercise should verify the age of the restored data and the time to resume the business function. A technically successful restore may still miss either objective.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q118",
+  "question": "Which of the following is not typically a BCDR construct involving cloud computing?",
+  "answers": [
+   "On-premises production environment; cloud BCDR environment",
+   "Cloud production environment; same provider BCDR environment",
+   "Cloud production environment; different provider BCDR environment",
+   "Cloud production environment; on-premises BCDR environment"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Coming back home from the cloud isn't usual; people choose the cloud to avoid owning that place. A recovery exercise should verify the age of the restored data and the time to resume the business function. A technically successful restore may still miss either objective.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q119",
+  "question": "A database activity monitor (DAM) functions at layer ________ of the OSI model.",
+  "answers": [
+   "1",
+   "3",
+   "5",
+   "7"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A database activity monitor interprets operations such as database queries. Understanding the requested operation places that inspection at the application layer, OSI layer 7. Lower layers carry the traffic without interpreting the database command.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q120",
+  "question": "Which of the following API construction models is most popular among web developers currently?",
+  "answers": [
+   "Simple object access protocol (SOAP)",
+   "Graphical user interface (GUI)",
+   "Representational state transfer (REST)",
+   "HTML"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "REST is a common architectural style for web APIs. Clients address resources and use HTTP methods to operate on them. The technical distinction is more useful than a claim about which style is currently most popular.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q121",
+  "question": "Why is it important to force all instantiated virtual machines to check current configuration records?",
+  "answers": [
+   "Snapshotted images don’t take patches.",
+   "Configurations are constantly changing.",
+   "Documentation is difficult in the cloud.",
+   "Users are always changing configurations."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Sleeping machines miss their fixes, so check them on waking. Link a security requirement to a testable outcome. Code review, application testing, and configuration checks supply different evidence about whether that outcome was achieved.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q122",
+  "question": "Which of the following standards is typically used to convey public key information in a PKI arrangement?",
+  "answers": [
+   "SAML",
+   "X.400",
+   "X.509",
+   "802.11"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "An X.509 certificate associates a public key with a subject and includes an issuer's signature. A relying party verifies the trust chain, validity period, and intended identity before accepting the binding.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q123",
+  "question": "Which of the following is not commonly considered a form of privacy data processing?",
+  "answers": [
+   "Storing",
+   "Computing",
+   "Destroying",
+   "Buying"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A purchase is a commercial transaction, but obtaining, recording, or using personal data during that transaction can constitute processing. The keyed choice distinguishes the commercial label from explicit data operations; it should not be read as an exemption for purchased data.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q124",
+  "question": "Who should be the only entity allowed to declare that an organization can return to normal following contingency or BCDR operations?",
+  "answers": [
+   "Regulators",
+   "Law enforcement",
+   "The incident manager",
+   "Senior management"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The person or group authorized by the recovery plan declares the return to normal operations. Technical teams should first provide evidence that the primary environment is healthy, data is consistent, and failback risks are controlled.",
+  "domain": "Practice Exam 2"
+ },
+ {
+  "id": "chapter8-Q125",
+  "question": "All of the following entitles are required to use FedRAMP-accredited Cloud Service Providers except ________.",
+  "answers": [
+   "The US post office",
+   "The Department of Homeland Security",
+   "DHL",
+   "The CIA"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A private delivery company doesn't have to; government offices do. Check what the assurance evidence actually covers. A provider report, product evaluation, contract metric, and compliance mapping each support a different decision.",
+  "domain": "Practice Exam 2"
+ }
+]

@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "chapter6-Q1",
+  "question": "The current American Institute of Certified Public Accountants (AICPA) standard was created in reaction to what US federal law?",
+  "answers": [
+   "Gramm-Leach-Bliley Act (GLBA)",
+   "Sarbanes-Oxley Act (SOX)",
+   "Family Education Rights and Privacy Act (FERPA)",
+   "Payment Card Industry Data Security Standards (PCI DSS)"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "After big companies lied about money, SOX demanded honest checks, so accountants wrote new rules. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q2",
+  "question": "The Cloud Security Alliance (CSA) Security, Trust, and Assurance Registry (STAR) program has ________ tiers.",
+  "answers": [
+   "Two",
+   "Three",
+   "Four",
+   "Eight"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "STAR has three levels: check yourself, be checked by someone else, and be checked all the time. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q3",
+  "question": "The Cloud Security Alliance (CSA) Security, Trust, and Assurance Registry (STAR) program’s tier of self-assessment is which of the following?",
+  "answers": [
+   "Tier 1",
+   "Tier 2",
+   "Tier 5",
+   "Tier 8"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The first level is self-assessment, like grading your own homework. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q4",
+  "question": "Alice and Bob want to use the Internet to communicate privately. They each have their own asymmetric key pairs and want to use them to create temporary symmetric keys for each connection/session. Which of the following will enable them to do this?",
+  "answers": [
+   "Remote Authentication Dial-In User Service (RADIUS)",
+   "Rivest-Shamir-Adelman (RSA) encryption",
+   "Diffie-Hellman exchange",
+   "Terminal Access Controller Access-Control System (TACACS)"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Diffie-Hellman lets two people make a shared secret even while others listen, like mixing secret paint colors. An authenticated exchange can establish a shared secret without sending the secret itself. Diffie-Hellman alone does not establish the identities of the participants.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q5",
+  "question": "Which one of the following technologies allows you to utilize your existing TCP/IP network to manage data storage elements using IP traffic?",
+  "answers": [
+   "Internet Small Computer System Interface (iSCSI)",
+   "Fibre Channel",
+   "Fibre Channel over Ethernet (FCoE)",
+   "Storage area networks (SAN)"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "iSCSI sends storage commands over the ordinary network you already have. Storage transported over IP still consumes network and backend capacity. Provisioning more logical capacity than is physically available creates a dependency on actual utilization.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q6",
+  "question": "When implementing iSCSI in your network environment, what is one of the possible problems you can accidentally create?",
+  "answers": [
+   "Neutrality",
+   "Oversubscription",
+   "Dampening",
+   "Surges"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Too many cars on one road cause a jam. Too much storage traffic does the same. Storage transported over IP still consumes network and backend capacity. Provisioning more logical capacity than is physically available creates a dependency on actual utilization.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q7",
+  "question": "Which of the following is not a way of managing risk?",
+  "answers": [
+   "Mitigation",
+   "Acceptance",
+   "Avoidance",
+   "Streamlining"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "You can reduce, accept, avoid or pass on risk. \"Streamlining\" isn't one. Risk treatment can reduce, avoid, transfer, or accept exposure. Document the decision and check whether the selected measures work as intended.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q8",
+  "question": "The Organization for Economic Cooperation and Development (OECD) is a multinational entity that creates nonbinding policy suggestions for its member countries. The OECD has published recommendations for privacy laws. One of the characteristics the OECD suggests that privacy laws include is the ________.",
+  "answers": [
+   "Amorphous curtailment principle",
+   "Collection limitation principle",
+   "State-based incorporation principle",
+   "Hard-copy instantiation principle"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Collection limitation: take only the information you need, like just one cookie. Map the scenario to the step in the data life cycle being governed. Deciding what to collect, checking its accuracy, specifying its purpose, and limiting later use are distinct obligations.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q9",
+  "question": "The Organization for Economic Cooperation and Development (OECD) is a multinational entity that creates nonbinding policy suggestions for its member countries. The OECD has published recommendations for privacy laws. One of the characteristics the OECD suggests that privacy laws include is the ________.",
+  "answers": [
+   "Data quality principle",
+   "Transformative neologism principle",
+   "Encryption matrices principle",
+   "Restful state principle"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Data quality: the information should be right and up to date. Map the scenario to the step in the data life cycle being governed. Deciding what to collect, checking its accuracy, specifying its purpose, and limiting later use are distinct obligations.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q10",
+  "question": "The Organization for Economic Cooperation and Development (OECD) is a multinational entity that creates nonbinding policy suggestions for its member countries. The OECD has published recommendations for privacy laws. One of the characteristics the OECD suggests that privacy laws include is the ________.",
+  "answers": [
+   "Archipelago enhancement principle",
+   "Solidity restoration principle",
+   "Netherworking substrate principle",
+   "Purpose specification principle"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Purpose specification: say why you want the information before taking it. Map the scenario to the step in the data life cycle being governed. Deciding what to collect, checking its accuracy, specifying its purpose, and limiting later use are distinct obligations.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q11",
+  "question": "The Organization for Economic Cooperation and Development (OECD) is a multinational entity that creates nonbinding policy suggestions for its member countries. The OECD has published recommendations for privacy laws. One of the characteristics the OECD suggests that privacy laws include is the ________.",
+  "answers": [
+   "Use limitation principle",
+   "Erstwhile substitution principle",
+   "Flatline cohesion principle",
+   "Airstream fluidity principle"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Use limitation: use it only for what you promised. Map the scenario to the step in the data life cycle being governed. Deciding what to collect, checking its accuracy, specifying its purpose, and limiting later use are distinct obligations.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q12",
+  "question": "The Organization for Economic Cooperation and Development (OECD) is a multinational entity that creates nonbinding policy suggestions for its member countries. The OECD has published recommendations for privacy laws. One of the characteristics the OECD suggests that privacy laws include is the ________.",
+  "answers": [
+   "Transient data principle",
+   "Security safeguards principle",
+   "Longtrack resiliency principle",
+   "Arbitrary insulation principle"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Security safeguards: keep people's information safe. Map the scenario to the step in the data life cycle being governed. Deciding what to collect, checking its accuracy, specifying its purpose, and limiting later use are distinct obligations.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q13",
+  "question": "The Organization for Economic Cooperation and Development (OECD) is a multinational entity that creates nonbinding policy suggestions for its member countries. The OECD has published recommendations for privacy laws. One of the characteristics the OECD suggests that privacy laws include is the ________.",
+  "answers": [
+   "Volcanic principle",
+   "Inherency principle",
+   "Repository principle",
+   "Openness principle"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Openness: be honest about what you do with information. Map the scenario to the step in the data life cycle being governed. Deciding what to collect, checking its accuracy, specifying its purpose, and limiting later use are distinct obligations.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q14",
+  "question": "The Organization for Economic Cooperation and Development (OECD) is a multinational entity that creates non-binding policy suggestions for its member countries. The OECD has published recommendations for privacy laws. The OECD privacy principles influenced which lawmaking body and are readily apparent in the law(s) it created?",
+  "answers": [
+   "US Congress",
+   "European Union",
+   "Politburo",
+   "International Standards Organization (ISO)"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The European Union liked the OECD's ideas and built its privacy laws from them. Identify the data, the processing purpose, and the applicable jurisdiction before selecting a privacy requirement. A rule for one sector or transfer arrangement may have a narrower scope than a general privacy principle.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q15",
+  "question": "Which of the following is not a way in which an entity located outside the EU can be allowed to gather/process privacy data belonging to EU citizens?",
+  "answers": [
+   "Be located in a country with a nationwide law that complies with the EU laws",
+   "Appeal to the EU High Court for permission",
+   "Create binding contractual language that complies with the EU laws",
+   "Join the Safe Harbor/Privacy Shield program in its own country"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "You can't ask a court for a special pass. Good laws, contracts or a program are the ways. Safe Harbor and Privacy Shield describe historical EU–US transfer arrangements. The Privacy Shield adequacy decision was invalidated in 2020. Identify the period named before interpreting the answer.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q16",
+  "question": "The Privacy Shield program is ________.",
+  "answers": [
+   "Voluntary for non-EU entities",
+   "Mandatory for all EU entities",
+   "Mandatory for all non-EU entities",
+   "Voluntary for all EU entities"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Nobody forces a company to join Privacy Shield; it was a choice. It was struck down in 2020. Safe Harbor and Privacy Shield describe historical EU–US transfer arrangements. The Privacy Shield adequacy decision was invalidated in 2020. Identify the period named before interpreting the answer.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q17",
+  "question": "Which of the following countries does not have a federal privacy law that complies with the EU Data Directive/Privacy Regulation?",
+  "answers": [
+   "Canada",
+   "United States",
+   "Switzerland",
+   "Japan"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The US had no single privacy law like Europe's. Safe Harbor and Privacy Shield describe historical EU–US transfer arrangements. The Privacy Shield adequacy decision was invalidated in 2020. Identify the period named before interpreting the answer.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q18",
+  "question": "Which of the following countries does not have a federal privacy law that complies with the EU Data Directive/Privacy Regulation?",
+  "answers": [
+   "Argentina",
+   "Israel",
+   "Australia",
+   "Brazil"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "In 2018 Brazil had no approved law, while the others were treated as good enough. **⚠️ Less certain:** Dated: Brazil passed the LGPD. Australia also has no formal EU adequacy decision.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q19",
+  "question": "In the United States, who manages the Safe Harbor/Privacy Shield program for voluntary compliance with EU data privacy laws?",
+  "answers": [
+   "Department of State",
+   "Department of Interior",
+   "Department of Trade",
+   "Department of Commerce"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The Department of Commerce looked after the sign-up list. Safe Harbor and Privacy Shield describe historical EU–US transfer arrangements. The Privacy Shield adequacy decision was invalidated in 2020. Identify the period named before interpreting the answer.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q20",
+  "question": "You’re a sophomore at a small, private medical teaching college in the midwestern United States; you make your tuition payments directly from your bank account via a debit card. Which of the following laws and standards will not be applicable to you, your personal data, or the data you work with as a student?",
+  "answers": [
+   "Sarbanes-Oxley Act (SOX)",
+   "Health Information Portability and Accountability Act (HIPAA)",
+   "Payment Card Industry Data Security Standards (PCI DSS)",
+   "Family Educational Rights and Privacy Act (FERPA)"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "SOX is for public companies' money. A student meets health, school and card rules instead. Identify the data, the processing purpose, and the applicable jurisdiction before selecting a privacy requirement. A rule for one sector or transfer arrangement may have a narrower scope than a general privacy principle.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q21",
+  "question": "Which of the following is one of the advantages of using automation in configuration management?",
+  "answers": [
+   "Reduce potential for human error",
+   "Streamline novelty aspects",
+   "Avoid time zone conflicts",
+   "Hard-copy tracking"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Robots don't get tired, so they make fewer mistakes. Automation applies approved changes consistently across many systems. Asset discovery and exception reporting are necessary because unmanaged services can sit outside that process.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q22",
+  "question": "Which of the following is one of the advantages of using automation in configuration management?",
+  "answers": [
+   "Development",
+   "Uniformity",
+   "Texture",
+   "Distinguishing applicability"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The robot does it the same way each time. That's uniformity. Automation applies approved changes consistently across many systems. Asset discovery and exception reporting are necessary because unmanaged services can sit outside that process.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q23",
+  "question": "Which of the following is one of the advantages of using automation in configuration management?",
+  "answers": [
+   "Speed",
+   "Knowledge",
+   "Customization",
+   "Price"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Automation can apply an approved configuration to many instances in parallel. That reduces the delay between approving a change and completing deployment. Verification still matters because an incorrect change can spread just as quickly.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q24",
+  "question": "Under European Union law, what is the difference between a directive and a regulation?",
+  "answers": [
+   "A directive is enforced by the member states; a regulation is enforced by an international body",
+   "A directive is put in place by statute; a regulation is put in place by precedent",
+   "A directive is for local laws; a regulation is for laws dealing with matters outside the EU",
+   "A directive allows member states to create their own laws; a regulation is applied to all member states"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A directive is a goal and each country writes its own law. A regulation is one law for everyone. Identify the data, the processing purpose, and the applicable jurisdiction before selecting a privacy requirement. A rule for one sector or transfer arrangement may have a narrower scope than a general privacy principle.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q25",
+  "question": "You work for a European government agency providing tax counseling services to taxpayers. On your website home page, you include a banner with the following text: “As a visitor to this website, I agree that any information I disclose to the Revenue Guidance Office can be used for any and all purposes under the General Data Protection Regulation (GDPR).” This is followed by a button that says, “I Agree”: users have to click the button, or they are taken to a page that says, “Goodbye. Thank you for visiting the Revenue Guidance Office, and have a nice day.” This method of collecting personal information is ________.",
+  "answers": [
+   "Illegal under the GDPR because it is electronic and needs to be in hard copy",
+   "Legal under the GDPR",
+   "Illegal under the GDPR because it doesn’t allow service if the visitor refuses",
+   "Illegal under the GDPR because it doesn’t ask the nationality of the visitor"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The banner makes access conditional on accepting unspecified future uses of personal data. For consent to serve as a legal basis, it must be freely given, specific, informed, and unambiguous. An electronic button alone does not satisfy those conditions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q26",
+  "question": "Administrative penalties for violating the General Data Protection Regulation (GDPR) can range up to ________.",
+  "answers": [
+   "US$100,000",
+   "500,000 euros",
+   "20,000,000 euros",
+   "1,000,000 euros"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "For the higher tier of GDPR fines, Article 83 sets a ceiling of €20 million or, for an undertaking, 4% of the preceding financial year's worldwide annual turnover, whichever is higher. The euro figure in the answer is only one part of the calculation.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q27",
+  "question": "The EU General Data Protection Regulation (GDPR) addresses performance by ________.",
+  "answers": [
+   "Data subjects",
+   "Data controllers",
+   "Data processors",
+   "Data controllers and processors"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "GDPR tells both controllers (who decide) and processors (who do the work) how to behave. Identify the data, the processing purpose, and the applicable jurisdiction before selecting a privacy requirement. A rule for one sector or transfer arrangement may have a narrower scope than a general privacy principle.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q28",
+  "question": "You are the security manager for a mid-sized nonprofit organization. Your organization has decided to use an SaaS public cloud provider for its production environment. A service contract audit reveals that while your organization has budgeted for 76 user accounts, there are currently 89 active user accounts. Your organization is paying the contract price, plus a per-account fee for every account over the contracted number. This is an example of costs incurred by ________.",
+  "answers": [
+   "Data breach",
+   "Shadow IT",
+   "Intrusions",
+   "Insider threat"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "People added accounts without telling anyone. Secret extra tech is shadow IT. Automation applies approved changes consistently across many systems. Asset discovery and exception reporting are necessary because unmanaged services can sit outside that process.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q29",
+  "question": "An audit against the ________ will demonstrate that an organization has a holistic, comprehensive security program.",
+  "answers": [
+   "SAS 70 standard",
+   "SSAE 16 standard",
+   "SOC 2, Type 2 report matrix",
+   "ISO 27001 certification requirements"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "ISO 27001 looks at the whole security plan, not just one piece. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q30",
+  "question": "An audit against the ________ reporting mechanism will demonstrate that an organization has an adequate security control design.",
+  "answers": [
+   "SOC 1",
+   "SOC 2, Type 1",
+   "SOC 2, Type 2",
+   "SOC 3"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "SOC 2 Type 1 checks the design on one day, like checking a drawing of a lock. A Type 1 examination addresses the design of controls at a specified date. It cannot show from that point-in-time conclusion alone that the controls operated consistently for months.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q31",
+  "question": "A(n) ________ includes reviewing the organization’s current position/performance as revealed by an audit against a given standard.",
+  "answers": [
+   "SOC report",
+   "Gap analysis",
+   "Audit scoping statement",
+   "Federal guideline"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A gap analysis compares where you are with where you should be. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q32",
+  "question": "An audit against the ________ will demonstrate that an organization has adequate security controls to meet its ISO 27001 requirements.",
+  "answers": [
+   "SAS 70 standard",
+   "SSAE 16 standard",
+   "ISO 27002 certification criteria",
+   "NIST SP 800-53"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "ISO 27002 lists the protections to pick for ISO 27001. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q33",
+  "question": "An audit scoping statement might include constraints on all of the following aspects of an environment except ________.",
+  "answers": [
+   "Time spent in the production space",
+   "Business areas/topics to be reviewed",
+   "Automated audit tools allowed in the environment",
+   "Not reviewing illicit activities that may be discovered"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "You can't tell the inspector to ignore a crime. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q34",
+  "question": "An audit scoping statement might include constraints on all of the following aspects of an environment except ________.",
+  "answers": [
+   "Limitation on destructive techniques",
+   "Prohibition of all personnel interviews",
+   "Prohibition on access to the production environment",
+   "Mandate of particular time zone review"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A time zone has nothing to do with the limits of a check. **⚠️ Less certain:** B is also arguable, as banning all interviews would be odd.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q35",
+  "question": "You are the IT director for a European cloud service provider. In reviewing possible certifications your company may want to acquire for its data centers, you consider the possibilities of the CSA STAR program, the Uptime Institute’s Tier certification motif, and ________.",
+  "answers": [
+   "NIST Risk Management Framework (SP 800-37)",
+   "FedRAMP",
+   "ISO 27034",
+   "EuroCloud Star Audit program"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A European provider can use the European program, EuroCloud Star Audit. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q36",
+  "question": "Who should perform the gap analysis following an audit?",
+  "answers": [
+   "The security office",
+   "The auditor",
+   "A department other than the audit target",
+   "An external audit body, other than the original auditor"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Someone who doesn't work there should look, so they're fair and don't hide things. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q37",
+  "question": "An IT security audit is designed to reveal all of the following except ________.",
+  "answers": [
+   "Financial fraud",
+   "Malfunctioning controls",
+   "Inadequate controls",
+   "Failure to meet target standards/guidelines"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "A security check looks at locks. Finding money tricks is for a money check. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q38",
+  "question": "What was first international privacy standard specifically for cloud providers?",
+  "answers": [
+   "NIST SP 800-37",
+   "PIPEDA",
+   "PCI",
+   "ISO 27018"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "ISO 27018 was the first worldwide privacy standard made just for clouds. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q39",
+  "question": "Choose the entity that has not published a privacy principle document that includes recognizing privacy as a general human right including: a subject’s right to access any of their own privacy data; limitations on the use of privacy data collected from subjects; and security measures for privacy data.",
+  "answers": [
+   "OECD",
+   "AICPA",
+   "The EU parliament",
+   "United States Congress"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The US Congress hasn't written such a general privacy law; the others wrote principles. Identify the data, the processing purpose, and the applicable jurisdiction before selecting a privacy requirement. A rule for one sector or transfer arrangement may have a narrower scope than a general privacy principle.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q40",
+  "question": "The field of digital forensics does not include the practice of securely ________ data.",
+  "answers": [
+   "Collecting",
+   "Creating",
+   "Analyzing",
+   "Presenting"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Detectives collect, study and show clues. They must never make them. Identify the data, the processing purpose, and the applicable jurisdiction before selecting a privacy requirement. A rule for one sector or transfer arrangement may have a narrower scope than a general privacy principle.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q41",
+  "question": "Which of the following is a legal practice of removing a suspect from one jurisdiction to another in order for the suspect to face prosecution for violating laws in the latter.",
+  "answers": [
+   "Applicable law",
+   "Judgements",
+   "Criminal law",
+   "Extradition"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Extradition is sending a person to another place to face a judge there. Preserve potentially relevant records with their provenance. A preservation request, authority to collect evidence, and a court's decision about admissibility are separate steps.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q42",
+  "question": "In which court must the defendant be determined to have acted in a certain fashion according to the preponderance of the evidence?",
+  "answers": [
+   "Civil court",
+   "Criminal court",
+   "Religious court",
+   "Tribal court"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In civil court, whoever seems more than half right wins. Preserve potentially relevant records with their provenance. A preservation request, authority to collect evidence, and a court's decision about admissibility are separate steps.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q43",
+  "question": "You are the security manager for a retail sales company that uses an SaaS public cloud service. One of your employees uploads sensitive information they were not authorized to put in the cloud. An administrator working for the cloud provider accesses that information and uses it for an illegal purpose, benefiting the administrator and causing harm to your organization. After you perform all the incident-response activity related to the situation, your organization determines that the price of the damage was US$125,000. Your organization sues the cloud provider, and the jury determines that your organization shares in the blame (liability) for the loss because it was your employee performing an unauthorized action that created the situation. If the jury determines that 25 percent of the evidence shows that the situation was your organization’s fault and 75 percent of the evidence shows that the situation was the cloud provider’s fault, what is the likely outcome?",
+  "answers": [
+   "Your organization owes the cloud provider $31,250",
+   "The cloud provider owes your organization $93,750",
+   "Neither side owes the other party anything",
+   "The cloud provider owes your organization $125,000"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The provider was mostly at fault (over half), so in the book's simple rule you win it all. **⚠️ Less certain:** Many places reduce the award by your share, giving $93,750 (B).",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q44",
+  "question": "You are the security manager for a small American tech firm and investigate an incident. Upon analysis, you determine that one of your employees was stealing proprietary material and selling it to a competitor. You inform law enforcement and turn over the forensic data with which you determined the source and nature of the theft. The prosecutor can use the material you delivered because of ________.",
+  "answers": [
+   "The doctrine of plain view",
+   "The silver platter doctrine",
+   "The General Data Protection Regulation",
+   "The Federal Information System Management Act"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The scenario describes a private employer giving evidence to law enforcement. The relevant issue is whether it searched independently or as an agent of the government. The keyed “silver platter” label refers to a different doctrine rejected in Elkins v. United States and is misleading here.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q45",
+  "question": "You are the security director for an online retailer in Belgium. In February 2019, an audit reveals that your company may have been responsible for exposing personal data belonging to some of your customers over the previous month. Which law is applicable in this instance?",
+  "answers": [
+   "Belgian law",
+   "The General Data Protection Act",
+   "NIST SP 800-53",
+   "The Federal Information Systems Management Act"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The law the question intends is the General Data Protection Regulation (GDPR). It applied by February 2019 and governs qualifying processing of personal data in Belgium. The answer option incorrectly calls it an Act.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q46",
+  "question": "You are the security manager for a software company that uses PaaS in a public cloud service. Your company’s general counsel informs you that they have received a letter from a former employee who is filing a lawsuit against your company. You should immediately issue a(n) ________ to all personnel and offices within your company.",
+  "answers": [
+   "Litigation hold notice",
+   "Audit scoping letter",
+   "Stop loss memo",
+   "Memorandum of agreement"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "A hold notice says \"don't throw anything away!\" because the judge may want it. A litigation hold suspends ordinary disposal of potentially relevant material. Identify custodians and provider-held copies so automated retention jobs do not destroy evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q47",
+  "question": "You are the security manager for a software company that uses PaaS in a public cloud service. Your company’s general counsel informs you that they have received a letter from a former employee who is filing a lawsuit against your company. If you do not take proper steps to retain, capture, and deliver pertinent data to the person making the request (or their attorney), the company could be facing legal problems with ________ as well as the lawsuit.",
+  "answers": [
+   "Spoliation",
+   "Fraud",
+   "Jurisdiction",
+   "Recompositing"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Spoliation means destroying or losing clues, which gets you in trouble. A litigation hold suspends ordinary disposal of potentially relevant material. Identify custodians and provider-held copies so automated retention jobs do not destroy evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q48",
+  "question": "You are the CIO for an IT hardware manufacturer. Your company uses cloud-based SaaS services, including email. You receive a legal request for data pertinent to a case. Your e-discovery efforts will largely be dependent on ________.",
+  "answers": [
+   "The cloud provider",
+   "Regulators",
+   "The cloud customer",
+   "Internal IT personnel"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In SaaS the provider has the data, so you need their help to find it. A litigation hold suspends ordinary disposal of potentially relevant material. Identify custodians and provider-held copies so automated retention jobs do not destroy evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q49",
+  "question": "You work for a company that operates a production environment in the cloud. Another company using the same cloud provider is under investigation by law enforcement for racketeering. Your company should be concerned about this because of the cloud characteristic of ________.",
+  "answers": [
+   "Virtualization",
+   "Pooled resources",
+   "Elasticity",
+   "Automated self-service"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "You share machines, so if police take theirs, yours may go too. A litigation hold suspends ordinary disposal of potentially relevant material. Identify custodians and provider-held copies so automated retention jobs do not destroy evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q50",
+  "question": "You are the security manager for a software company that uses PaaS in a public cloud service. Your company’s general counsel informs you that they have received a letter from a former employee who is filing a lawsuit against your company. What is one of the common practices used in your industry that will have to be halted until the resolution of the case?",
+  "answers": [
+   "Versioning",
+   "Patching",
+   "Threat modeling",
+   "Secure destruction"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Stop shredding things until the case is over. A litigation hold suspends ordinary disposal of potentially relevant material. Identify custodians and provider-held copies so automated retention jobs do not destroy evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q51",
+  "question": "Your company receives a litigation hold notice from a customer that is suing you for harm caused by one of your products. You are using a managed cloud service for your production environment. You determine that the data requested by the litigant is vast and is going be very difficult to review for pertinence to the case. The senior executive at your firm who is making decisions about this case suggests handing over all data the company has archived for the time frame related to the case, whether or not it may be pertinent, in order to both allow the litigant to find the pertinent data and reduce the costs your company would incur if it performed the reform. What should be your response to the executive?",
+  "answers": [
+   "This is an excellent idea: it fulfills the company’s legal requirements and reduces the overall costs of the litigation",
+   "This is a good idea: it may alleviate some of the costs associated with the court case",
+   "This is a bad idea: the company might not realize the full cost savings that it expects",
+   "This is a horrible idea: it could lead to extensive unauthorized disclosure and additional lawsuits"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "If you hand over everything, you also give away other people's secrets. Share only what's needed. Preserve potentially relevant records with their provenance. A preservation request, authority to collect evidence, and a court's decision about admissibility are separate steps.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q52",
+  "question": "Your company receives a litigation hold notice from a customer that is suing you for harm caused by one of your products. You are using a managed cloud service for your production environment. You determine that the data requested by the litigant is vast and is going be very difficult to review for pertinence to the case. Which security control mechanism may also be useful in the e-discovery effort?",
+  "answers": [
+   "Trained and aware personnel",
+   "An egress monitoring solution (DLP)",
+   "A digital rights management (DRM) solution",
+   "A multifactor authentication implementation"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "DLP is good at searching for certain data, so it can help find what's needed. Preserve potentially relevant records with their provenance. A preservation request, authority to collect evidence, and a court's decision about admissibility are separate steps.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q53",
+  "question": "When targeting a cloud customer, a court grants an order allowing a law enforcement entity to seize ________.",
+  "answers": [
+   "Electronic data",
+   "Hardware",
+   "Electronic data and the hardware on which it resides",
+   "Only data extracted from hardware"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A court may let police take the data and the machine that holds it. Preserve potentially relevant records with their provenance. A preservation request, authority to collect evidence, and a court's decision about admissibility are separate steps.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q54",
+  "question": "Your company is defending itself during a civil trial for a breach of contract case. Personnel from your IT department have performed forensic analysis on event logs that reflect the circumstances related to the case. In order for your personnel to present the evidence they collected during forensic analysis as expert witnesses, you should ensure that ________.",
+  "answers": [
+   "Their testimony is scripted, and they do not deviate from the script",
+   "They only present evidence that is favorable to your side of the case",
+   "They are trained and certified in the tools they used",
+   "They are paid for their time while they are appearing in the courtroom"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "An expert must know their tools well, so people can believe them. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q55",
+  "question": "In some jurisdictions, it is mandatory that personnel conducting forensic analysis collection or analysis have a proper ________.",
+  "answers": [
+   "Training credential",
+   "License",
+   "Background check",
+   "Approved toolset"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Some places need detectives to have a license, like a driver. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q56",
+  "question": "You run an IT security incident response team. When seizing and analyzing data for forensic purposes, your investigative personnel modify the data from its original content. For courtroom evidentiary purpose, this makes the data ________.",
+  "answers": [
+   "Inadmissible",
+   "Less believable, if the changes aren’t documented",
+   "Harder to control",
+   "Easily refutable"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "If you change something and don't write it down, people may not believe you. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q57",
+  "question": "You are the security manager for a small investing firm. After a heated debate regarding security control implementation, one of your employees strikes another employee with a keyboard. The local media hear about the incident and broadcast/publish stories about it under the title “Computer-related attack.” What may be the result of this situation?",
+  "answers": [
+   "A criminal trial",
+   "A civil case",
+   "Both criminal and civil proceedings",
+   "Federal racketeering charges"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Hitting someone is a crime and can also mean paying the hurt person. So both are possible. Preserve potentially relevant records with their provenance. A preservation request, authority to collect evidence, and a court's decision about admissibility are separate steps.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q58",
+  "question": "You are the security manager for a small investing firm. After a heated debate regarding security control implementation, one of your employees strikes another employee with a keyboard. The local media hear about the incident and broadcast/publish stories about it under the title “Computer-related attack.” In this circumstance, who would likely be prosecuted?",
+  "answers": [
+   "Your organization",
+   "The attacker",
+   "The victim",
+   "You, as the manager of both parties"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The one who hit is the one who gets in trouble. Preserve potentially relevant records with their provenance. A preservation request, authority to collect evidence, and a court's decision about admissibility are separate steps.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q59",
+  "question": "________ is the legal concept that describes the actions and processes a cloud customer uses to ensure that a reasonable level of protection is applied to the data in their control.",
+  "answers": [
+   "Due care",
+   "Due diligence",
+   "Liability",
+   "Reciprocity"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Due diligence is the work you do to check that things are properly protected. Due care is reflected in reasonable protective action. Due diligence includes investigating and checking whether the chosen safeguards remain adequate.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q60",
+  "question": "Which of the following aspects of virtualization make the technology useful for evidence collection?",
+  "answers": [
+   "Hypervisors",
+   "Pooled resources",
+   "Snapshotting",
+   "Live migration"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A snapshot freezes the whole machine, like a photo of the scene. Record the source, collection method, time, and handling of each item. Hash comparisons help verify integrity, while the custody record documents who controlled the evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q61",
+  "question": "Which of the following practices can enhance both operational capabilities and forensic readiness?",
+  "answers": [
+   "Highly trained forensic personnel",
+   "Regular full backups",
+   "A highly secure data archive",
+   "Homomorphic encryption"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Full copies help if things break and also keep clues. Record the source, collection method, time, and handling of each item. Hash comparisons help verify integrity, while the custody record documents who controlled the evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q62",
+  "question": "Which of the following practices can enhance both operational capabilities and configuration management efforts?",
+  "answers": [
+   "Regular backups",
+   "Constant uptime",
+   "Multifactor authentication",
+   "File hashes"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A hash is a fingerprint. If it changes, the file changed. Record the source, collection method, time, and handling of each item. Hash comparisons help verify integrity, while the custody record documents who controlled the evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q63",
+  "question": "Which of the following is probably the most volatile form of data that might serve a forensic purpose?",
+  "answers": [
+   "Virtual instance RAM",
+   "Hardware RAM",
+   "Hypervisor logs",
+   "Drive storage"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "A virtual machine's memory disappears the moment it stops. **⚠️ Less certain:** Hardware RAM is just as short-lived in practice; the cloud context favors A.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q64",
+  "question": "You are the security representative of a small company doing business through a cloud provider. Your company comes under investigation by law enforcement for possible wrongdoing. In performing e-discovery activity so as to comply with a court order, the cloud provider offers to ship a piece of hardware, a storage drive, from their data center to you for inspection/analysis. What should probably be your response?",
+  "answers": [
+   "Yes. You want it because it gives you the most granular and comprehensive view of the pertinent data",
+   "Yes. You want to be able to inspect it before law enforcement has the opportunity to review it",
+   "No. You don’t want the liability of possibly disclosing someone else’s privacy data",
+   "No. You don’t want the liability of possibly damaging someone else’s property"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "That drive also has other people's secrets on it. You don't want to see them. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q65",
+  "question": "The Reporting phase of forensic investigation usually involves presenting findings to ________.",
+  "answers": [
+   "Senior management",
+   "Regulators",
+   "The court",
+   "Stakeholders"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Stakeholders is the inclusive audience. A court is one possible recipient, while operational investigations may report to incident responders or management. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q66",
+  "question": "When presenting forensic evidence in court as testimony, you should include, if at all possible ________.",
+  "answers": [
+   "Your personal opinion",
+   "A clear, concise view of your side of the case",
+   "Alternative explanations",
+   "Historical examples that have bearing on the circumstances of the current case"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Be fair: also say what else might have happened. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q67",
+  "question": "When collecting digital evidence for forensic purposes, it is important to compare the integrity value for any copied material against ________.",
+  "answers": [
+   "The original",
+   "The backup",
+   "Another copy",
+   "The industry standard"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Compare the copy with the real thing. If fingerprints match, the copy is true. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q68",
+  "question": "Who should be responsible for ensuring the state, security, and control of all evidence, from the time it’s collected until it is presented in court?",
+  "answers": [
+   "The data controller",
+   "The evidence custodian",
+   "The security manager",
+   "The IT director"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The custodian guards the clues all the way to court. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q69",
+  "question": "When accessing an electronic storage file for forensic purposes, it is a best practice to use ________.",
+  "answers": [
+   "Gloves",
+   "A trusted computing base",
+   "Sysadmin access",
+   "A write-blocker"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A write-blocker lets you look but not change, like glass over a painting. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q70",
+  "question": "Which of the following should not be true about any tests performed during forensic analysis?",
+  "answers": [
+   "tests should be repeatable by opposing attorneys",
+   "tests should be standard to the forensics industry",
+   "tests should be performed by trained, certified professionals",
+   "tests should be tailored and customized for specific purposes"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Use the same known tests each time, not ones made up for one case. Document what was collected, by whom, and what changed during examination. A matching hash verifies a copy against a known reference, while an unbroken custody record documents its handling.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q71",
+  "question": "Which of the following pieces of data is considered PII in the EU but not in the US?",
+  "answers": [
+   "Name",
+   "Home address",
+   "Birth date",
+   "Mobile phone number"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Europe counts your mobile number as personal, while the book says the US doesn't always. Identify the data, the processing purpose, and the applicable jurisdiction before selecting a privacy requirement. A rule for one sector or transfer arrangement may have a narrower scope than a general privacy principle.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q72",
+  "question": "The Safe Harbor program, while no longer used, allowed US companies to collect and process privacy information about EU citizens. The program was included in which law?",
+  "answers": [
+   "FISMA",
+   "The EU Data Directive",
+   "HIPAA",
+   "Sarbanes-Oxley Act"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Safe Harbor came from the European Data Directive rules. Safe Harbor and Privacy Shield describe historical EU–US transfer arrangements. The Privacy Shield adequacy decision was invalidated in 2020. Identify the period named before interpreting the answer.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q73",
+  "question": "You are the security manager for a US-based company that has branches abroad, including offices in Germany, Italy, and Brazil. If your company wants to process EU citizen PII data, one of the options is to use standard contractual clauses (also known as model contracts, or binding rules). If you choose this option, your company will have to get approval from ________.",
+  "answers": [
+   "Privacy officials in Italy",
+   "Privacy officials in Brazil",
+   "Privacy officials in Italy and Germany",
+   "Privacy officials in Italy, Germany, and Brazil"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Germany and Italy are in the EU, so they must agree. Brazil isn't. Safe Harbor and Privacy Shield describe historical EU–US transfer arrangements. The Privacy Shield adequacy decision was invalidated in 2020. Identify the period named before interpreting the answer.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q74",
+  "question": "Using cloud storage is considered ________ under most privacy frameworks and laws.",
+  "answers": [
+   "Illegal",
+   "Data collection",
+   "Opt-in",
+   "Processing"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Even just keeping information counts as processing it. Safe Harbor and Privacy Shield describe historical EU–US transfer arrangements. The Privacy Shield adequacy decision was invalidated in 2020. Identify the period named before interpreting the answer.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q75",
+  "question": "Which US federal government entity was the regulator for the American Safe Harbor program and is now in charge of administering the Privacy Shield program?",
+  "answers": [
+   "State Department",
+   "Privacy Protection Office",
+   "Federal Trade Commission",
+   "Department of Health and Human Services"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "For the historical Privacy Shield framework, the Department of Commerce administered the program. The FTC enforced participating companies' promises within its jurisdiction. The stem combines those roles, and the EU–US adequacy decision underpinning Privacy Shield was invalidated in 2020.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q76",
+  "question": "In deciding which cloud provider to use, one of the characteristics you may want to determine about the provider is their level of professionalism. Which of the following tools could be used to determine the thoroughness, detail, and repeatability of the processes and procedures offered by a cloud provider?",
+  "answers": [
+   "The CSA-STAR certification program",
+   "The Risk Management Framework (RMF)",
+   "The Capability Maturity Model (CMM)",
+   "The Eurocloud Star Audit Certification"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "CMM measures how grown-up a company's way of working is. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q77",
+  "question": "SOC 2 reports were intended to be ________.",
+  "answers": [
+   "Released to the public",
+   "Only technical assessments",
+   "Retained for internal use",
+   "Nonbinding"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "SOC 2 reports have secrets inside, so they aren't for everyone. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q78",
+  "question": "In order to receive a SOC 2 Type 2 report from a potential provider, the provider may require you to perform/provide a(n) ________.",
+  "answers": [
+   "Security deposit",
+   "Non-disclosure agreement (NDA)",
+   "CSA STAR certification application",
+   "Act of fealty"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Before you see the secret report, you promise not to tell: an NDA. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q79",
+  "question": "The Generally Accepted Privacy Principles described by the AICPA are very similar to the privacy principles described by ________.",
+  "answers": [
+   "The OECD and EU Data Directive/GDPR",
+   "NIST and ENISA",
+   "HIPAA and GLBA",
+   "The FTC and the US State Department"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "They look alike because all use the same privacy ideas. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q80",
+  "question": "The Payment Card Industry Data Security Standard (PCI DSS) requires that all merchants who want to process credit card transactions be compliant with a wide variety of security control requirements. Approximately how many controls are listed in the PCI DSS?",
+  "answers": [
+   "Around a dozen",
+   "About 20",
+   "About 100",
+   "Over 200"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The intended lesson is the scale of PCI DSS. A control count depends on the version and whether requirements, subrequirements, or assessment procedures are counted. Use the applicable standard and assessment scope when planning the work.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q81",
+  "question": "The Payment Card Industry Data Security Standard (PCI DSS) requires that all merchants who want to process credit card transactions be compliant with a wide variety of security control requirements. Merchants are assigned different tier levels under PCI DSS, based on ________.",
+  "answers": [
+   "Availability",
+   "Redundancy",
+   "Location of their corporate headquarters",
+   "Number of transactions per year"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "How many card payments per year decides the level. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q82",
+  "question": "The Payment Card Industry Data Security Standard (PCI DSS) requires that all merchants who want to process credit card transaction be compliant with a wide variety of security control requirements. The different merchant tier requirements will dictate ________.",
+  "answers": [
+   "Different types of audits each must conduct",
+   "Different amounts of audits each must conduct",
+   "Different control sets based on tier level",
+   "Different cost of controls based on tier level"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Everyone follows the same rules, but bigger ones are checked more. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q83",
+  "question": "Under the Common Criteria, the EAL rating should describe the thoroughness of the design and testing of the security controls in a(n) ________.",
+  "answers": [
+   "Product",
+   "Risk management framework",
+   "Environment",
+   "Given infrastructure"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Common Criteria tests a product, like a toy-safety test. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q84",
+  "question": "________ are required to use only cryptographic modules that are compliant with FIPS 140-2.",
+  "answers": [
+   "Americans",
+   "Cloud providers",
+   "IaaS providers",
+   "US federal agencies"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "US federal agencies must use approved crypto boxes. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q85",
+  "question": "In performing vendor management and selection, one of the questions you, as the potential cloud customer, might ask is, “Does it seem as if this vendor is subject to any pending acquisitions or mergers?” In gathering data to answer this question, what are you are trying to avoid?",
+  "answers": [
+   "Vendor lockout",
+   "Due care",
+   "Third-party dependencies",
+   "Regulatory oversight"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "If the provider is bought or closes, you may be locked out of your things. When evaluating independent assurance, check the criteria, scope, date, and assessor. A self-assessment, an attestation report, and a product evaluation answer different questions.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q86",
+  "question": "US federal entities are required to only use cloud data centers within the borders of the United States. Which law/standard/requirement mandates this?",
+  "answers": [
+   "FISMA",
+   "FedRAMP",
+   "OECD",
+   "GDPR"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "FedRAMP supplies a standardized approach to assessing cloud security for US federal use. A residency requirement must be traced to the applicable authorization, agency requirements, and contract. The question overstates what the FedRAMP label alone establishes.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q87",
+  "question": "The CSA STAR program includes a level of certification for cloud providers that acquire third-party assessments of their environment and controls. Which STAR level is this?",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In the scheme described here, level 2 introduces independent assessment. Ask who examined the controls and what service was in scope before relying on the result; a provider's own questionnaire offers a different kind of evidence.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q88",
+  "question": "________ is the legal concept whereby a cloud customer is held to a reasonable expectation for providing security of its users’ and clients’ privacy data.",
+  "answers": [
+   "Due care",
+   "Due diligence",
+   "Liability",
+   "Reciprocity"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Due care means being as careful as a sensible person would be. Due care is reflected in reasonable protective action. Due diligence includes investigating and checking whether the chosen safeguards remain adequate.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q89",
+  "question": "Under EU law, a cloud customer who gives sensitive data to a cloud provider is still legally responsible for the damages resulting from a data breach caused by the provider; the EU would say that it is the cloud customer’s fault for choosing the wrong provider. This is an example of insufficient ________.",
+  "answers": [
+   "Proof",
+   "Evidence",
+   "Due diligence",
+   "Application of reasonableness"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "If you didn't check the babysitter first, it's your mistake. Due care is reflected in reasonable protective action. Due diligence includes investigating and checking whether the chosen safeguards remain adequate.",
+  "domain": "Legal and Compliance (Domain 6)"
+ },
+ {
+  "id": "chapter6-Q90",
+  "question": "Which of the following is not an enforceable governmental request?",
+  "answers": [
+   "Warrant",
+   "Subpoena",
+   "Court order",
+   "Affidavit"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "An affidavit is a sworn statement, not an order. The others must be obeyed. Preserve potentially relevant records with their provenance. A preservation request, authority to collect evidence, and a court's decision about admissibility are separate steps.",
+  "domain": "Legal and Compliance (Domain 6)"
+ }
+]

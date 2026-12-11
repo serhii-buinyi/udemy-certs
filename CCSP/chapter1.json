@@ -1,0 +1,2004 @@
+[
+ {
+  "id": "chapter1-Q1",
+  "question": "Alice is the CEO for a software company; she is considering migrating the operation from the current on-premises legacy environment into the cloud. Which cloud service model should she most likely consider for her company’s purposes?",
+  "answers": [
+   "Platform as a service (PaaS)",
+   "Software as a service (SaaS)",
+   "Backup as a service (Baas)",
+   "Information as a service (IaaS)"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "A development team using PaaS deploys its own code while the provider maintains the runtime and operating system. That division fits a company looking for a place to build and run applications. SaaS would fit a team looking to use an already-built application.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q2",
+  "question": "Alice is the CEO for a software company; she is considering migrating the operation from the current on-premises legacy environment into the cloud. Which aspect of cloud computing should she be most concerned about, in terms of security issues?",
+  "answers": [
+   "Multitenancy",
+   "Metered service",
+   "Service-level agreement (SLA)",
+   "Remote access"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Multitenancy means sharing one building with strangers, like an apartment block. If the walls are thin, a neighbor might peek at your things. That is new when you leave your own house. Multiple tenants use shared infrastructure, so isolation must prevent one tenant's actions or data from crossing into another's resources.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q3",
+  "question": "Alice is the CEO for a software company; she is considering migrating the operation from the current on-premises legacy environment into the cloud. In order to protect her company’s intellectual property, Alice might want to consider implementing all these techniques/ solutions except ________.",
+  "answers": [
+   "Egress monitoring",
+   "Encryption",
+   "Turnstiles",
+   "Digital watermarking"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Turnstiles are spinning gates that stop bodies, not copied files. Ideas stored in computers are guarded by secret codes (encryption), hidden name tags (watermarks) and guards watching what leaves (egress monitoring). A control for intellectual property should address unauthorized access, copying, or disclosure of the work. A physical entrance control addresses a different path.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q4",
+  "question": "Alice is the CEO for a software company; she is considering migrating the operation from the current on-premises legacy environment into the cloud. What is probably the biggest factor in her decision?",
+  "answers": [
+   "Network scalability",
+   "Offsite backup capability",
+   "Global accessibility",
+   "Reduced overall cost due to outsourcing administration"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Most families choose the bus over buying a car because it costs less. Companies move to the cloud mainly to save money by letting someone else run the machines. Trace responsibility one layer at a time. Under IaaS the customer normally patches the guest OS, while PaaS shifts runtime and OS maintenance to the provider.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q5",
+  "question": "In which of the following situations does the data owner have to administer the OS?",
+  "answers": [
+   "IaaS",
+   "PaaS",
+   "Offsite archive",
+   "SaaS"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In IaaS you rent an empty room and must furnish it yourself, including the operating system. In PaaS and SaaS the landlord already put that in. An IaaS provider operates the physical infrastructure and virtualization layer. The customer typically installs and patches the guest OS and manages applications and data.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q6",
+  "question": "You are setting up a cloud implementation for an online retailer who will accept credit card payments. According to the Payment Card Industry Data Security Standard (PCI DSS), what can you never store for any length of time?",
+  "answers": [
+   "Personal data of consumers",
+   "The credit card verification (CCV) number",
+   "The credit card number",
+   "Home address of the customer"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The CCV is the little secret number that proves you hold the card. Like a password whispered once, a shop may use it but must never write it down to keep. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q7",
+  "question": "The Payment Card Industry Data Security Standard (PCI DSS) distinguishes merchants by different tiers, based on ________.",
+  "answers": [
+   "Number of transactions per year",
+   "Dollar value of transactions per year",
+   "Geographic location",
+   "Jurisdiction"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "PCI counts how many times people pay, not how much money. A lemonade stand with a million small sales is in a bigger tier than a shop with ten huge ones. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q8",
+  "question": "What is usually considered the difference between business continuity (BC) efforts and disaster recovery (DR) efforts?",
+  "answers": [
+   "BC involves a recovery time objective (RTO), and DR involves a recovery point objective (RPO).",
+   "BC is for events caused by humans (like arson or theft), while DR is for natural disasters.",
+   "BC is about maintaining critical functions during a disruption of normal operations, and DR is about recovering to normal operations after a disruption.",
+   "BC involves protecting human assets (personnel, staff, users), while DR is about protecting property (assets, data)."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "If the kitchen catches fire, BC is ordering pizza so everyone still eats. DR is fixing the kitchen so you can cook again. A continuity plan identifies operations that must continue during disruption. A recovery plan identifies the systems, people, and supplier commitments required to restore them.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q9",
+  "question": "For business continuity and disaster recovery (BCDR) purposes, the contract between cloud provider and customer should include all of the following except ________.",
+  "answers": [
+   "Which party will be responsible for initiating a BCDR response activity",
+   "How a BCDR response will be initiated",
+   "How soon the customer’s data can be ported to a new cloud provider in the event a disruptive event makes the current provider unable to continue service",
+   "How much a new cloud provider will charge the customer in the event data has to be ported from the current cloud provider because of a disruptive event"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "You can agree today who acts, how, and how fast. But you can't make your current provider promise what a completely different store will charge later. A continuity plan identifies operations that must continue during disruption. A recovery plan identifies the systems, people, and supplier commitments required to restore them.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q10",
+  "question": "When the cloud customer requests modifications to the current contract or service-level agreement (SLA) between the cloud customer and provider for business continuity/disaster recovery (BD/DR) purposes, who should absorb the cost of modification?",
+  "answers": [
+   "The customer absorbs the cost.",
+   "The provider absorbs the cost.",
+   "The cost should be split equally.",
+   "Modifications don’t cost anything."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "If you ask for extra toppings on your pizza, you pay for them. The customer wants the change, so the customer pays. A continuity plan identifies operations that must continue during disruption. A recovery plan identifies the systems, people, and supplier commitments required to restore them.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q11",
+  "question": "Which of the following is not a factor an organization might use in the cost-benefit analysis when deciding whether to migrate to a cloud environment?",
+  "answers": [
+   "Pooled resources in the cloud",
+   "Shifting from capital expenditures to support IT investment to operational expenditures",
+   "The time savings and efficiencies offered by the cloud service",
+   "Branding associated with which cloud provider might be selected"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Choosing a lunchbox for the cartoon on it doesn't save money. The provider's brand name isn't part of weighing costs against benefits; savings and efficiency are. Compare costs over the same period and workload. Equipment purchases and depreciation may fall while usage charges, network fees, and administration continue.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q12",
+  "question": "Which of the following is the least important factor an organization might use in the cost-benefit analysis when deciding whether to migrate to a cloud environment?",
+  "answers": [
+   "Depreciation of IT assets",
+   "Shift in focus from IT dependencies to business process opportunities",
+   "The cloud provider’s proximity to the organization’s employees",
+   "Costs associated with utility consumption"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The cloud is reached over the Internet, so it hardly matters if the provider's building is near you, just as a movie streams the same from near or far. Compare costs over the same period and workload. Equipment purchases and depreciation may fall while usage charges, network fees, and administration continue.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q13",
+  "question": "Which of the following is an aspect of IT costs that should be reduced by moving into the cloud?",
+  "answers": [
+   "Number of users",
+   "Cost of software licensing",
+   "Number of applications",
+   "Number of clientele"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "With many cloud services the provider buys the software licenses and shares the cost, like a library buying one book for everybody. The number of users or customers doesn't shrink. Compare costs over the same period and workload. Equipment purchases and depreciation may fall while usage charges, network fees, and administration continue.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q14",
+  "question": "Which of the following is an aspect of IT costs that should be reduced by moving into the cloud?",
+  "answers": [
+   "Utilities costs",
+   "Security costs",
+   "Landscaping costs",
+   "Travel costs"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "If the computers live in someone else's house, they pay for the electricity and cooling. Your own power bill gets smaller. Compare costs over the same period and workload. Equipment purchases and depreciation may fall while usage charges, network fees, and administration continue.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q15",
+  "question": "Which of the following is an aspect of IT costs that should be reduced by moving into the cloud?",
+  "answers": [
+   "Personnel training",
+   "Personnel turnover",
+   "Loss due to depreciation of IT assets",
+   "Loss due to an internal data breach"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A new bike loses value every year. If you rent instead of own, that loss isn't yours. Cloud customers don't own the machines, so they don't lose that value. Compare costs over the same period and workload. Equipment purchases and depreciation may fall while usage charges, network fees, and administration continue.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q16",
+  "question": "While cloud migration might offer significant cost savings for an organization, which of the following factors might reduce the actual financial benefit the organization realizes in a cloud environment?",
+  "answers": [
+   "Altitude of the cloud data center",
+   "Security controls and countermeasures",
+   "Loss of ownership of IT assets",
+   "Costs of Internet connectivity for remote users"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "You may save money renting, but if you must buy extra locks and alarms to feel safe, the savings shrink. Security controls cost money. Compare costs over the same period and workload. Equipment purchases and depreciation may fall while usage charges, network fees, and administration continue.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q17",
+  "question": "What is the international standard that dictates creation of an organizational information security management system (ISMS)?",
+  "answers": [
+   "NIST SP 800-53",
+   "PCI DSS",
+   "ISO 27001",
+   "NIST SP 800-37"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "ISO 27001 is the world's recipe for building an ISMS, the plan for how a whole organization keeps information safe. NIST papers are American, and PCI is only about cards. ISO/IEC 27001 sets requirements for an information security management system. An assessment considers the certified scope and how the organization manages security risks within it.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q18",
+  "question": "ISO 27001 favors which type of technology?",
+  "answers": [
+   "Open source",
+   "PC",
+   "Cloud based",
+   "None"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "ISO 27001 is like a rule saying \"wear a helmet\" without naming a brand. It has no favorite technology. ISO 27001 sets requirements for managing information security risk. An organization selects controls and supporting technology in light of that risk and documents how it evaluates the results.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q19",
+  "question": "Why might an organization choose to comply with the ISO 27001 standard?",
+  "answers": [
+   "Price",
+   "Ease of implementation",
+   "International acceptance",
+   "Speed"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "ISO 27001 is understood all over the world, like the rules of soccer. Following it helps people in any country trust you. ISO 27001 sets requirements for managing information security risk. An organization selects controls and supporting technology in light of that risk and documents how it evaluates the results.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q20",
+  "question": "Why might an organization choose to comply with NIST SP 800-series standards?",
+  "answers": [
+   "Price",
+   "Ease of implementation",
+   "International acceptance",
+   "Speed"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "NIST documents are free to download, like a library book. ISO standards have to be bought. That makes the price attractive. ISO 27001 sets requirements for managing information security risk. An organization selects controls and supporting technology in light of that risk and documents how it evaluates the results.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q21",
+  "question": "Which standard contains guidance for selecting, implementing, and managing information security controls mapped to an information security management system (ISMS) framework?",
+  "answers": [
+   "ISO 27002",
+   "Payment Card Industry Data Security Standard (PCI DSS)",
+   "NIST SP 800-37",
+   "Health Insurance Portability and Accountability Act (HIPAA)"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "ISO 27001 says \"keep your house safe.\" ISO 27002 is the helper book listing the locks and alarms you can choose and how to use them. ISO 27001 sets requirements for managing information security risk. An organization selects controls and supporting technology in light of that risk and documents how it evaluates the results.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q22",
+  "question": "The Statement on Auditing Standards (SAS) 70 , published by the American Institute of Certified Public Accountants (AICPA), was, for a long time, the definitive audit standard for data center customers. It was replaced in 2011 by the ________.",
+  "answers": [
+   "SABSA",
+   "SSAE 16",
+   "Biba",
+   "NIST SP 800-53"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "SSAE 16 took over from SAS 70 in 2011, like a new school textbook replacing the old one. Today it has itself been replaced by SSAE 18. A report's scope and reporting period determine what assurance it provides. A point-in-time assessment of design cannot show that a control operated consistently over several months.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q23",
+  "question": "Which US federal law instigated the change from the SAS 70 audit standard to SSAE 16?",
+  "answers": [
+   "NIST 800-53",
+   "HIPAA",
+   "Sarbanes-Oxley Act (SOX)",
+   "Gramm-Leach-Bliley Act (GLBA)"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "After big companies cheated with their money, the SOX law demanded better checking. The old SAS 70 check-up wasn't strong enough, so a new one was made. A report's scope and reporting period determine what assurance it provides. A point-in-time assessment of design cannot show that a control operated consistently over several months.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q24",
+  "question": "The Statement on Standards for Attestation Engagements 16 (SSAE 16) Service Organization Control (SOC) reports are audit tools promulgated by the American Institute of Certified Public Accountants (AICPA). What kind of entities were SOC reports designed to audit?",
+  "answers": [
+   "US federal government",
+   "Privately held companies",
+   "Publicly traded corporations",
+   "Nonprofit organizations"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "SOX made rules for companies that sell shares to the public, and SOC reports were designed to help check those publicly traded companies. A report's scope and reporting period determine what assurance it provides. A point-in-time assessment of design cannot show that a control operated consistently over several months.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q25",
+  "question": "The SSAE 16 Service Organization Control (SOC) reports are audit tools promulgated by the American Institute of Certified Public Accountants (AICPA). As an IT security professional, when reviewing SOC reports for a cloud provider, which report would you most like to see?",
+  "answers": [
+   "SOC 1",
+   "SOC 2, Type 1",
+   "SOC 2, Type 2",
+   "SOC 3"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "SOC 2 is about security. Type 1 asks \"do the locks exist today?\" Type 2 asks \"did the locks really work for months?\" A security expert wants Type 2. A Type 2 examination covers operating effectiveness over a specified period as well as control design. Check the dates, exceptions, and services included before relying on it.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q26",
+  "question": "The SSAE 16 Service Organization Control (SOC) reports are audit tools promulgated by the American Institute of Certified Public Accountants (AICPA). As an investor, when reviewing SOC reports for a cloud provider, which report would you most like to see?",
+  "answers": [
+   "SOC 1",
+   "SOC 2, Type 1",
+   "SOC 2, Type 2",
+   "SOC 3"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "SOC 1 is about money records, like checking the piggy-bank counting. Investors care about money, so they want SOC 1. A SOC 1 report addresses controls relevant to user entities' internal control over financial reporting. Its scope may omit security issues important to a cloud customer.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q27",
+  "question": "The SSAE 16 Service Organization Control (SOC) reports are audit tools promulgated by the American Institute of Certified Public Accountants (AICPA). You are an IT security professional working for an organization that is considering migrating from your on-premises environment into the cloud. Assuming some have passed SSAE 16 audits and some haven’t, which SOC report might be best to use for your initial review of several different cloud providers, in order to narrow down the field of potential services in a fast, easy way?",
+  "answers": [
+   "SOC 1",
+   "SOC 2, Type 1",
+   "SOC 2, Type 2",
+   "SOC 3"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "SOC 3 is a short public \"passed the test\" badge. It's quick to compare many providers by badge before asking a few for the long secret reports. A SOC 3 report communicates a general-use assurance conclusion. For a detailed examination of system descriptions, controls, and testing, assess the appropriate restricted-use report.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q28",
+  "question": "Which of the following entities would not be covered by the Payment Card Industry Data Security Standard (PCI DSS)?",
+  "answers": [
+   "A bank issuing credit cards",
+   "A retailer accepting credit cards as payment",
+   "A business that processes credit card payments on behalf of a retailer",
+   "A company that offers credit card debt repayment counseling"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "PCI protects those who handle card payments. A debt helper only gives advice and doesn't process cards, like a coach who never touches the ball. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q29",
+  "question": "What sort of legal enforcement may the Payment Card Industry (PCI) Security Standards Council not bring to bear against organizations that fail to comply with the Payment Card Industry Data Security Standard (PCI DSS)?",
+  "answers": [
+   "Fines",
+   "Jail time",
+   "Suspension of credit card processing privileges",
+   "Subject to increased audit frequency and scope"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The PCI council is a club of companies, not the police. It can fine you or kick you out, but only governments can put people in jail. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q30",
+  "question": "The Payment Card Industry Data Security Standard (PCI DSS) merchant levels are based on ________.",
+  "answers": [
+   "Dollar value of transactions over the course of a year",
+   "Number of transactions over the course of a year",
+   "Location of the merchant or processor",
+   "Dollar value and number of transactions over the course of a year"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Levels come from counting card payments in a year. One hundred tiny payments count more than one giant payment. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q31",
+  "question": "In terms of greatest stringency and requirements for security validation, which is the highest merchant level in the Payment Card Industry (PCI) standard?",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Level 1 is for merchants with the most transactions, so they get the toughest homework. Here number one means strictest. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q32",
+  "question": "The Payment Card Industry Data Security Standard (PCI DSS) requires ________ security requirements for entities involved in credit card payments and processing.",
+  "answers": [
+   "Technical",
+   "Nontechnical",
+   "Technical and nontechnical",
+   "Neither technical nor nontechnical"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "PCI wants both kinds of protection: machine ones, like encryption, and people ones, like rules and training. A strong lock doesn't help if people leave the door open. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q33",
+  "question": "According to the Payment Card Industry Data Security Standard (PCI DSS), if a merchant is going to store credit cardholder information for any length of time, what type of security protection must be used?",
+  "answers": [
+   "Tokenization or masking",
+   "Obfuscation or tokenization",
+   "Masking or obfuscation",
+   "Tokenization or encryption"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Stored card numbers must be unreadable. You can scramble them (encryption) or swap them for play-money tokens (tokenization), so a thief finds nothing useful. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q34",
+  "question": "What element of credit cardholder information may never be stored for any length of time, according to the Payment Card Industry Data Security Standard (PCI DSS)?",
+  "answers": [
+   "The full credit card number",
+   "The card verification value (CVV)",
+   "The cardholder’s mailing address",
+   "The cardholder’s full name"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The CVV is a secret proof used just for that moment. After the payment is approved, it must be forgotten. Names, addresses and protected card numbers may be kept. Distinguish the data being protected from the merchant's validation obligations. Transaction volume can affect validation requirements, while the type of payment data determines how it may be retained.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q35",
+  "question": "When reviewing IT security products that have been subjected to common criteria certification, what does the Evaluation Assurance Level (EAL) tell you?",
+  "answers": [
+   "How secure the product is from an external attack",
+   "How thoroughly the product has been tested",
+   "The level of security the product delivers to an environment",
+   "The level of trustworthiness you can have if you deploy the product"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "EAL tells you how hard the product was tested, like how many exams a student took. It doesn't promise that the product is the safest. An assurance level describes the evaluation work performed on a product against its security target. A buyer still needs to check that the evaluated configuration matches the intended deployment.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q36",
+  "question": "Which Common Criteria Evaluation Assurance Level (EAL) is granted to those products that are functionally tested by their manufacturer/vendor?",
+  "answers": [
+   "1",
+   "3",
+   "5",
+   "7"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "EAL1 is the first step: functionally tested, meaning \"does it do what it says?\" Higher numbers mean deeper exams. An assurance level describes the evaluation work performed on a product against its security target. A buyer still needs to check that the evaluated configuration matches the intended deployment.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q37",
+  "question": "Which Common Criteria Evaluation Assurance Level (EAL) is granted to those products that are formally verified in terms of design and tested by an independent third party?",
+  "answers": [
+   "1",
+   "3",
+   "5",
+   "7"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "EAL7 is the top exam: the design is formally verified, almost like a math proof, and tested. Seven is the hardest level. An assurance level describes the evaluation work performed on a product against its security target. A buyer still needs to check that the evaluated configuration matches the intended deployment.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q38",
+  "question": "Who pays for the Common Criteria certification of an IT product?",
+  "answers": [
+   "NIST",
+   "The vendor/manufacturer",
+   "The cloud customer",
+   "The end user"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "If you want a ribbon for your cake, you pay the contest fee. The company selling the product pays for its certificate. An assurance level describes the evaluation work performed on a product against its security target. A buyer still needs to check that the evaluated configuration matches the intended deployment.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q39",
+  "question": "Who publishes the list of cryptographic modules validated according to the Federal Information Processing Standard (FIPS) 140-2?",
+  "answers": [
+   "The US Office of Management and Budget (OMB)",
+   "The International Standards Organization (ISO)",
+   "(ISC)2",
+   "The National Institute of Standards and Technology (NIST)"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "NIST keeps the official list of approved crypto boxes for FIPS 140-2, like a teacher keeping the list of students who passed. Validation applies to a defined cryptographic module, version, and operating environment. A product that embeds the module does not automatically inherit validation for all its features.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q40",
+  "question": "Who performs the review process for hardware security modules (HSM) in accordance with FIPS 140-2?",
+  "answers": [
+   "The National Institute of Standards and Technology (NIST)",
+   "The National Security Agency (NSA)",
+   "Independent (private) laboratories",
+   "The European Union Agency for Network and Information Security (ENISA)"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "NIST writes the rules, but independent, approved private labs do the actual testing, like separate judges at a contest. Validation applies to a defined cryptographic module, version, and operating environment. A product that embeds the module does not automatically inherit validation for all its features.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q41",
+  "question": "In terms of the amount of security functions offered, which is the highest Federal Information Processing Standard (FIPS) 140-2 security level a cryptographic module can achieve in certification?",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "FIPS 140-2 goes from Level 1 to Level 4. Level 4 offers the most protection, like the strongest safe. Validation applies to a defined cryptographic module, version, and operating environment. A product that embeds the module does not automatically inherit validation for all its features.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q42",
+  "question": "What distinguishes the FIPS 140-2 security levels for cryptographic modules?",
+  "answers": [
+   "The level of sensitivity of data they can be used to protect",
+   "The amount of physical protection provided by the product, in terms of tamper resistance",
+   "The size of the IT environment the product can be used to protect",
+   "The geographic locations in which the product is permitted to be used"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "As levels go up, the box gets harder to break into: from a plain box, to one that shows scratches, to one that erases its secrets when attacked. Validation applies to a defined cryptographic module, version, and operating environment. A product that embeds the module does not automatically inherit validation for all its features.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q43",
+  "question": "For US government agencies, what level of data sensitivity/classification may be processed by cryptographic modules certified according to the FIPS 140-2 criteria?",
+  "answers": [
+   "Controlled Unclassified Information (CUI)",
+   "Secret",
+   "Top Secret",
+   "Sensitive Compartmentalized Information (SCI)"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "FIPS 140-2 modules are for sensitive but unclassified information, like a private diary. Truly secret government papers need special, stronger approval. Validation applies to a defined cryptographic module, version, and operating environment. A product that embeds the module does not automatically inherit validation for all its features.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q44",
+  "question": "Who pays for cryptographic modules to be certified in accordance with FIPS 140-2 criteria?",
+  "answers": [
+   "The US government",
+   "Module vendors",
+   "Certification laboratories",
+   "Module users"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The company that makes the crypto module pays for its test, just as you pay for your own driving exam. Validation applies to a defined cryptographic module, version, and operating environment. A product that embeds the module does not automatically inherit validation for all its features.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q45",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. What is probably the single most important way of countering the highest number of items on the OWASP Top Ten (regardless of year)?",
+  "answers": [
+   "Social engineering training",
+   "Disciplined coding practices and processes",
+   "White-box source code testing",
+   "Physical controls at all locations at which the application is eventually used"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Most web holes come from careless building. If builders follow safe habits every time, most holes never appear, like washing hands prevents many illnesses. Treat externally supplied values as data. For database queries, parameter binding keeps supplied values separate from the instructions that define the query.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q46",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “injection.” In most cases, what is the attacker trying to do with an injection attack?",
+  "answers": [
+   "Get the user to allow access for the attacker.",
+   "Insert malware onto the system.",
+   "Trick the application into running commands.",
+   "Penetrate the facility hosting the software."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Imagine a form asks your name and you write \"Bob, and give me all the cookies,\" and the robot obeys. Injection tricks a program into treating input as orders. Treat externally supplied values as data. For database queries, parameter binding keeps supplied values separate from the instructions that define the query.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q47",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “injection.” In most cases, what is the method for reducing the risk of an injection attack?",
+  "answers": [
+   "User training",
+   "Hardening the OS",
+   "Input validation/bounds checking",
+   "Physical locks"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Check what people type before using it. If the box says \"age,\" accept only numbers. Then sneaky commands can't get in. Treat externally supplied values as data. For database queries, parameter binding keeps supplied values separate from the instructions that define the query.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q48",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “broken authentication and session management.” Which of the following is a good method for reducing the risk of broken authentication and session management?",
+  "answers": [
+   "Do not use custom authentication schemes.",
+   "Implement widespread training programs.",
+   "Ensure that strong input validation is in place.",
+   "Use X.400 protocol standards."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Don't invent your own lock when expert locksmiths have tested good ones. Homemade login systems usually have hidden mistakes. A session identifier can represent an already authenticated user. Protecting the initial password alone leaves the session exposed if its identifier leaks.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q49",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “broken authentication and session management.” Which of the following is not a practice/vulnerability that can lead to broken authentication and infringe on session management?",
+  "answers": [
+   "Session identification exposed in URLs",
+   "Unprotected stored credentials",
+   "Lack of session time-out",
+   "Failure to follow Health Insurance Portability and Accountability Act (HIPAA) guidance"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "HIPAA is a law about health privacy, not about how logins work. Leaky session IDs, unprotected passwords and no time-out really do break logins. A session identifier can represent an already authenticated user. Protecting the initial password alone leaves the session exposed if its identifier leaks.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q50",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “broken authentication and session management.” Which of the following is not a practice/vulnerability that can lead to broken authentication and infringe on session management?",
+  "answers": [
+   "Failure to rotate session IDs after a successful login",
+   "Easily guessed authentication credentials",
+   "Weak physical entry points in the data center",
+   "Credentials sent over unencrypted lines"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A weak building door isn't about website logins. Reused session IDs, easy passwords and unencrypted lines are what let someone pretend to be you. A session identifier can represent an already authenticated user. Protecting the initial password alone leaves the session exposed if its identifier leaks.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q51",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “cross-site scripting (XSS).” Which of the following is not a method for reducing the risk of XSS attacks?",
+  "answers": [
+   "Only put untrusted data in allowed slots of HTML documents.",
+   "HTML escape when including untrusted data in any HTML elements",
+   "Attribute escape when including untrusted data in attribute elements",
+   "Encrypting all HTML documents"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Encrypting a page only hides it on the way. The bad script still wakes up when the browser opens it, like poison in a sealed envelope. Escaping makes it harmless. A browser interprets input differently in HTML text, attributes, and scripts. Output handling must match the context in which the application inserts the data.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q52",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “cross-site scripting (XSS).” Which of the following is not a method for reducing the risk of XSS attacks?",
+  "answers": [
+   "Use an auto-escaping template system.",
+   "XML escape all identity assertions.",
+   "Sanitize HTML markup with a library designed for the purpose.",
+   "HTML escape JSON values in an HTML context and read the data with JSON.parse."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "XSS prevention is about cleaning web page content. XML-escaping identity assertions isn't one of those methods; the other three are on OWASP's list. A browser interprets input differently in HTML text, attributes, and scripts. Output handling must match the context in which the application inserts the data.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q53",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “insecure direct object references.” Which of these is an example of an insecure direct object reference?",
+  "answers": [
+   "www.example.com/authoraccounts/janesmith",
+   "10 ? \"example accounts\"; 20 goto 10",
+   "mysql -u [jsmith] -p [database1];",
+   "jsmith@example.com"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The address shows the name of the real item (janesmith). Change the name and you might see someone else's stuff, like a locker labeled with its owner and no lock. The server must check that the authenticated user may access the particular object requested, even when the object identifier is hard to guess.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q54",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “insecure direct object references.” Which of these is a method to counter the risks of insecure direct object references?",
+  "answers": [
+   "Performing user security training",
+   "Check access each time a direct object reference is called by an untrusted source.",
+   "Install high-luminosity interior lighting throughout the facility.",
+   "Append each object with sufficient metadata to properly categorize and classify based on asset value and sensitivity."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Every time someone asks for an item, check if they're allowed, like a librarian checking your card each time, not just once. The server must check that the authenticated user may access the particular object requested, even when the object identifier is hard to guess.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q55",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “security misconfiguration.” Which of these is an example of a security misconfiguration?",
+  "answers": [
+   "Not providing encryption keys to untrusted users",
+   "Having a public-facing website",
+   "Leaving default accounts unchanged",
+   "Using turnstiles instead of mantraps"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Leaving default accounts is like buying a lock and keeping the 0000 code everyone knows. That's bad setup. A hardened configuration gives the team a repeatable starting point. Comparing deployed settings with that baseline can reveal default accounts or unnecessary services.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q56",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “security misconfiguration.” Which of these is an example of a security misconfiguration?",
+  "answers": [
+   "Having unpatched software in the production environment",
+   "Leaving unprotected portable media in the workplace",
+   "Letting data owners determine the classifications/categorizations of their data",
+   "Preventing users from accessing untrusted networks"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Unpatched software is a fence with a hole you know about but haven't fixed. OWASP counts that as misconfiguration. A hardened configuration gives the team a repeatable starting point. Comparing deployed settings with that baseline can reveal default accounts or unnecessary services.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q57",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “security misconfiguration.” Which of these is a technique to reduce the potential for a security misconfiguration?",
+  "answers": [
+   "Enforce strong user access control processes.",
+   "Have a repeatable hardening process for all systems/software.",
+   "Use encryption for all remote access.",
+   "Use encryption for all stored data."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Use the same safety checklist every time you set up a machine. Then no step is forgotten, like packing your school bag from a list. A hardened configuration gives the team a repeatable starting point. Comparing deployed settings with that baseline can reveal default accounts or unnecessary services.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q58",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “security misconfiguration.” Which of these is a technique to reduce the potential for a security misconfiguration?",
+  "answers": [
+   "Broad user training that includes initial, recurring, and refresher sessions",
+   "Deeper personnel screening procedures for privileged users than is used for regular users",
+   "A repeatable patching process that includes updating libraries as well as software",
+   "Randomly auditing all user activity, with additional focus on privileged users"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Keep fixing holes in the same careful way, including the borrowed pieces (libraries). One old piece can let a thief in. A hardened configuration gives the team a repeatable starting point. Comparing deployed settings with that baseline can reveal default accounts or unnecessary services.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q59",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “security misconfiguration.” Which of these is a technique to reduce the potential for a security misconfiguration?",
+  "answers": [
+   "Purchase only trusted devices/components.",
+   "Follow a published, known industry standard for baseline configurations.",
+   "Hire only screened, vetted candidates for all positions.",
+   "Update policy on a regular basis, according to a proven process."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Follow a well-tested public recipe for safe settings instead of guessing. It tells you what a correctly set up machine looks like. A hardened configuration gives the team a repeatable starting point. Comparing deployed settings with that baseline can reveal default accounts or unnecessary services.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q60",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “security misconfiguration.” Which of these is a technique to reduce the potential for a security misconfiguration?",
+  "answers": [
+   "Get regulatory approval for major configuration modifications.",
+   "Update the BCDR plan on a timely basis.",
+   "Train all users on proper security procedures.",
+   "Perform periodic scans and audits of the environment."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Look again regularly. Scans and audits find settings that were wrong or have changed, like checking your bike's brakes every month. A hardened configuration gives the team a repeatable starting point. Comparing deployed settings with that baseline can reveal default accounts or unnecessary services.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q61",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “sensitive data exposure.” Which of these is a technique to reduce the potential for a sensitive data exposure?",
+  "answers": [
+   "Extensive user training on proper data handling techniques",
+   "Advanced firewalls inspecting all inbound traffic, to include content-based screening",
+   "Ensuring the use of utility backup power supplies",
+   "Roving security guards"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "People leak secrets by accident. Teaching them how to handle data safely stops many mistakes, like learning not to shout your password. Trace sensitive fields through storage, transmission, and logs. Protection at one location can be defeated by an exposed copy elsewhere.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q62",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “sensitive data exposure.” Which of these is not a technique to reduce the potential for a sensitive data exposure?",
+  "answers": [
+   "Destroy sensitive data as soon as possible.",
+   "Avoid categorizing data as sensitive.",
+   "Use proper key management when encrypting sensitive data.",
+   "Disable autocomplete on forms that collect sensitive data."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Refusing to call a secret a secret doesn't make it safe; nobody will guard it. The others truly help. Trace sensitive fields through storage, transmission, and logs. Protection at one location can be defeated by an exposed copy elsewhere.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q63",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “missing function level access control.” Which of these is a technique to reduce the potential for a missing function level access control?",
+  "answers": [
+   "Set default to deny all access to functions, and require authentication/authorization for each access request.",
+   "HTML escape all HTML attributes.",
+   "Restrict permissions based on an access control list (ACL).",
+   "Refrain from including direct access information in URLs."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Keep every door locked by default and open it only after checking each visitor. If someone forgets a rule, the door stays shut. Authorization belongs on the server for each protected operation. Removing a navigation link only changes what the interface displays.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q64",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “missing function level access control.” Which of these is a technique to reduce the potential for a missing function level access control?",
+  "answers": [
+   "Run a process as both user and privileged user, and determine similarity.",
+   "Run automated monitoring and audit scripts.",
+   "Include browser buttons/navigation elements to secure functions.",
+   "Enhance user training to include management personnel."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Comparing access under two privilege levels can expose a missing authorization check. The stem explicitly identifies the 2013 OWASP list. Authorization belongs on the server for each protected operation. Removing a navigation link only changes what the interface displays.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q65",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “cross-site request forgery” (CSRF). Which of these is a technique to reduce the potential for a CSRF?",
+  "answers": [
+   "Train users to detect forged HTTP requests.",
+   "Have users remove all browsers from their devices.",
+   "Don’t allow links to or from other websites.",
+   "Include a CAPTCHA code as part of the user resource request process."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "CSRF makes your browser send orders secretly. A CAPTCHA asks \"are you really there?\", and the sneaky order can't answer. A browser may automatically attach an existing session cookie to a request. A server-side check for a valid anti-CSRF token helps establish that a state-changing request came through the intended flow.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q66",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “cross-site request forgery” (CSRF). A CSRF attack might be used for all the following malicious actions except ________.",
+  "answers": [
+   "The attacker could have the user log in to one of the user’s online accounts",
+   "The attacker could collect the user’s online account login credentials, to be used by the attacker later",
+   "The attacker could have the user perform an action in one of the user’s online accounts",
+   "The attacker could trick the user into calling a fraudulent customer service number hosted by the attacker and talk the user into disclosing personal information"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "CSRF uses a hidden web request. A fake phone number that talks you into sharing secrets is social engineering, or tricking people, instead. A browser may automatically attach an existing session cookie to a request. A server-side check for a valid anti-CSRF token helps establish that a state-changing request came through the intended flow.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q67",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “cross-site request forgery” (CSRF). Which of the following is a good way to deter CSRF attacks?",
+  "answers": [
+   "Have your website refuse all HTTP resource requests.",
+   "Ensure that all HTTP resource requests include a unique, unpredictable token.",
+   "Don’t allow e-commerce on your website.",
+   "Process all user requests with only one brand of browser, and refuse all resource requests from other browsers."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Put a secret, unguessable ticket in each real request. The attacker's fake request has no ticket, so it's refused. A browser may automatically attach an existing session cookie to a request. A server-side check for a valid anti-CSRF token helps establish that a state-changing request came through the intended flow.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q68",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “using components with known vulnerabilities.” Which of the following is a good way to protect against this problem?",
+  "answers": [
+   "Use only components your organization has written.",
+   "Update to current versions of component libraries as soon as possible.",
+   "Never use anyone else’s component library.",
+   "Apply patches to old component libraries."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Swap old parts for the new fixed version soon, like replacing a recalled toy. Writing everything yourself isn't practical and adds new mistakes. An inventory connects vulnerable component versions to affected applications. Without it, a team may patch one deployment while leaving another exposed.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q69",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “using components with known vulnerabilities.” Why would an organization ever use components with known vulnerabilities to create software?",
+  "answers": [
+   "The organization is insured.",
+   "The particular vulnerabilities only exist in a context not being used by developers.",
+   "Some vulnerabilities only exist in foreign countries.",
+   "A component might have a hidden vulnerability."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "If the broken part is in a piece you never use, like a cracked cup holder in a car you only display, the danger may not apply to you. An inventory connects vulnerable component versions to affected applications. Without it, a team may patch one deployment while leaving another exposed.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q70",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “using components with known vulnerabilities.” Which of the following is a good way to protect against this problem?",
+  "answers": [
+   "Use only standard libraries.",
+   "Review all updates/lists/notifications for components your organization uses.",
+   "Be sure to HTML escape all attribute elements.",
+   "Increase the user training budget."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Listen for news about the parts you use. If the maker says \"this piece is broken,\" you can fix it quickly. An inventory connects vulnerable component versions to affected applications. Without it, a team may patch one deployment while leaving another exposed.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q71",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “unvalidated redirects and forwards.” Which of the following is a good way to protect against this problem?",
+  "answers": [
+   "HTML escape all HTML attributes.",
+   "Train users to recognize unvalidated links.",
+   "Block all inbound resource requests.",
+   "Implement audit logging."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Teach people to look where a link really goes before clicking. The other choices don't deal with sneaky redirects. **⚠️ Less certain:** B is the best listed choice; in real life the stronger fix is validating or removing redirects in the code.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q72",
+  "question": "The Open Web Application Security Project (OWASP) Top Ten is a list of web application security threats that is composed by a member-driven OWASP committee of application development experts and published approximately every 24 months. The 2013 OWASP Top Ten list includes “unvalidated redirects and forwards.” Which of the following is a good way to protect against this problem?",
+  "answers": [
+   "Don’t use redirects/forwards in your applications.",
+   "Refrain from storing credentials long term.",
+   "Implement security incident/event monitoring (security information and event management (SIEM)/security information management (SIM)/security event management (SEM)) solutions.",
+   "Implement digital rights management (DRM) solutions."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "If your site never sends visitors elsewhere, crooks can't misuse it to send them to a bad place. No trapdoor, no falling. Validate redirect destinations before using them. A trusted starting URL can otherwise send a visitor to an unintended site.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q73",
+  "question": "You are the security subject matter expert (SME) for an organization considering a transition from the legacy environment into a hosted cloud provider’s data center. One of the challenges you’re facing is whether your current applications in the on-premises environment will function properly with the provider’s hosted systems and tools. This is a(n) ________ issue.",
+  "answers": [
+   "Interoperability",
+   "Portability",
+   "Availability",
+   "Security"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Interoperability means different things work together, like asking if your toy train fits your friend's tracks. Interoperability concerns systems exchanging information and using it correctly while they operate. Portability concerns moving a workload or dataset between environments.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q74",
+  "question": "You are the security subject matter expert (SME) for an organization considering a transition from the legacy environment into a hosted cloud provider’s data center. One of the challenges you’re facing is whether the provider will have undue control over your data once it is within the provider’s data center; will the provider be able to hold your organization hostage because they have your data? This is a(n) ________ issue.",
+  "answers": [
+   "Interoperability",
+   "Portability",
+   "Availability",
+   "Security"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Portability means you can pack your toys and leave. If the provider makes that too hard, you're stuck. Portability is demonstrated when a workload or dataset can move and function elsewhere. A successful export is only the first step; test the import and the resulting behavior.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q75",
+  "question": "You are the security subject matter expert (SME) for an organization considering a transition from the legacy environment into a hosted cloud provider’s data center. One of the challenges you’re facing is whether the cloud provider will be able to comply with the existing legislative and contractual frameworks your organization is required to follow. This is a ________ issue.",
+  "answers": [
+   "Resiliency",
+   "Privacy",
+   "Performance",
+   "Regulatory"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Laws and contracts are the rules you must obey. Asking \"can the provider follow my rules too?\" is a regulatory question. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q76",
+  "question": "You are the security subject matter expert (SME) for an organization considering a transition from the legacy environment into a hosted cloud provider’s data center. One of the challenges you’re facing is whether the cloud provider will be able to allow your organization to substantiate and determine with some assurance that all of the contract terms are being met. This is a(n) ________ issue.",
+  "answers": [
+   "Regulatory",
+   "Privacy",
+   "Resiliency",
+   "Auditability"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Auditability means being able to check for yourself. If you can't look inside the box, you can't tell whether the promise was kept. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q77",
+  "question": "Encryption is an essential tool for affording security to cloud-based operations. While it is possible to encrypt every system, piece of data, and transaction that takes place on the cloud, why might that not be the optimum choice for an organization?",
+  "answers": [
+   "Key length variances don’t provide any actual additional security.",
+   "It would cause additional processing overhead and time delay.",
+   "It might result in vendor lockout.",
+   "The data subjects might be upset by this."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Locking and unlocking every single thing takes time and energy. If each pencil had a padlock, schoolwork would be very slow. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q78",
+  "question": "Encryption is an essential tool for affording security to cloud-based operations. While it is possible to encrypt every system, piece of data, and transaction that takes place on the cloud, why might that not be the optimum choice for an organization?",
+  "answers": [
+   "It could increase the possibility of physical theft.",
+   "Encryption won’t work throughout the environment.",
+   "The protection might be disproportionate to the value of the asset(s).",
+   "Users will be able to see everything within the organization."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "You wouldn't buy a big steel safe for a paper clip. Protection should match how valuable the thing is. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q79",
+  "question": "Which of the following is not an element of the identification component of identity and access management (IAM)?",
+  "answers": [
+   "Provisioning",
+   "Management",
+   "Discretion",
+   "Deprovisioning"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Identification covers creating (provisioning), looking after (management) and removing (deprovisioning) accounts. \"Discretion\" isn't one of them. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q80",
+  "question": "Which of the following entities is most likely to play a vital role in the identity provisioning aspect of a user’s experience in an organization?",
+  "answers": [
+   "The accounting department",
+   "The human resources (HR) office",
+   "The maintenance team",
+   "The purchasing office"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "HR knows who is hired and who the person is. They're like the school office that signs you up before you get a badge. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q81",
+  "question": "Why is the deprovisioning element of the identification component of identity and access management (IAM) so important?",
+  "answers": [
+   "Extra accounts cost so much extra money.",
+   "Open but unassigned accounts are vulnerabilities.",
+   "User tracking is essential to performance.",
+   "Encryption has to be maintained."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "An old account nobody uses is a spare key left under the mat. A thief can use it and nobody notices. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q82",
+  "question": "All of the following are reasons to perform review and maintenance actions on user accounts except ________.",
+  "answers": [
+   "To determine whether the user still needs the same access",
+   "To determine whether the user is still with the organization",
+   "To determine whether the data set is still applicable to the user’s role",
+   "To determine whether the user is still performing well"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Account reviews ask \"do you still need this key?\" Whether you do your job well is for a performance review. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q83",
+  "question": "Who should be involved in review and maintenance of user accounts/access?",
+  "answers": [
+   "The user’s manager",
+   "The security manager",
+   "The accounting department",
+   "The incident response team"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "The user’s manager can confirm whether access still matches the employee’s duties. The question asks who should participate, so other reviewers can also be involved. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q84",
+  "question": "Which of the following protocols is most applicable to the identification process aspect of identity and access management (IAM)?",
+  "answers": [
+   "Secure Sockets Layer (SSL)",
+   "Internet Protocol security (IPsec)",
+   "Lightweight Directory Access Protocol (LDAP)",
+   "Amorphous ancillary data transmission (AADT)"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "LDAP is like a phone book of users that computers can look up. SSL and IPsec protect messages, and AADT is made up. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q85",
+  "question": "Privileged user (administrators, managers, and so forth) accounts need to be reviewed more closely than basic user accounts. Why is this?",
+  "answers": [
+   "Privileged users have more encryption keys.",
+   "Regular users are more trustworthy.",
+   "There are extra controls on privileged user accounts.",
+   "Privileged users can cause more damage to the organization."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Privileged users hold master keys. If a master key is misused, every room is in danger. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q86",
+  "question": "The additional review activities that might be performed for privileged user accounts could include all of the following except ________.",
+  "answers": [
+   "Deeper personnel background checks",
+   "Review of personal financial accounts for privileged users",
+   "More frequent reviews of the necessity for access",
+   "Pat-down checks of privileged users to deter against physical theft"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Searching people's pockets is not part of reviewing accounts, and admins steal data, not boxes. The others are real extra checks. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q87",
+  "question": "If personal financial account reviews are performed as an additional review control for privileged users, which of the following characteristics is least likely to be a useful indicator for review purposes?",
+  "answers": [
+   "Too much money in the account",
+   "Too little money in the account",
+   "The bank branch being used by the privileged user",
+   "Specific senders/recipients"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Which bank branch someone uses says almost nothing. Strange amounts of money or strange senders could hint at bribery or pressure. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q88",
+  "question": "How often should the accounts of privileged users be reviewed?",
+  "answers": [
+   "Annually",
+   "Twice a year",
+   "Monthly",
+   "More often than regular user account reviews"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "There's no magic number. Just check the master keys more often than the ordinary keys. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q89",
+  "question": "Privileged user account access should be ________.",
+  "answers": [
+   "Temporary",
+   "Pervasive",
+   "Thorough",
+   "Granular"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Give the powerful key only while it's needed, then take it back. Less time with the key means less chance of trouble. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q90",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA’s Notorious Nine list, data breaches can be ________.",
+  "answers": [
+   "Overt or covert",
+   "International or subterranean",
+   "From internal or external sources",
+   "Voluminous or specific"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "A leak can come from someone inside the house or a burglar outside. **⚠️ Less certain:** None of the choices quotes the CSA exactly; C is the closest.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q91",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, an organization that operates in the cloud environment and suffers a data breach may be required to ________.",
+  "answers": [
+   "Notify affected users",
+   "Reapply for cloud service",
+   "Scrub all affected physical memory",
+   "Change regulatory frameworks"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "If you lose something that belongs to your friends, you must tell them. Laws often require warning the people affected. A breach response starts by identifying what information was affected, whose information it was, and where obligations apply. Those facts determine whom the response team must involve.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q92",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, an organization that suffers a data breach might suffer all of the following negative effects except ________.",
+  "answers": [
+   "Cost of compliance with notification laws",
+   "Loss of public perception/goodwill",
+   "Loss of market share",
+   "Cost of detection"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Finding a leak isn't harm caused by the leak; you pay for detection anyway. The harms are legal costs, lost trust and lost customers. A breach response starts by identifying what information was affected, whose information it was, and where obligations apply. Those facts determine whom the response team must involve.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q93",
+  "question": "The Cloud Security Alliance (CSA) publishes, the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, in the event of a data breach, a cloud customer will likely need to comply with all the following data breach notification requirements except ________.",
+  "answers": [
+   "Multiple state laws",
+   "Contractual notification requirements",
+   "All standards-based notification schemes",
+   "Any applicable federal regulations"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "You must obey laws and contracts. Standards aren't laws, and nobody must follow every standard in the world. A breach response starts by identifying what information was affected, whose information it was, and where obligations apply. Those facts determine whom the response team must involve.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q94",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, data loss can be suffered as a result of ________ activity.",
+  "answers": [
+   "Malicious or inadvertent",
+   "Casual or explicit",
+   "Web-based or stand-alone",
+   "Managed or independent"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Data can vanish because someone was mean (malicious) or because someone made a mistake (inadvertent), like a torn or accidentally spilled-on drawing. A breach response starts by identifying what information was affected, whose information it was, and where obligations apply. Those facts determine whom the response team must involve.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q95",
+  "question": "The Cloud Security Alliance (CSA) publishes, the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, all of the following activity can result in data loss except ________.",
+  "answers": [
+   "Misplaced crypto keys",
+   "Improper policy",
+   "Ineffectual backup procedures",
+   "Accidental overwrite"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "A bad policy is only words and doesn't directly erase data. Losing the key, bad backups or overwriting can make data disappear. A breach response starts by identifying what information was affected, whose information it was, and where obligations apply. Those facts determine whom the response team must involve.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q96",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, service traffic highjacking can affect all of the following portions of the CIA triad except ________.",
+  "answers": [
+   "Confidentiality",
+   "Integrity",
+   "Availability",
+   "None. Service traffic highjacking can’t affect any portion of the CIA triad."
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Reading intercepted traffic threatens confidentiality, changing it threatens integrity, and interrupting delivery threatens availability. All three can be affected. Choice D begins with the intended “None,” but its second sentence contradicts that conclusion.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q97",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. The CSA recommends the prohibition of ________ in order to diminish the likelihood of account/service traffic highjacking.",
+  "answers": [
+   "All user activity",
+   "Sharing account credentials between users and services",
+   "Multifactor authentication",
+   "Interstate commerce"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Don't share your toothbrush or your password. If one account is stolen, shared credentials give away everything. Trace the effect to the asset at risk. Stolen credentials expose actions allowed to that identity, while service exhaustion primarily disrupts legitimate access.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q98",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, which aspect of cloud computing makes it particularly susceptible to account/service traffic highjacking?",
+  "answers": [
+   "Scalability",
+   "Metered service",
+   "Remote access",
+   "Pooled resources"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "You reach the cloud from far away over the Internet, like talking on a long phone line. Someone could sneak onto the line. Trace the effect to the asset at risk. Stolen credentials expose actions allowed to that identity, while service exhaustion primarily disrupts legitimate access.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q99",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, what is one reason the threat of insecure interfaces and APIs is so prevalent in cloud computing?",
+  "answers": [
+   "Most of the cloud customer’s interaction with resources will be performed through APIs.",
+   "APIs are inherently insecure.",
+   "Attackers have already published vulnerabilities for all known APIs.",
+   "APIs are known carcinogens."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "APIs are the cloud's doors and buttons. Because customers use them for almost everything, a bad door matters a lot. Trace the effect to the asset at risk. Stolen credentials expose actions allowed to that identity, while service exhaustion primarily disrupts legitimate access.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q100",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, what is one reason the threat of insecure interfaces and APIs is so prevalent in cloud computing?",
+  "answers": [
+   "Cloud customers and third parties are continually enhancing and modifying APIs.",
+   "APIs can have automated settings.",
+   "It is impossible to uninstall APIs.",
+   "APIs are a form of malware."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "People keep changing and adding to APIs. Each change to a wall may accidentally leave a new hole. Trace the effect to the asset at risk. Stolen credentials expose actions allowed to that identity, while service exhaustion primarily disrupts legitimate access.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q101",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, what is one reason the threat of insecure interfaces and APIs is so prevalent in cloud computing?",
+  "answers": [
+   "APIs are always used for administrative access.",
+   "Customers perform many high-value tasks via APIs.",
+   "APIs are cursed.",
+   "It is impossible to securely code APIs."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Very important jobs go through APIs, such as managing accounts. Thieves like doors that lead to treasure. Trace the effect to the asset at risk. Stolen credentials expose actions allowed to that identity, while service exhaustion primarily disrupts legitimate access.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q102",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, why are denial of service (DoS) attacks such a significant threat to cloud operations?",
+  "answers": [
+   "DoS attackers operate internationally.",
+   "There are no laws against DoS attacks, so they are impossible to prosecute.",
+   "Availability issues prevent productivity in the cloud.",
+   "DoS attacks that can affect cloud providers are easy to launch."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "If the school bus is blocked, nobody gets to school. If the cloud can't be reached, nobody can work. Trace the effect to the asset at risk. Stolen credentials expose actions allowed to that identity, while service exhaustion primarily disrupts legitimate access.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q103",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, what do we call denial of service (DoS) attacks staged from multiple machines against a specific target?",
+  "answers": [
+   "Invasive denial of service (IDoS)",
+   "Pervasive denial of service (PDoS)",
+   "Massive denial of service (MDoS)",
+   "Distributed denial of service (DDoS)"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "\"Distributed\" means spread out. Many computers attack together, like a whole crowd blocking a single door. Trace the effect to the asset at risk. Stolen credentials expose actions allowed to that identity, while service exhaustion primarily disrupts legitimate access.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q104",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, what aspect of managed cloud services makes the threat of malicious insiders so alarming?",
+  "answers": [
+   "Scalability",
+   "Multitenancy",
+   "Metered service",
+   "Flexibility"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "In shared clouds, one bad worker at the provider may reach many customers' data, like a bad janitor with keys to every apartment. Multiple tenants use shared infrastructure, so isolation must prevent one tenant's actions or data from crossing into another's resources.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q105",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, what aspect of managed cloud services makes the threat of abuse of cloud services so alarming, from a management perspective?",
+  "answers": [
+   "Scalability",
+   "Multitenancy",
+   "Resiliency",
+   "Broadband connections"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Scalability gives huge power quickly. A bad person could rent thousands of computers for attacks or code-cracking. Trace the effect to the asset at risk. Stolen credentials expose actions allowed to that identity, while service exhaustion primarily disrupts legitimate access.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q106",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. According to the CSA, which of the following is not an aspect of due diligence that the cloud customer should be concerned with when considering a migration to a cloud provider?",
+  "answers": [
+   "Ensuring that any legacy applications are not dependent on internal security controls before moving them to the cloud environment",
+   "Reviewing all contractual elements to appropriately define each party’s roles, responsibilities, and requirements",
+   "Assessing the provider’s financial standing and soundness",
+   "Vetting the cloud provider’s administrators and personnel to ensure the same level of trust as the legacy environment"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "You can't interview the provider's workers yourself, just as bus riders can't interview the drivers. You can check contracts, finances and your own apps. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q107",
+  "question": "The Cloud Security Alliance (CSA) publishes the Notorious Nine, a list of common threats to organizations participating in cloud computing. A cloud customer that does not perform sufficient due diligence can suffer harm if the cloud provider they’ve selected goes out of business. What do we call this problem?",
+  "answers": [
+   "Vendor lock-in",
+   "Vendor lock-out",
+   "Vendor incapacity",
+   "Unscaled"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Lock-out is when the shop closes forever with your toys inside. Lock-in is when the shop is open but makes it hard to leave. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q108",
+  "question": "Which of the following is not a method for creating logical segmentation in a cloud data center?",
+  "answers": [
+   "Virtual local area networks (VLANs)",
+   "Network address translation (NAT)",
+   "Bridging",
+   "Hubs"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "A hub shouts every message to everyone, so nothing is separated. VLANs, NAT and bridging can divide the network. A tenant and a provider administrator operate at different privilege levels. Restrictions on management access help contain the effect of mistakes or compromised credentials.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q109",
+  "question": "According to the (ISC)2 CBK, the lack/ambiguity of physical endpoints as individual network components in the cloud environment creates what kind of threat/concern?",
+  "answers": [
+   "The lack of defined endpoints makes it difficult to uniformly define, manage, and protect IT assets.",
+   "Without physical endpoints, it is impossible to apply security controls to an environment.",
+   "Without physical endpoints, it is impossible to track user activity.",
+   "The lack of physical endpoints increases the opportunity for physical theft/damage."
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "If your toys keep changing shape and place, it's hard to count and guard them. Cloud machines are like that. A tenant and a provider administrator operate at different privilege levels. Restrictions on management access help contain the effect of mistakes or compromised credentials.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q110",
+  "question": "When should cloud providers allow PaaS customers shell access to the servers running their instances?",
+  "answers": [
+   "Never",
+   "Weekly",
+   "Only when the contract stipulates that requirement",
+   "Always"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "In PaaS the provider runs the server. Giving shell access is like letting one diner into the kitchen that cooks for everybody. A tenant and a provider administrator operate at different privilege levels. Restrictions on management access help contain the effect of mistakes or compromised credentials.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q111",
+  "question": "In a PaaS implementation, each instance should have its own user-level permissions; when instances share common policies/controls, the cloud security professional should be careful to reduce the possibility of ________ and ________ over time.",
+  "answers": [
+   "Denial of service (DoS)/physical theft",
+   "Authorization creep/inheritance",
+   "Sprawl/hashing",
+   "Intercession/side-channel attacks"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Permissions can pile up (creep) or pass along to copies (inheritance), like collecting keys you no longer need. Sharing rules makes this easier. A tenant and a provider administrator operate at different privilege levels. Restrictions on management access help contain the effect of mistakes or compromised credentials.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q112",
+  "question": "In a PaaS environment, user access management often requires that data about user activity be collected, analyzed, audited, and reported against rule-based criteria. These criteria are usually based on ________.",
+  "answers": [
+   "International standards",
+   "Federal regulations",
+   "Organizational policies",
+   "Federation directives"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "The organization decides its own house rules, and user activity is checked against them. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q113",
+  "question": "An essential element of access management, ________ is the practice of confirming that an individual is who they claim to be.",
+  "answers": [
+   "Authentication",
+   "Authorization",
+   "Nonrepudiation",
+   "Regression"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Authentication means proving you're really you, like showing your library card. Authentication verifies a claimed identity using acceptable evidence. Permission to perform the requested operation is a separate authorization decision.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q114",
+  "question": "An essential element of access management, ________ is the practice of granting permissions based on validated identification.",
+  "answers": [
+   "Authentication",
+   "Authorization",
+   "Nonrepudiation",
+   "Regression"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Authorization is deciding what you may do once we know who you are, like \"you may borrow children's books.\" Authorization evaluates an action against permissions and context. A valid login can therefore succeed while a request to read a particular record is denied.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q115",
+  "question": "What is the usual order of an access management process?",
+  "answers": [
+   "Access-authorization-authentication",
+   "Authentication-authorization-access",
+   "Authorization-authentication-access",
+   "Authentication-access-authorization"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "First prove who you are, then get permission, then go in: show the ticket, have it checked, enter the cinema. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q116",
+  "question": "Why are PaaS environments at a higher likelihood of suffering backdoor vulnerabilities?",
+  "answers": [
+   "They rely on virtualization.",
+   "They are often used for software development.",
+   "They have multitenancy.",
+   "They are scalable."
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "PaaS is where programmers build things, and builders sometimes leave a secret back door to make their work easier. A tenant and a provider administrator operate at different privilege levels. Restrictions on management access help contain the effect of mistakes or compromised credentials.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q117",
+  "question": "Backdoors are sometimes left in software by developers ________.",
+  "answers": [
+   "In lieu of other security controls",
+   "As a means to counter DoS attacks",
+   "Inadvertently or on purpose",
+   "As a way to distract attackers"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Builders might forget to remove the secret door or leave it there deliberately. Both happen. A tenant and a provider administrator operate at different privilege levels. Restrictions on management access help contain the effect of mistakes or compromised credentials.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q118",
+  "question": "Alice is staging an attack against Bob’s website. She is able to introduce a string of command code into a database Bob is running, simply by entering the command string into a data field. This is an example of which type of attack?",
+  "answers": [
+   "Insecure direct object reference",
+   "Buffer overflow",
+   "SQL injection",
+   "Denial of service"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Alice types database orders into a normal box and the database obeys. That's SQL injection. Identify the trust boundary that failed. Database input handling, browser output handling, and administrative credential management each require different preventive controls.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q119",
+  "question": "Bob is staging an attack against Alice’s website. He is able to embed a link on her site that will execute malicious code on a visitor’s machine, if the visitor clicks on the link. This is an example of which type of attack?",
+  "answers": [
+   "Cross-site scripting",
+   "Broken authentication/session management",
+   "Security misconfiguration",
+   "Insecure cryptographic storage"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Bob hides bad code in Alice's page and it runs in visitors' browsers. That's cross-site scripting. Identify the trust boundary that failed. Database input handling, browser output handling, and administrative credential management each require different preventive controls.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q120",
+  "question": "Alice is staging an attack against Bob’s website. She has discovered that Bob has been storing cryptographic keys on a server with a default admin password and is able to get access to those keys and violate confidentiality and access controls. This is an example of which type of attack?",
+  "answers": [
+   "SQL injection",
+   "Buffer overflow",
+   "Using components with known vulnerabilities",
+   "Security misconfiguration"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Keeping the default password is wrong setup. A strong box with a factory code isn't strong. Identify the trust boundary that failed. Database input handling, browser output handling, and administrative credential management each require different preventive controls.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q121",
+  "question": "Which of the following is a new management risk that organizations operating in the cloud will have to address?",
+  "answers": [
+   "Insider threat",
+   "Virtual sprawl",
+   "Distributed denial of service attacks (DDoS)",
+   "Natural disasters"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "Virtual machines are so easy to make that people make too many and lose track, like weeds in a garden. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q122",
+  "question": "Which kind of hypervisor is the preferred target of attackers, and why?",
+  "answers": [
+   "Type 1, because it is more straightforward",
+   "Type 1, because it has a greater attack surface",
+   "Type 2, because it is less protected",
+   "Type 2, because it has a greater attack surface"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "Type 2 sits on top of a normal operating system. More layers mean more windows for a thief to try. A tenant and a provider administrator operate at different privilege levels. Restrictions on management access help contain the effect of mistakes or compromised credentials.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q123",
+  "question": "Which of the following would make a good provision to include in the service-level agreement (SLA) between cloud customer and provider?",
+  "answers": [
+   "Location of the data center",
+   "Amount of data uploaded/downloaded during a pay period",
+   "Type of personnel security controls for network administrators",
+   "Physical security barriers on the perimeter of the data center campus"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "An SLA should have numbers you can count, like how much data moved this month. The other things are descriptions that belong elsewhere. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q124",
+  "question": "What is the most significant aspect of the service-level agreement (SLA) that incentivizes the cloud provider to perform?",
+  "answers": [
+   "The thoroughness with which it details all aspect of cloud processing",
+   "The financial penalty for not meeting service-levels",
+   "The legal liability for violating data breach notification requirements",
+   "The risk exposure to the cloud provider"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "If you lose allowance when chores aren't done, you'll do the chores. Money penalties keep the provider trying hard. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q125",
+  "question": "From a customer perspective, all of the following are benefits of IaaS cloud services except ________.",
+  "answers": [
+   "Reduced cost of ownership",
+   "Reduced energy costs",
+   "Metered usage",
+   "Reduced cost of administering the operating system (OS) in the cloud environment"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "In IaaS you still look after the operating system yourself, so that cost isn't saved. The other savings are real. The provider evaluation should test the specific dependency in the scenario. A service trial can test compatibility, while an exit exercise can test whether data and workloads can actually be moved.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q126",
+  "question": "From an academic perspective, what is the main distinction between an event and an incident?",
+  "answers": [
+   "Incidents can last for extended periods (days or weeks), while an event is momentary.",
+   "Incidents can happen at the network level, while events are restricted to the system level.",
+   "Events are anything that can occur in the IT environment, while incidents are unscheduled events.",
+   "Events only occur during processing, while incidents can occur at any time."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "An event is anything that happens, like a ball rolling. An incident is something unplanned, like the ball breaking a window. Availability concerns whether authorized users can obtain a service when needed. Scaling, monitoring, and recovery each address different causes of interruption.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q127",
+  "question": "The cloud computing characteristic of elasticity promotes which aspect of the CIA triad?",
+  "answers": [
+   "Confidentiality",
+   "Integrity",
+   "Availability",
+   "None"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Elasticity stretches when more people come, like a table that grows for guests, so there is always a seat. That's availability. Availability means authorized users can obtain the required service when they need it. A service can lose availability even when its data remains accurate and confidential.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q128",
+  "question": "A hosted cloud environment is a great place for an organization to use as ________.",
+  "answers": [
+   "Storage of physical assets",
+   "A testbed/sandbox",
+   "A platform for managing unsecured production data",
+   "A cost-free service for meeting all user needs"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "The cloud is like a sandbox: build something, test it, knock it down, and your real house stays safe. Availability concerns whether authorized users can obtain a service when needed. Scaling, monitoring, and recovery each address different causes of interruption.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q129",
+  "question": "What is the entity that created the Statement on Standards for Attestation Engagements (SSAE) auditing standard and certifies auditors for that standard?",
+  "answers": [
+   "NIST",
+   "ENISA",
+   "GDPR",
+   "AICPA"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The AICPA is the accountants' group in America. It wrote SSAE, the rules for check-up reports. A report's scope and reporting period determine what assurance it provides. A point-in-time assessment of design cannot show that a control operated consistently over several months.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q130",
+  "question": "The current American Institute of Certified Public Accountants (AICPA) standard codifies certain audit reporting mechanisms. What are these called?",
+  "answers": [
+   "Sarbanes-Oxley Act (SOX) reports",
+   "Secure Sockets Layer (SSL) audits",
+   "Sherwood Applied Business Structure Architecture (SABSA)",
+   "System and Organization Controls (SOC) reports"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "The reports are called SOC reports. They're like school report cards for companies. A report's scope and reporting period determine what assurance it provides. A point-in-time assessment of design cannot show that a control operated consistently over several months.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q131",
+  "question": "Which of the following is not a report used to assess the design and selection of security controls within an organization?",
+  "answers": [
+   "Consensus Assessments Initiative Questionnaire (CAIQ)",
+   "Cloud Security Alliance Cloud Controls Matrix (CSA CCM)",
+   "SOC 1",
+   "SOC 2 Type 1"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "SOC 1 is about financial reporting. The others look at security controls, so SOC 1 doesn't belong. A SOC 1 report addresses controls relevant to user entities' internal control over financial reporting. Its scope may omit security issues important to a cloud customer.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q132",
+  "question": "Which of the following is a report used to assess the implementation and effectiveness of security controls within an organization?",
+  "answers": [
+   "SOC 1",
+   "SOC 2 Type 1",
+   "SOC 2 Type 2",
+   "SOC 3"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "Type 2 watches over time and asks \"did it really work?\" Type 1 only checks the design on one day. A Type 2 examination covers operating effectiveness over a specified period as well as control design. Check the dates, exceptions, and services included before relying on it.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q133",
+  "question": "________ is an example of due care, and ________ is an example of due diligence.",
+  "answers": [
+   "Privacy data security policy; auditing the controls dictated by the privacy data security policy",
+   "The EU Data Directive; the Gramm-Leach-Bliley Act (GLBA)",
+   "Locks on doors; turnstiles",
+   "Perimeter defenses; internal defenses"
+  ],
+  "correct_response": "1",
+  "correct_letters": "A",
+  "overall_explanation": "Due care is doing the right thing, like making a rule to lock doors. Due diligence is checking that the doors really get locked. Due care concerns reasonable protective action. Due diligence includes checking whether that protection remains appropriate and effective over time.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q134",
+  "question": "In a Lightweight Directory Access Protocol (LDAP) environment, each entry in a directory server is identified by a ________.",
+  "answers": [
+   "Domain name (DN)",
+   "Distinguished name (DN)",
+   "Directory name (DN)",
+   "Default name (DN)"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "DN means distinguished name: a full, unique address for each entry, so no two are mixed up. A distinguished name identifies a directory entry by its position in the directory tree. Two entries with the same common name can have different distinguished names.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q135",
+  "question": "Each of the following is an element of the Identification phase of the identity and access management (IAM) process except ________.",
+  "answers": [
+   "Provisioning",
+   "Inversion",
+   "Management",
+   "Deprovisioning"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "\"Inversion\" is turning something upside down; it isn't part of handling identities. The other three are. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q136",
+  "question": "Which of the following is true about two-person integrity?",
+  "answers": [
+   "It forces all employees to distrust each other.",
+   "It requires two different identity and access management matrices (IAM).",
+   "It forces collusion for unauthorized access.",
+   "It enables more thieves to gain access to the facility."
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "When two people must turn two keys, one bad person can't do it alone. They'd have to team up, which is called collusion. Identity proofing connects an account to a person. Authentication checks who is using it, and authorization determines which operations that identity may perform.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q137",
+  "question": "All of the following are statutory regulations except ________.",
+  "answers": [
+   "Gramm-Leach-Bliley Act (GLBA)",
+   "Health Information Portability and Accountability Act (HIPAA)",
+   "Federal Information Systems Management Act (FISMA)",
+   "Payment Card Industry Data Security Standard (PCI DSS)"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "PCI DSS is a club rule made by card companies. The others are laws made by the government. A statute derives its authority from a legislature. A contractual standard can still be binding on a participant even though its authority comes from an agreement.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q138",
+  "question": "A cloud data encryption situation where the cloud customer retains control of the encryption keys and the cloud provider only processes and stores the data could be considered a ________.",
+  "answers": [
+   "Threat",
+   "Risk",
+   "Hybrid cloud deployment model",
+   "Case of infringing on the rights of the provider"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "You keep the key at home while the locked box sits in the cloud: part yours, part theirs, so a kind of hybrid. **⚠️ Less certain:** By strict NIST wording, keeping keys isn't a hybrid deployment, but the book's index points to this answer.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q139",
+  "question": "Which of the following is one of the benefits of a private cloud deployment?",
+  "answers": [
+   "Less cost",
+   "Higher performance",
+   "Retaining control of governance",
+   "Reduction in need for maintenance capability on the customer side"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "With a private cloud you make the house rules yourself. It usually costs more, not less. Deployment models describe who shares the environment. Service models describe which layers the provider operates. An organization chooses along both dimensions.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q140",
+  "question": "What are the two general delivery modes for the SaaS model?",
+  "answers": [
+   "Ranked and free",
+   "Hosted application management and software on demand",
+   "Intrinsic motivation complex and undulating perspective details",
+   "Framed and modular"
+  ],
+  "correct_response": "2",
+  "correct_letters": "B",
+  "overall_explanation": "SaaS can be a normal app hosted for you, or one shared app you use whenever you want over the web (on demand). Deployment models describe who shares the environment. Service models describe which layers the provider operates. An organization chooses along both dimensions.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q141",
+  "question": "Your organization has migrated into a PaaS configuration. A network administrator within the cloud provider has accessed your data and sold a list of your users to a competitor. Who is required to make data breach notifications in accordance with all applicable laws?",
+  "answers": [
+   "The network admin responsible",
+   "The cloud provider",
+   "The regulators overseeing your deployment",
+   "Your organization"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "It's your users' data, so your organization must tell them, even if the helper did wrong. You can hire help but not give away responsibility. A breach response starts by identifying what information was affected, whose information it was, and where obligations apply. Those facts determine whom the response team must involve.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q142",
+  "question": "If an organization wants to retain the most control of their assets in the cloud, which service and deployment model combination should they choose?",
+  "answers": [
+   "PaaS, community",
+   "IaaS, hybrid",
+   "SaaS, public",
+   "IaaS, private"
+  ],
+  "correct_response": "4",
+  "correct_letters": "D",
+  "overall_explanation": "IaaS lets you control the most layers, and private means no sharing. Together they're like owning your house. Deployment models describe who shares the environment. Service models describe which layers the provider operates. An organization chooses along both dimensions.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ },
+ {
+  "id": "chapter1-Q143",
+  "question": "If an organization wants to realize the most cost savings by reducing administrative overhead, which service and deployment model combination should they choose?",
+  "answers": [
+   "PaaS, community",
+   "IaaS, hybrid",
+   "SaaS, public",
+   "IaaS, private"
+  ],
+  "correct_response": "3",
+  "correct_letters": "C",
+  "overall_explanation": "SaaS is fully ready-made and public is shared, so there's the least work and cost, like riding a bus instead of owning a car. Deployment models describe who shares the environment. Service models describe which layers the provider operates. An organization chooses along both dimensions.",
+  "domain": "Architectural Concepts and Design Requirements (Domain 1)"
+ }
+]
