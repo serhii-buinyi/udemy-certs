@@ -1,0 +1,1752 @@
+[
+ {
+  "id": "cgrc-d4-81",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.1",
+  "question": "An agency chooses controls for a new program. Two options reduce risk equally; one can be inherited by 20 other systems. Which factor favors that option MOST?",
+  "explanation": "A common control spreads cost and gives consistency. It still needs assessment.",
+  "options": [
+   "Lower organization-wide cost and consistency",
+   "Ability to lower each system's categorization",
+   "Less documentation needed in each system's plan",
+   "Removal of the need for assessment of it"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d7-42",
+  "domain": "Compliance Maintenance",
+  "task": "7.2.5",
+  "question": "Who is the BEST recipient of reports that summarize posture across all of the agency's systems?",
+  "explanation": "Enterprise posture supports organization-wide risk decisions (Task M-5).",
+  "options": [
+   "The vendor that operates the monitoring tool",
+   "Senior officials and the risk executive function",
+   "Each system's users and help desk personnel",
+   "Control assessors, for use as assessment evidence"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d7-43",
+  "domain": "Compliance Maintenance",
+  "task": "7.2.5",
+  "question": "An external provider refuses to share its latest assessment report. What should the customer do?",
+  "explanation": "Lack of evidence is itself a risk. Unapproved testing could breach the contract.",
+  "options": [
+   "Assume that the provider has failed the assessment",
+   "Perform its own penetration test of the provider now",
+   "Assess the risk of the missing assurance and escalate",
+   "Accept last year's report as proof of current status"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d5-24",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.1.5",
+  "question": "An owner disagrees with the plan's intended penetration test, citing availability concerns. Who should settle the question?",
+  "explanation": "The AO approves the plan and balances evidence needs with operations.",
+  "options": [
+   "The owner, as the system's manager",
+   "The CIO, as the budget holder",
+   "The AO, after weighing the concerns",
+   "The assessor, as testing expert"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-42",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "For a system processing PII, who joins the authorizing official in approving the categorization?",
+  "explanation": "Task C-3 lists the SAOP for systems processing PII.",
+  "options": [
+   "Senior agency information security officer",
+   "Inspector general",
+   "Senior agency official for privacy",
+   "Chief information officer"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-18",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "The information owner insists that system logs are not an information type and need not be considered. What is the BEST response?",
+  "explanation": "All information processed, stored or transmitted is considered. Log controls protect data but do not categorize it.",
+  "options": [
+   "Consider them only if they are kept more than one year",
+   "Agree, because only mission data determines categorization",
+   "Agree, as logs are covered by the AU control family",
+   "Consider them, as they may reveal sensitive or personal data"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d1-38",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.5",
+  "question": "Which mechanism best provides non-repudiation of a message's origin?",
+  "explanation": "Only the signer holds the private key. With a shared secret, either party could have created the message.",
+  "options": [
+   "Full disk encryption",
+   "Digital signature",
+   "Shared secret key",
+   "Redundant storage"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d7-59",
+  "domain": "Compliance Maintenance",
+  "task": "7.4.2",
+  "question": "A retired system's firewall rules and partner trust relationships are left in place. What is the PRIMARY risk?",
+  "explanation": "Residual access paths provide entry points that no one monitors.",
+  "options": [
+   "Partners might lose their own ATO",
+   "Unused paths could be exploited",
+   "Audit logs could be overwritten",
+   "The inventory might be inaccurate"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d7-54",
+  "domain": "Compliance Maintenance",
+  "task": "7.3.3",
+  "question": "Which action BEST reduces the effort of the next audit?",
+  "explanation": "Continuous evidence collection lowers effort and improves quality.",
+  "options": [
+   "Keep evidence mapped to controls all year",
+   "Reduce the number of controls that are in scope",
+   "Ask last year's auditor to waive some tests",
+   "Collect all evidence in the month before it"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d6-18",
+  "domain": "System Compliance",
+  "task": "6.1.1",
+  "question": "Which check is the BEST final review before submission?",
+  "explanation": "Consistency and currency support a decision. Open findings are permissible if recorded.",
+  "options": [
+   "All findings from the report are closed",
+   "Documents agree with each other and are current",
+   "Every control in the plan has been automated",
+   "The assessor recommended authorization"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d5-18",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.1.3",
+  "question": "In scoping effort for inherited controls, what should the assessor verify FIRST?",
+  "explanation": "Reuse depends on currency, scope and applicability of results to the inheriting system.",
+  "options": [
+   "That the provider will allow unlimited retesting of them",
+   "That the provider's assessor is the same as the system's",
+   "That the provider's results are current and cover the use",
+   "That the provider has assessed all other systems it serves"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d6-68",
+  "domain": "System Compliance",
+  "task": "6.2.1",
+  "question": "Leadership raises its risk tolerance after a budget cut. What should system owners do?",
+  "explanation": "Criteria changes call for fresh evaluation. Impact is unaffected, and controls aren't removed without analysis.",
+  "options": [
+   "Reassess which risks now fall within tolerance",
+   "Remove the controls that are now too strict",
+   "Lower the impact levels of their systems",
+   "Reopen all risks accepted earlier by the AO"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-46",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "A reorganization moves a system's critical mission elsewhere. The owner wants the category lowered now. What must happen FIRST?",
+  "explanation": "Categorization can decrease, but it requires analysis and AO approval before controls are reduced.",
+  "options": [
+   "Reassess impact and get the new category approved",
+   "Wait until the authorization period has finished",
+   "Remove the controls that will no longer be needed",
+   "Update the POA&M to close the related findings"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d4-74",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.3.2",
+  "question": "What is the GREATEST advantage of maintaining plans in OSCAL?",
+  "explanation": "OSCAL offers machine-readable formats. It doesn't approve, judge or protect content.",
+  "options": [
+   "Automatic approval of plans by authorizing officials",
+   "Elimination of the need for assessors' judgment",
+   "Automated exchange and validation of control data",
+   "Encryption of plans while they are in storage"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d6-27",
+  "domain": "System Compliance",
+  "task": "6.2.2",
+  "question": "A system's residual risk was low, but a nation-state campaign now targets its software. No control has changed. How is risk affected?",
+  "explanation": "Risk depends on threat as well as controls and impact.",
+  "options": [
+   "It falls, because the threat is now known",
+   "It's unchanged, as the controls are the same",
+   "It's unchanged, since impact is the same",
+   "It rises, because likelihood has increased"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-36",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "Which condition triggers a PIA under Section 208 of the E-Government Act?",
+  "explanation": "Section 208 covers IT that collects, maintains or disseminates identifiable information about the public. National security systems are excluded.",
+  "options": [
+   "Keeping a paper file on employees that is sorted by surname",
+   "Developing IT that collects identifiable information from the public",
+   "Processing national security information on a classified network",
+   "Publishing aggregate statistics with no identifiable information"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d7-30",
+  "domain": "Compliance Maintenance",
+  "task": "7.2.3",
+  "question": "During an incident, the team wants to wipe an infected server at once. Forensic evidence may be needed. What should occur FIRST?",
+  "explanation": "Containment limits the damage while evidence is preserved. Wiping destroys it.",
+  "options": [
+   "Wipe it to stop any further spread",
+   "Notify all users of the infection",
+   "Contain it and preserve evidence",
+   "Restore it from the latest backup"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d4-48",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.2.1",
+  "question": "What is the PRIMARY reason to start with common controls when many systems are being built?",
+  "explanation": "Inheriting systems need them in place. They must still be assessed and authorized.",
+  "options": [
+   "They are the simplest controls to set up",
+   "Many systems' protection depends on them",
+   "They need no assessment before being used",
+   "They cost less than every system control"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d4-45",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.2.1",
+  "question": "Orphaned accounts persist for weeks after staff leave. HR records are accurate and timely. Which is the BEST corrective implementation?",
+  "explanation": "Automating from the reliable source removes the delay. The others depend on people or limit only part of the risk.",
+  "options": [
+   "Require managers to send reminders",
+   "Review accounts more often by hand",
+   "Shorten the password expiry period",
+   "Link deprovisioning to the HR record"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-40",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "Which requirement should be specified for PII used in a test environment, if it can't be avoided?",
+  "explanation": "The sensitivity doesn't change with the environment, so protection follows the data.",
+  "options": [
+   "Less protection, because tests are temporary",
+   "Same protection as production, with approval",
+   "Open access for all members of the test team",
+   "No logging, so that no more copies are made"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d6-14",
+  "domain": "System Compliance",
+  "task": "6.1.1",
+  "question": "Which is the MOST important reason to restrict access to an authorization package?",
+  "explanation": "Findings and POA&Ms help attackers. The other content is less sensitive.",
+  "options": [
+   "It includes cost information",
+   "It names the control assessors",
+   "It contains unapproved drafts",
+   "It details exploitable weaknesses"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d5-72",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.1.2",
+  "question": "What is the PRIMARY purpose of rules of engagement?",
+  "explanation": "They set authorization, scope and limits so testing is safe and lawful.",
+  "options": [
+   "To state which vulnerabilities the testers must find",
+   "To transfer legal liability to the system's users",
+   "To describe how findings will be remediated later",
+   "To define permitted actions, limits and communications"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d5-53",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.3.3",
+  "question": "At the preliminary findings meeting, an owner presents new evidence that a control works. What should the assessor do?",
+  "explanation": "New valid evidence should be assessed. The assessor alone decides the conclusion.",
+  "options": [
+   "Refer it to the AO to decide on the finding",
+   "Reject it, because fieldwork has been completed",
+   "Accept it and remove the finding from the record",
+   "Evaluate it, and revise the finding if it holds"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-48",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "Which document should record the rationale for a tailored-out control?",
+  "explanation": "Tailoring decisions are recorded in the plan. A POA&M is for correcting weaknesses.",
+  "options": [
+   "Risk register only",
+   "Security plan",
+   "Assessment report",
+   "POA&M"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d1-01",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.1",
+  "question": "Who holds ultimate accountability for managing information security risk in a federal agency under FISMA?",
+  "explanation": "FISMA makes the agency head responsible for protections commensurate with risk. Duties can be delegated, but that accountability stays at the top.",
+  "options": [
+   "The system owner",
+   "The chief information security officer",
+   "The inspector general",
+   "The head of the agency"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d5-44",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.3.1",
+  "question": "A finding reads \"Password length is 8; policy requires 14; because the template was outdated; accounts could be guessed.\" Which phrase is the CAUSE?",
+  "explanation": "Condition: length 8. Criteria: policy of 14. Cause: outdated template. Effect: guessable accounts.",
+  "options": [
+   "Password length is 8",
+   "Accounts could be guessed",
+   "Policy requires 14",
+   "The template was outdated"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-43",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "Which factor MOST determines the retention requirement for a data set?",
+  "explanation": "Retention derives from obligations and need. Impact level concerns protection strength.",
+  "options": [
+   "Legal, regulatory and business obligations",
+   "Storage capacity and the cost of backups",
+   "The age of the application that created it",
+   "The impact level of the host system"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d5-55",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.4.1",
+  "question": "A company buys cyber insurance. Which risk response is this?",
+  "explanation": "Financial loss is shifted to another party, although accountability remains.",
+  "options": [
+   "Avoid",
+   "Transfer",
+   "Mitigate",
+   "Accept"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d1-62",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.8",
+  "question": "Who has primary responsibility for allocating security requirements to system elements?",
+  "explanation": "SP 800-37 Tasks P-17 and S-3 list the security architect (with the privacy architect and the system security and privacy officers).",
+  "options": [
+   "System owner",
+   "Control assessor",
+   "Information owner",
+   "Security architect"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d4-68",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.3.1",
+  "question": "Two POA&M items compete for the same funds: a high-severity flaw on an isolated test host and a moderate flaw on an internet-facing payment system. Which should be funded FIRST?",
+  "explanation": "Prioritization depends on risk in context, meaning exposure and impact, not only the severity score.",
+  "options": [
+   "Both equally, so that neither owner is disadvantaged",
+   "The payment system flaw, as actual risk is greater",
+   "Neither, until severities have been made the same",
+   "The test host flaw, as its severity rating is higher"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d7-09",
+  "domain": "Compliance Maintenance",
+  "task": "7.1.1",
+  "question": "An organization replaces its identity provider, which 30 systems inherit. Whose risk must be examined?",
+  "explanation": "Changes in common controls affect all dependents, so all inheriting owners evaluate impact.",
+  "options": [
+   "The largest system's only, as a sample",
+   "All inheriting systems as well as the provider",
+   "None, until a system reports a problem",
+   "The provider's only, as it made the change"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d6-69",
+  "domain": "System Compliance",
+  "task": "6.2.2",
+  "question": "An AO notes that three systems each accept a small risk from the same supplier. What is the PRIMARY concern?",
+  "explanation": "A common supplier is a shared point of failure, so the aggregate may exceed tolerance.",
+  "options": [
+   "Concentration risk across the enterprise",
+   "Reduced independence of the assessors",
+   "Inconsistent categorization of the systems",
+   "Duplicate entries in each system's POA&M"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d6-23",
+  "domain": "System Compliance",
+  "task": "6.2.1",
+  "question": "A risk below tolerance grows because a nearby system is compromised. What should the owner do FIRST?",
+  "explanation": "Changed conditions may put the risk above tolerance, so it is re-evaluated. Disconnection may be a response after that.",
+  "options": [
+   "Accept it, as it was accepted before",
+   "Disconnect the system from the network",
+   "Notify the assessor of the compromise",
+   "Reassess the risk against the criteria"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d1-31",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.4",
+  "question": "A retention schedule allows deletion after three years, GDPR storage limitation suggests one, and a tax law requires seven for the same invoices. How long should the invoices be kept?",
+  "explanation": "A legal obligation is a valid basis for retention. The schedule should be corrected and use restricted to that purpose.",
+  "options": [
+   "Three years, because that is the internal schedule",
+   "One year, because privacy law overrides other laws",
+   "Seven years, with access limited to the legal purpose",
+   "Until the data subject asks for them to be erased"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d1-51",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.7",
+  "question": "Which control BEST represents a detective administrative safeguard?",
+  "explanation": "Mandatory vacation exposes fraud while someone else does the job. Background checks prevent, IDS is technical and cameras are physical.",
+  "options": [
+   "Background check prior to employment",
+   "Security camera at the data center",
+   "Automated intrusion detection alerts",
+   "Mandatory vacation with review of duties"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d6-45",
+  "domain": "System Compliance",
+  "task": "6.3.1",
+  "question": "Agency B wants to use a service already authorized by Agency A, based on A's package. Which decision does B's AO make?",
+  "explanation": "An authorization to use relies on another organization's existing package for a shared system, service or application.",
+  "options": [
+   "Joint authorization",
+   "Common control authorization",
+   "Authorization to operate",
+   "Authorization to use"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d6-65",
+  "domain": "System Compliance",
+  "task": "6.3.1",
+  "question": "Which action is MOST appropriate when an authorized system's risk suddenly becomes unacceptable and its owner can't reduce it quickly?",
+  "explanation": "An AO can revisit a decision at any time. Waiting leaves the organization exposed, and owners can't accept the risk.",
+  "options": [
+   "The owner signs a new statement of risk acceptance",
+   "The AO waits until the next time-driven review is due",
+   "The owner raises the system's impact level in the plan",
+   "The AO rescinds the authorization or restricts operation"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d1-24",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.3",
+  "question": "A team passes unit and integration testing and asks to skip the control assessment because the results are positive. What is the BEST response?",
+  "explanation": "Developer tests can support an assessment, but they neither cover all controls nor give independent judgment.",
+  "options": [
+   "Reuse the test results as evidence where valid, and still assess",
+   "Skip the assessment, since both tests exercised the controls",
+   "Move the assessment to Monitor to avoid duplicating the work",
+   "Repeat all of the developer tests using independent personnel"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-37",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "A system has these impacts: confidentiality moderate, integrity low, availability high. What is its overall FIPS 200 impact level?",
+  "explanation": "The high water mark takes the highest of the three, so one high value makes the system high.",
+  "options": [
+   "Moderate-high",
+   "Low",
+   "Moderate",
+   "High"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-32",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "A control's enhancement would improve security but blocks emergency clinical access. What should the team do?",
+  "explanation": "Selection balances risk with mission. Comparable alternatives, such as logged break-glass access, meet both needs.",
+  "options": [
+   "Drop it, and leave the risk out of the record",
+   "Let clinicians share one emergency password",
+   "Choose another safeguard giving similar protection",
+   "Implement it, as security outranks operations"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d7-49",
+  "domain": "Compliance Maintenance",
+  "task": "7.3.1",
+  "question": "An audit finds that required penetration tests were done by the team that built the system. What is the MOST significant concern?",
+  "explanation": "Testers shouldn't assess their own work, as their results may be biased.",
+  "options": [
+   "Tool choice",
+   "Report format",
+   "Frequency",
+   "Independence"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d4-54",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.2.2",
+  "question": "A temporary compensating control was approved for 90 days. It has been 14 months. What is the MOST important action?",
+  "explanation": "The risk must be revisited and formally decided. Immediate removal could leave no protection.",
+  "options": [
+   "Accept it as permanent because no incidents occurred",
+   "Remove it immediately, as its approval has expired",
+   "Reassess the risk and decide on permanent treatment",
+   "Extend it for another 90 days with the original form"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d5-37",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.2.1",
+  "question": "An assessor is asked to fix a misconfiguration found during testing to save time. Why should the assessor decline?",
+  "explanation": "Assessors who fix controls then judge their own work.",
+  "options": [
+   "It would make the assessment plan invalid",
+   "It would require recategorizing the system",
+   "It would impair independence on retesting",
+   "It would exceed the skills of an assessor"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-04",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A control was designated common, but an inheriting system finds that the provider covers only half of its required capability. How should the system's plan treat the control?",
+  "explanation": "When only part is inherited, the control is hybrid for that system. The plan describes the inherited and the system-specific parts.",
+  "options": [
+   "As hybrid, with the system covering the remainder",
+   "As common, since the provider has been authorized",
+   "As system-specific, with the inheritance withdrawn",
+   "As not applicable for the half that isn't covered"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-21",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "A contractor's system holds both FCI and CUI in one file share. How should it be protected?",
+  "explanation": "When data cannot be separated, the stricter set applies. Segregation could narrow the scope.",
+  "options": [
+   "To CUI requirements, since the data is commingled",
+   "To FCI requirements, since FCI is more common",
+   "To whichever requirement was stated first in time",
+   "To an average of the two sets of requirements"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-50",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "The control list in the plan is complete, but the environment of operation is missing. What is the MOST direct consequence?",
+  "explanation": "Environment provides the context, such as physical and threat conditions, for judging control adequacy.",
+  "options": [
+   "Reviewers can't judge if the controls suit the threats",
+   "The controls can't be mapped to the SP 800-53 families",
+   "The plan can't be combined with the privacy plan",
+   "The system can't be registered in the inventory"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d4-70",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.3.2",
+  "question": "The policy says MFA is required; the standard says MFA is recommended. Which document prevails, and what should be done?",
+  "explanation": "Standards derive from policy and must be consistent. Withdrawal would remove other needed detail.",
+  "options": [
+   "Policy prevails; withdraw the standard",
+   "Standard prevails; correct the policy",
+   "Standard prevails; note an exception",
+   "Policy prevails; correct the standard"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-54",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "Two controls fail equally often, but one protects the only path to high-impact data. What is the BEST monitoring decision?",
+  "explanation": "Frequency is risk-based, considering criticality as well as volatility.",
+  "options": [
+   "Monitor neither until both have been replaced",
+   "Monitor the control on the critical path more often",
+   "Monitor both at the same frequency for consistency",
+   "Monitor the control that costs less more often"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d5-79",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.6.1",
+  "question": "After mitigation, residual risk is above tolerance but the mission can't stop. What should the plan show?",
+  "explanation": "Owners can't change tolerance or ratings. The AO decides with full facts.",
+  "options": [
+   "Further treatment options and the decision needed from the AO",
+   "A reduced rating so that the residual risk meets tolerance",
+   "An end date for the mission, set by the control assessor",
+   "A revised tolerance level approved by the system owner"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d4-33",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.3",
+  "question": "A training record shows 100% completion, yet phishing reports are still low. Which measure is BEST to add?",
+  "explanation": "Behavior-based measures show effectiveness. Completion and hours show activity.",
+  "options": [
+   "Number of training hours per person",
+   "Cost per employee for the training",
+   "Number of slides viewed by learners",
+   "Simulated phishing report rate"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d5-11",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.1.2",
+  "question": "A two-week assessment is scheduled at fiscal year-end, when key staff are unavailable. What is the MOST appropriate response by the team lead?",
+  "explanation": "Logistics should support adequate evidence. Skipping interviews would weaken the result.",
+  "options": [
+   "Shorten the test to controls that need no staff input",
+   "Discuss rescheduling or alternatives with stakeholders",
+   "Proceed, and rely on documents only for all controls",
+   "Proceed, and mark controls with no staff as failed"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d4-11",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.1",
+  "question": "Why should privacy staff be involved while controls are being implemented rather than afterward?",
+  "explanation": "Implementation decisions shape how PII is processed, so privacy engineering has to take part early.",
+  "options": [
+   "They are responsible for testing technical controls",
+   "They must sign each change request for a control",
+   "They approve the budget for controls affecting PII",
+   "Design choices affect data collection and use directly"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d1-56",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.8",
+  "question": "Who has authority to set rules for appropriate use and protection of specific information, even when another unit's system processes it?",
+  "explanation": "The information owner keeps that responsibility when information is shared or processed on another's system.",
+  "options": [
+   "Information owner or steward",
+   "Network service provider",
+   "Control assessor",
+   "System administrator"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d4-07",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.1",
+  "question": "A multinational wants to use one encryption standard, but a country restricts its import. What should it do FIRST?",
+  "explanation": "Legal obligations must be understood before selecting a compliant alternative.",
+  "options": [
+   "Store the country's data unencrypted elsewhere",
+   "Drop encryption in that country to comply quickly",
+   "Use the standard, with the risk accepted locally",
+   "Get legal advice on local requirements and options"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d7-23",
+  "domain": "Compliance Maintenance",
+  "task": "7.2.1",
+  "question": "An organization monitors a stable, rarely failing control daily and a volatile one annually. What is the BEST change?",
+  "explanation": "Volatility, criticality and risk determine frequency.",
+  "options": [
+   "Keep both, since changing frequencies would make the data inconsistent",
+   "Increase the volatile control's frequency and reduce the stable one's",
+   "Monitor both daily, since more frequent monitoring is always best",
+   "Monitor both annually, since the average has been shown to be acceptable"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d5-71",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.1.1",
+  "question": "A common control provider's own staff assess its controls, which protect 40 moderate systems. What concern should inheriting owners raise?",
+  "explanation": "A moderate or high impact calls for independent assessors. Wide inheritance magnifies any bias.",
+  "options": [
+   "The assessments must be repeated by each system",
+   "The assessments can't be reused by other systems",
+   "The assessments may not have adequate independence",
+   "The assessments need AO approval for each system"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d4-77",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.3.1",
+  "question": "Which person should normally be listed as responsible for completing a POA&M milestone?",
+  "explanation": "Ownership must rest with those who can act. Assessors and AOs oversee but do not fix.",
+  "options": [
+   "The person with authority and resources to do the work",
+   "The most junior member of the system's support team",
+   "The assessor who identified the original weakness",
+   "The authorizing official who accepted the POA&M"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d5-50",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.3.2",
+  "question": "A recommended fix would cost more than the asset is worth. What should the assessor do?",
+  "explanation": "Assessors state risk and options. Management weighs cost and decides on response.",
+  "options": [
+   "Omit the finding, since the mitigation isn't economically justified",
+   "Lower the risk rating so that the cost and the benefit are balanced",
+   "Report the risk and offer alternatives, with the decision left to management",
+   "Recommend the fix anyway, since cost isn't an assessor's concern"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d1-18",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.2",
+  "question": "A company already uses NIST SP 800-53 and now wants to report security outcomes to its board in a common, non-technical language. What should it add?",
+  "explanation": "CSF outcomes communicate posture to executives and map to controls. A Statement of Applicability is an ISMS document.",
+  "options": [
+   "A CSF Organizational Profile mapped to its controls",
+   "A Statement of Applicability for all of its controls",
+   "A FIPS 199 categorization of every system",
+   "A set of SP 800-53A assessment procedures"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d5-02",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.1.1",
+  "question": "Which person is the LEAST suitable to assess a moderate-impact system's access controls?",
+  "explanation": "Assessing your own work breaks independence. Prior assessment of the system isn't a conflict by itself.",
+  "options": [
+   "An employee who assessed the system last year",
+   "An engineer who configured the access controls",
+   "A staff member from another division's audit team",
+   "A contractor hired by the authorizing official"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d6-66",
+  "domain": "System Compliance",
+  "task": "6.3.2",
+  "question": "After a conditional ATO is issued, the risk executive isn't told that conditions are unmet. Who should have reported it?",
+  "explanation": "Owners implement conditions and report progress to the AO, who keeps the risk executive informed.",
+  "options": [
+   "The system owner, as they implement the conditions",
+   "The assessor, as they tested the controls in scope",
+   "The end users, as they are affected by the controls",
+   "The vendor, as it delivers the missing capability"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d7-57",
+  "domain": "Compliance Maintenance",
+  "task": "7.4.2",
+  "question": "Which publication gives guidance on media sanitization when disposing of a system?",
+  "explanation": "SP 800-88 covers sanitization decisions and methods such as clear, purge and destroy.",
+  "options": [
+   "NIST SP 800-88",
+   "NIST SP 800-30",
+   "NIST SP 800-39",
+   "NIST SP 800-53B"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-35",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "Which practice addresses the weakness that a compensating control relies on one person's daily attention?",
+  "explanation": "Single-person dependence is fragile. Automation with monitoring gives more reliable protection.",
+  "options": [
+   "Automate it and monitor that it operates",
+   "Reassess the control every three years",
+   "Document the person's name in the plan",
+   "Reclassify it as a common control"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d1-69",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.2.1",
+  "question": "Which evidence BEST shows that a compliance program is embedded rather than only documented?",
+  "explanation": "Self-detection and correction show working ownership. The rest show activity or a single point in time.",
+  "options": [
+   "Training completion has reached one hundred percent",
+   "All policies were approved within the past year",
+   "Control owners detect and correct gaps before audits",
+   "The last audit report contained no observations"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d6-31",
+  "domain": "System Compliance",
+  "task": "6.2.2",
+  "question": "An AO is told that a control reduces likelihood by 80%. There is no test evidence. How should residual risk be judged?",
+  "explanation": "Planned or claimed effectiveness is not evidence. Unverified controls should not lower residual risk.",
+  "options": [
+   "As 20% of the inherent risk",
+   "As zero, until it has failed",
+   "As if the control were unproven",
+   "As the inherent risk, doubled"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d4-01",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.1",
+  "question": "Annual loss expectancy is $80,000 before a control and $20,000 after. The control costs $25,000 a year. What is its annual value?",
+  "explanation": "Value = 80,000 - 20,000 - 25,000 = $35,000.",
+  "options": [
+   "$55,000",
+   "$60,000",
+   "$35,000",
+   "$85,000"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d5-21",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.1.4",
+  "question": "An owner provides 300 documents with no index two days before fieldwork. What is the BEST approach?",
+  "explanation": "Mapping lets assessors target what matters, and it is the owner's job to provide usable evidence.",
+  "options": [
+   "Select thirty of them at random to read",
+   "Postpone fieldwork until all are reviewed",
+   "Request mapping of evidence to controls",
+   "Read all of them in the order received"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-23",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "An AO sees that 40 baseline controls were tailored out, each with \"not needed\" as rationale. What should the AO do?",
+  "explanation": "Rationale must allow risk to be understood. Reinstating everything may also be wrong where some are inapplicable.",
+  "options": [
+   "Reinstate all 40 controls without question",
+   "Approve it, because rationale was recorded",
+   "Approve it and assess the gaps in Monitor",
+   "Return the plan for risk-based justification"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-19",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "A control states that accounts are disabled after \"[organization-defined time period]\" of inactivity. Agency policy says 35 days. The system owner prefers 60. Which value is used?",
+  "explanation": "Organization policy sets the parameter, and system-level deviation needs approval.",
+  "options": [
+   "Either, since NIST left the value open",
+   "47 days, as a reasonable compromise",
+   "60 days, since owners tailor their systems",
+   "35 days, unless a deviation is approved"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d6-02",
+  "domain": "System Compliance",
+  "task": "6.1.1",
+  "question": "An inherited common control has its own authorization package. How should a system's package use it?",
+  "explanation": "Referencing avoids duplication and keeps the authoritative source in one place.",
+  "options": [
+   "Copy the provider's whole package into the system's",
+   "Refer to the provider's documents rather than repeat them",
+   "List the control as not applicable to the system",
+   "Reassess the control and report the results instead"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-56",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "Which approach is MOST appropriate for a control that cannot be monitored automatically?",
+  "explanation": "Manual methods are acceptable. Excluding controls from the strategy leaves blind spots.",
+  "options": [
+   "Assess it only during reauthorization of the system",
+   "Remove it from the strategy until a tool is available",
+   "Schedule manual assessment at a risk-based frequency",
+   "Assume that it's effective until an incident occurs"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d7-18",
+  "domain": "Compliance Maintenance",
+  "task": "7.1.3",
+  "question": "After a deployment, which control check should be done FIRST?",
+  "explanation": "Verification focuses on the impacted controls. Testing alone doesn't confirm production state.",
+  "options": [
+   "The controls that failed in the last assessment",
+   "The controls that the change could have affected",
+   "None, if the change had been tested properly",
+   "All controls within the system's baseline"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-15",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "What is the main difference between scoping and supplementing a baseline?",
+  "explanation": "Scoping eliminates unneeded controls, while supplementing adds controls where risk demands.",
+  "options": [
+   "Scoping assigns control owners; supplementing assigns the assessors",
+   "Scoping sets parameter values; supplementing selects the baseline",
+   "Scoping adds controls for threats; supplementing removes extra ones",
+   "Scoping removes inapplicable controls; supplementing adds needed ones"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d1-41",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.5",
+  "question": "A sender can prove a message was not altered, but the recipient cannot prove to a third party who sent it. Which mechanism was MOST likely used?",
+  "explanation": "A MAC proves integrity to key holders, but either could have produced it, so it lacks non-repudiation.",
+  "options": [
+   "A digital signature with the sender's private key",
+   "A digital certificate issued by a trusted CA",
+   "A message authentication code with a shared key",
+   "An asymmetric signature with a trusted timestamp"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-04",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "A draft boundary diagram omits a vendor's remote maintenance link because it is used only twice a year. What should the system owner do?",
+  "explanation": "Rare connections still create attack paths. The vendor's documentation does not replace the owner's duty.",
+  "options": [
+   "Omit it, since the vendor's own plan will describe the link",
+   "Document it only if the vendor holds its own authorization",
+   "Omit it, since it is not active during the assessment period",
+   "Document it, since it is a connection whatever its frequency"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d4-80",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.2",
+  "question": "A legal banner states that users consent to monitoring. Which functions does it MAINLY serve?",
+  "explanation": "The banner discourages misuse and tells users what is expected. It neither detects nor corrects.",
+  "options": [
+   "Preventive and recovery",
+   "Detective and corrective",
+   "Compensating and corrective",
+   "Deterrent and directive"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d5-65",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.5.1",
+  "question": "A control isn't implemented because the AO accepted the risk last year. How should the assessor report it?",
+  "explanation": "The assessor reports the control's state. Risk acceptance is a management decision that doesn't change the fact.",
+  "options": [
+   "Satisfied, since the risk is accepted",
+   "Not applicable, since the risk is accepted",
+   "Other than satisfied, noting the acceptance",
+   "Omitted, since the AO has already decided"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d4-40",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.2.1",
+  "question": "Encryption at rest is enabled on a database. Which threat does it NOT address?",
+  "explanation": "Data is decrypted for authorized sessions, so it doesn't stop misuse. It protects against loss of the physical media.",
+  "options": [
+   "An authenticated user misusing access",
+   "Theft of the storage drives",
+   "Improper disposal of old disks",
+   "Theft of a failed drive sent for repair"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d4-20",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.2",
+  "question": "A user's account is automatically locked after five bad passwords. What function is this MAINLY?",
+  "explanation": "Lockout stops further guessing. It uses detection, but the effect is to prevent unauthorized access.",
+  "options": [
+   "Detective",
+   "Preventive",
+   "Corrective",
+   "Directive"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d1-58",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.8",
+  "question": "Who is responsible for developing, implementing, assessing and monitoring controls that several systems inherit?",
+  "explanation": "The common control provider documents, implements and monitors inheritable controls and corrects their weaknesses.",
+  "options": [
+   "Security architect",
+   "Authorizing official",
+   "Information owner",
+   "Common control provider"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d5-45",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.3.1",
+  "question": "An assessor rates a finding high by scanner score alone. Which factor was MOST clearly ignored?",
+  "explanation": "Risk depends on likelihood and impact in context.",
+  "options": [
+   "The date on which the vendor issued the fix",
+   "The number of hosts scanned in the previous test",
+   "The system's exposure and mission impact",
+   "The assessor's own experience with the tool"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d7-15",
+  "domain": "Compliance Maintenance",
+  "task": "7.1.3",
+  "question": "A rollback plan exists but has never been tested. What is the MAIN risk in using it?",
+  "explanation": "An untested recovery procedure provides false confidence.",
+  "options": [
+   "It may not restore service when needed",
+   "It may delay approval by the board",
+   "It may not be needed for this change",
+   "It may conflict with the security plan"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d7-35",
+  "domain": "Compliance Maintenance",
+  "task": "7.2.4",
+  "question": "Two vulnerabilities await patching: one CVSS 9.8 on an isolated lab host, the other CVSS 7.5 on a public server and listed as exploited. Which is FIRST?",
+  "explanation": "Context and active exploitation outweigh base score.",
+  "options": [
+   "The CVSS 9.8, because its score is the highest",
+   "The CVSS 9.8, as isolated hosts can't be monitored",
+   "Either, as both scores call for urgent patching",
+   "The CVSS 7.5, as exposure and exploitation are greater"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-26",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "An information type has SC = {(confidentiality, NOT APPLICABLE), (integrity, MODERATE), (availability, LOW)}. What is the system's confidentiality impact if this is its only information type?",
+  "explanation": "At the system level, not applicable is not allowed. A minimum of low reflects the need to protect system-level information.",
+  "options": [
+   "Moderate",
+   "Low",
+   "Undefined",
+   "Not applicable"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d5-77",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.4.1",
+  "question": "An organization contracts a security operations provider to monitor its systems. How is this BEST described as a risk response?",
+  "explanation": "Monitoring reduces the likelihood or impact of harm. Contracting it out doesn't move accountability.",
+  "options": [
+   "Transfer, with accountability moving to the provider",
+   "Mitigation, with accountability staying in the organization",
+   "Acceptance, since the provider has assumed the risk",
+   "Avoidance, since the organization no longer monitors"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-63",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "How does enterprise architecture MOST help control allocation?",
+  "explanation": "Architecture reveals shared services and placement, supporting efficient allocation (Tasks P-16, P-17).",
+  "options": [
+   "It shows where shared services can provide controls",
+   "It determines which controls assessors will test",
+   "It replaces the need for an authorization boundary",
+   "It sets the impact level for each of the systems"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d7-28",
+  "domain": "Compliance Maintenance",
+  "task": "7.2.2",
+  "question": "A privileged user's behavior changes sharply: late-night logins and large downloads. What should monitoring staff do FIRST?",
+  "explanation": "Procedures preserve evidence and involve the right people. Confronting or deleting may destroy evidence.",
+  "options": [
+   "Wait for a month to confirm the pattern",
+   "Delete the user's account and all files",
+   "Report it under the incident procedures",
+   "Confront the user about the activity"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d6-08",
+  "domain": "System Compliance",
+  "task": "6.1.1",
+  "question": "An automated tool shows live control status, and the owner proposes it in place of static documents. How does the RMF view this?",
+  "explanation": "SP 800-37 encourages automated tools for producing and maintaining packages.",
+  "options": [
+   "It is prohibited, since packages must be paper",
+   "It is allowed only during reauthorization",
+   "It is encouraged, if it conveys the needed content",
+   "It is allowed for low-impact systems alone"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d4-27",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.2",
+  "question": "Which SP 800-53 family contains control assessments, POA&M and continuous monitoring?",
+  "explanation": "CA is Assessment, Authorization and Monitoring (CA-2, CA-5, CA-7). RA covers risk assessment and vulnerability scanning.",
+  "options": [
+   "PM",
+   "CA",
+   "RA",
+   "PL"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d4-79",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.3",
+  "question": "Contingency plan training and testing dates are set only in an email from a former manager. What is the BEST corrective step?",
+  "explanation": "Frequencies belong in approved documents so they can be enforced and assessed.",
+  "options": [
+   "Ask the assessor to propose the next dates",
+   "Wait for the next incident to set the dates",
+   "Adopt the email's dates as binding on staff",
+   "Set the frequency in approved policy or plan"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d1-36",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.4",
+  "question": "A cloud customer ends its contract. The provider confirms that virtual disks were deleted but cannot show media sanitization. The data was encrypted with customer-held keys. What is the BEST action?",
+  "explanation": "Destroying every copy of customer-held keys renders data unrecoverable. Keeping keys defeats this, and shared media cannot reasonably be destroyed.",
+  "options": [
+   "Demand physical destruction of the shared drives",
+   "Leave the keys in escrow in case of later audits",
+   "Accept deletion as equal to media destruction",
+   "Destroy the keys and record the cryptographic erase"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-31",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "Under ISO/IEC 27001, what defines which locations, assets and processes the ISMS covers?",
+  "explanation": "Clause 4.3 requires the organization to determine and document ISMS boundaries and applicability.",
+  "options": [
+   "The internal audit checklist",
+   "The ISMS scope statement",
+   "The corrective action log",
+   "The certificate expiry date"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-09",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A low-impact system processes substantial PII. Which baselines are the starting point?",
+  "explanation": "The privacy baseline applies regardless of impact, alongside the security baseline for the level.",
+  "options": [
+   "Low security baseline plus privacy baseline",
+   "Moderate security baseline plus privacy baseline",
+   "Low security baseline alone, because impact is low",
+   "Privacy baseline alone, because PII takes priority"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-65",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A provider changes a common control without telling inheriting owners, and one system's assessment then fails. Which process was MOST likely missing?",
+  "explanation": "Providers must communicate changes, because inheriting systems' risk depends on them.",
+  "options": [
+   "Registering the common control in the inventory",
+   "Assigning an assessor to each inheriting system",
+   "Tailoring the common control for each system",
+   "Notifying inheriting owners of control changes"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d1-77",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.3.2",
+  "question": "Under GDPR, who determines the purposes and means of processing personal data?",
+  "explanation": "The controller decides why and how. A processor acts on the controller's instructions.",
+  "options": [
+   "Processor",
+   "Controller",
+   "Supervisory authority",
+   "Data subject"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d6-11",
+  "domain": "System Compliance",
+  "task": "6.1.1",
+  "question": "Which report gives a customer independent assurance that a service organization's controls operated effectively over a period?",
+  "explanation": "A Type 2 report covers operating effectiveness across a period. Type 1 covers design at one date, and the other two are the organization's own documents.",
+  "options": [
+   "System security plan",
+   "ISO/IEC 27001 Statement of Applicability",
+   "SOC 2 Type 1 report",
+   "SOC 2 Type 2 report"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-60",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "A requirement for uninterruptible power could be met by the system, the data center or the cloud provider. What is the BEST basis for allocating it?",
+  "explanation": "Requirements are allocated to the elements best able to satisfy them. The provider must accept the responsibility.",
+  "options": [
+   "Where it costs the system owner the least, with no agreement",
+   "In all three places, to make sure that it's not overlooked",
+   "Where it is met most effectively, with the provider's agreement",
+   "Wherever the assessor prefers to test it, with AO agreement"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d5-68",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.5.3",
+  "question": "Which is the assessor's LAST responsibility in producing the report?",
+  "explanation": "The assessor delivers findings and recommendations. Owners prepare the POA&M, and the AO decides.",
+  "options": [
+   "Assign the owners of the POA&M items in the report",
+   "Verify that the system owner has fixed every item",
+   "Recommend that the AO should grant the authorization",
+   "Deliver the final report to the agreed recipients"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d1-27",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.3",
+  "question": "A commercial product will be acquired rather than developed. When should security requirements be given to prospective vendors?",
+  "explanation": "Requirements must be in the solicitation and contract to be enforceable. Later discovery creates cost and weak leverage.",
+  "options": [
+   "During the first ongoing assessment",
+   "In the solicitation, before selection",
+   "During acceptance testing, after award",
+   "In the contract closeout, after delivery"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d6-54",
+  "domain": "System Compliance",
+  "task": "6.3.2",
+  "question": "Who receives the decision to deny authorization?",
+  "explanation": "Officials need to know the decision and basis to plan correction.",
+  "options": [
+   "The vendor, so that the product can be replaced",
+   "The assessor only, so that testing can be repeated",
+   "The system owner and relevant officials, with reasons",
+   "The public, through the agency's website"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d6-48",
+  "domain": "System Compliance",
+  "task": "6.3.1",
+  "question": "What distinguishes reauthorization from ongoing authorization?",
+  "explanation": "Reauthorization is a single decision, often event-driven, after initial authorization. Ongoing authorization happens at agreed frequencies.",
+  "options": [
+   "Reauthorization is by the assessor; ongoing is by the owner",
+   "Reauthorization is for common controls; ongoing is for systems",
+   "Reauthorization is a point-in-time decision; ongoing is recurring",
+   "Reauthorization is before operation; ongoing is after disposal"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d7-02",
+  "domain": "Compliance Maintenance",
+  "task": "7.2.2",
+  "question": "Which step begins the ISCM process in SP 800-137?",
+  "explanation": "The steps are define, establish, implement, analyze and report, respond, and review and update.",
+  "options": [
+   "Implement the program",
+   "Define an ISCM strategy",
+   "Respond to the findings",
+   "Analyze collected data"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-16",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "A list of one million unremarkable badge records reveals movements of undercover staff when analyzed together. Which factor should be applied to the provisional impact?",
+  "explanation": "Compiling data can reveal more than individual items. Aggregation is a factor when adjusting impact.",
+  "options": [
+   "Availability of backups",
+   "Aggregation",
+   "System age",
+   "Control inheritance"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-28",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "An overlay for a health community changes a parameter from 90 to 30 days, while the agency baseline requires 15. The overlay allows stricter values. Which applies?",
+  "explanation": "The overlay permits stricter values, so the agency's tougher requirement satisfies both.",
+  "options": [
+   "30 days",
+   "90 days",
+   "15 days",
+   "The average, 22 days"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-05",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A cloud provider's SOC 2 report lists a control as relying on the customer to review user accounts. The customer claims full inheritance. What is the customer's error?",
+  "explanation": "CUECs are the customer's responsibility. Without account review, the control is incomplete.",
+  "options": [
+   "It overlooked a complementary user entity control",
+   "It relied on a report that covers design and not operation",
+   "It used an attestation in place of a FedRAMP authorization",
+   "It failed to designate the control as compensating"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d4-63",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.3.1",
+  "question": "A fix will take 18 months. Which POA&M entry is BEST?",
+  "explanation": "Long remediation requires interim risk reduction and checkpoints.",
+  "options": [
+   "Interim measures, quarterly milestones and funding needs",
+   "An entry to be added when the fix is nearly complete",
+   "A single completion date set at the end of 18 months",
+   "A statement that the weakness is accepted for 18 months"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d5-29",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.2.1",
+  "question": "A scan finds no critical flaws, but it ran without credentials. What is the BEST conclusion?",
+  "explanation": "Unauthenticated scans miss local software flaws. They offer some value but not a patch conclusion.",
+  "options": [
+   "Results are limited, and an authenticated scan is needed",
+   "Results are invalid and must be discarded altogether",
+   "Results are equal to a black-box penetration test",
+   "Results show that the system is adequately patched"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d1-76",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.3.2",
+  "question": "Under GDPR, how quickly must a controller generally notify the supervisory authority of a reportable personal data breach?",
+  "explanation": "Article 33 calls for notice without undue delay and, where feasible, within 72 hours of awareness.",
+  "options": [
+   "Within 24 hours of the attack starting",
+   "Within 72 hours of becoming aware",
+   "Within 60 days of notifying the customers",
+   "Within 30 days of closing the incident"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d5-25",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.2.1",
+  "question": "An administrator states that backups are tested monthly. Which combination gives the BEST assurance?",
+  "explanation": "Records plus actual execution give direct evidence. The others confirm only intentions.",
+  "options": [
+   "Interview the owner and examine the backup schedule",
+   "Examine test records and observe or perform a restore",
+   "Interview a second administrator and read the policy",
+   "Examine the backup policy and the tool's license"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d4-16",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.1.2",
+  "question": "A firewall rule blocks traffic and logs the attempt. An analyst reviews the log daily. How are these three functions BEST classified?",
+  "explanation": "Blocking prevents, logging supports detection, and human review is an administrative detective control.",
+  "options": [
+   "Deterrent technical, detective technical, detective technical",
+   "Preventive technical, corrective technical, preventive administrative",
+   "Preventive technical, detective technical, detective administrative",
+   "Detective technical, preventive technical, corrective administrative"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d6-39",
+  "domain": "System Compliance",
+  "task": "6.2.3",
+  "question": "In a federal agency, the authorizing official and the senior agency official for privacy cannot agree on protection for a system with PII. Under OMB Circular A-130, who makes the final determination on issuing the authorization?",
+  "explanation": "A-130 says that where the two cannot reach a final resolution, the head of the agency reviews the risks and requirements and makes the final determination.",
+  "options": [
+   "The senior agency official for privacy",
+   "The authorizing official",
+   "The head of the agency",
+   "The Office of Management and Budget"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d5-33",
+  "domain": "Assessment/Audit of Security and Privacy Controls",
+  "task": "5.2.1",
+  "question": "An interviewee's answers are fluent and quote policy word for word. What should the assessor do?",
+  "explanation": "Reciting policy isn't proof of practice. Corroborate before concluding.",
+  "options": [
+   "Ask for demonstration and records of actual practice",
+   "Interview the person's manager to confirm the policy",
+   "Conclude that the interviewee was coached and fail it",
+   "Record the control as satisfied on the testimony"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d1-46",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.6",
+  "question": "Who has primary responsibility for determining the authorization boundary in the RMF?",
+  "explanation": "SP 800-37 Task P-11 assigns the primary responsibility to the authorizing official. The system owner supports.",
+  "options": [
+   "Authorizing official",
+   "Control assessor",
+   "System owner",
+   "Enterprise architect"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d1-12",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.2",
+  "question": "An organization wants an independently certifiable information security management system. Which standard should it adopt?",
+  "explanation": "ISO/IEC 27001 contains the certifiable ISMS requirements. The others provide control guidance, security risk guidance and general risk guidance.",
+  "options": [
+   "ISO/IEC 27002",
+   "ISO/IEC 27001",
+   "ISO/IEC 27005",
+   "ISO 31000"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d4-52",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.2.2",
+  "question": "Who should approve a compensating control used in place of a baseline control?",
+  "explanation": "The alternative is recorded in the plan and its risk accepted through AO approval.",
+  "options": [
+   "The assessor, through the assessment report",
+   "The authorizing official, through the plan",
+   "The vendor, through a support agreement",
+   "The system administrator, through a ticket"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d7-33",
+  "domain": "Compliance Maintenance",
+  "task": "7.2.3",
+  "question": "After an incident is closed, similar ones keep occurring. Which activity was MOST likely skipped?",
+  "explanation": "Without lessons learned that are followed up, the causes remain.",
+  "options": [
+   "Restoration of the services to normal",
+   "Initial classification of the incident severity",
+   "Root cause analysis and tracked improvements",
+   "Notification of the users who were affected"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d1-08",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.1",
+  "question": "The security team wants a measure showing that the patching process is meeting its target, while the board wants a warning that exposure is rising. What should each receive?",
+  "explanation": "A key performance indicator measures achievement against a target. A key risk indicator signals changing exposure.",
+  "options": [
+   "Team a KRI, board a KPI",
+   "Both a KRI",
+   "Both a KPI",
+   "Team a KPI, board a KRI"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d7-07",
+  "domain": "Compliance Maintenance",
+  "task": "7.1.1",
+  "question": "Which change would MOST likely be handled through normal change control, with no reauthorization?",
+  "explanation": "Routine patches rarely alter the risk posture. The others change data, jurisdiction or connections.",
+  "options": [
+   "Connecting to a foreign partner's network",
+   "Moving the database to another country",
+   "Applying a tested monthly patch",
+   "Adding processing of health records"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-06",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "A discovery scan finds 412 hosts, but the SSP inventory lists 390. What should be done FIRST?",
+  "explanation": "Investigate before acting. They might be legitimate omissions, out-of-boundary devices or rogue hosts, each handled differently.",
+  "options": [
+   "Add the 22 hosts to the SSP so that the totals agree",
+   "Ask the AO to accept the risk of the 22 unknown hosts",
+   "Determine what the 22 hosts are and whether they belong",
+   "Remove the 22 hosts from the network immediately"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d1-66",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.2.1",
+  "question": "Three frameworks require access reviews: annually, semiannually and quarterly. Which approach in a unified control set is BEST?",
+  "explanation": "Meeting the strictest requirement satisfies the rest with one evidence set. A midpoint would violate one of them.",
+  "options": [
+   "One semiannual control as a midpoint",
+   "Three controls, each at its own frequency",
+   "One quarterly control mapped to all three",
+   "One annual control with two exceptions"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d6-41",
+  "domain": "System Compliance",
+  "task": "6.2.4",
+  "question": "Where should residual risk accepted at authorization be recorded so it's reviewed in future?",
+  "explanation": "The decision record and the register keep accepted risk visible and reviewable.",
+  "options": [
+   "Configuration baseline and change log",
+   "Assessment plan and the scanner's database",
+   "Rules of behavior and training records",
+   "Authorization decision record and risk register"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d4-60",
+  "domain": "Implementation of Security and Privacy Controls",
+  "task": "4.3.1",
+  "question": "A POA&M item is marked 90% complete for six months, and no milestone has been missed because only the final date is listed. What is the BEST improvement?",
+  "explanation": "Interim milestones expose stalled work early. A percentage without measurable results can't be verified.",
+  "options": [
+   "Have the assessor estimate the percentage done",
+   "Add interim milestones with measurable results",
+   "Move the final completion date closer to today",
+   "Close the item, as little work is remaining"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d6-67",
+  "domain": "System Compliance",
+  "task": "6.1.1",
+  "question": "Which evidence is LEAST useful in deciding whether an authorization package is ready?",
+  "explanation": "Length has no bearing on quality. The other checks show currency, consistency and approval.",
+  "options": [
+   "Number of pages in the security plan",
+   "Consistency between report and POA&M",
+   "Dates of the latest control assessments",
+   "Signatures of the document owners"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-09",
+  "domain": "Scope of the System",
+  "task": "2.1.2",
+  "question": "A system began as a training tool but is now used to dispatch ambulances. The categorization was not changed. What is the MOST important consequence?",
+  "explanation": "Emergency dispatch raises the harm from outage or error, so the baseline may be too weak.",
+  "options": [
+   "The training records must be moved into another system",
+   "Confidentiality impact is probably overstated as a result",
+   "Availability and integrity impact are probably understated",
+   "The system should be registered a second time under a new name"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d1-14",
+  "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+  "task": "1.1.2",
+  "question": "What key distinction does COBIT make at the top of its model?",
+  "explanation": "COBIT separates governance (Evaluate, Direct and Monitor) from management (APO, BAI, DSS and MEA domains).",
+  "options": [
+   "Governance evaluates, directs and monitors; management plans, builds, runs and monitors",
+   "Governance applies to vendors; management applies to employees",
+   "Governance plans, builds, runs and monitors; management evaluates, directs and monitors",
+   "Governance covers security only; management covers privacy only"
+  ],
+  "correct": 0
+ }
+]

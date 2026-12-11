@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "cgrc-d3-28",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "An overlay for a health community changes a parameter from 90 to 30 days, while the agency baseline requires 15. The overlay allows stricter values. Which applies?",
+  "explanation": "The overlay permits stricter values, so the agency's tougher requirement satisfies both.",
+  "options": [
+   "30 days",
+   "90 days",
+   "15 days",
+   "The average, 22 days"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-23",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "A system temporarily caches passport images for two minutes and then deletes them. Should this information type be included?",
+  "explanation": "Categorization covers information processed, stored or transmitted. Duration may affect likelihood, not impact.",
+  "options": [
+   "Yes, since data that is processed counts even if not stored",
+   "Yes, but only if the cache is written to a physical disk",
+   "No, because two minutes is below the retention threshold",
+   "No, because the images are not retained by the system"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-07",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "In which order should these be completed for a new federal system?",
+  "explanation": "Impact sets the baseline, and common control designation is an early tailoring activity followed by the rest.",
+  "options": [
+   "Determine impact, tailor, choose baseline, designate inherited controls",
+   "Choose baseline, determine impact, tailor, designate inherited controls",
+   "Determine impact, choose baseline, designate inherited controls, tailor further",
+   "Designate inherited controls, choose baseline, tailor, determine impact"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-60",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "A requirement for uninterruptible power could be met by the system, the data center or the cloud provider. What is the BEST basis for allocating it?",
+  "explanation": "Requirements are allocated to the elements best able to satisfy them. The provider must accept the responsibility.",
+  "options": [
+   "Where it costs the system owner the least, with no agreement",
+   "In all three places, to make sure that it's not overlooked",
+   "Where it is met most effectively, with the provider's agreement",
+   "Wherever the assessor prefers to test it, with AO agreement"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-33",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "A DPIA shows high residual risk that the controller cannot mitigate. What does GDPR require NEXT?",
+  "explanation": "Article 36 requires prior consultation. The 72-hour rule relates to breaches.",
+  "options": [
+   "Notify the affected data subjects within 72 hours",
+   "Proceed, once the DPO has recorded the acceptance",
+   "Transfer the processing to a qualified processor",
+   "Consult the supervisory authority before processing"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-22",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "Which SP 800-60 category covers information that supports running the agency, such as payroll and IT management?",
+  "explanation": "SP 800-60 separates mission-based types from management and support types.",
+  "options": [
+   "Mission-based information",
+   "Public domain information",
+   "Management and support information",
+   "National security and defense data"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-23",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "An AO sees that 40 baseline controls were tailored out, each with \"not needed\" as rationale. What should the AO do?",
+  "explanation": "Rationale must allow risk to be understood. Reinstating everything may also be wrong where some are inapplicable.",
+  "options": [
+   "Reinstate all 40 controls without question",
+   "Approve it, because rationale was recorded",
+   "Approve it and assess the gaps in Monitor",
+   "Return the plan for risk-based justification"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-61",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "Which artifact is the BEST proof that a cloud provider accepted responsibility for patching?",
+  "explanation": "Only an agreed and binding document obligates the provider. The customer's plan is one-sided.",
+  "options": [
+   "Provider's public statement of good practices",
+   "Customer's own security plan naming the provider",
+   "Email from a sales engineer at the provider",
+   "Signed contract with a responsibility matrix"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-47",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "An AO approves the security plan. The owner concludes that the system may go live with test users. What is wrong?",
+  "explanation": "Approval in Select precedes implementation and assessment. Operation requires an authorization decision.",
+  "options": [
+   "Plan approval is only valid when the SAOP has signed it as well",
+   "Plan approval agrees the controls; it does not authorize operation",
+   "Plan approval permits live use only for systems of low impact",
+   "Plan approval must be granted by the assessor prior to any use"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-70",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "A requirement can be met only by changing how staff handle paper forms. To which element should it be allocated?",
+  "explanation": "Requirements can be allocated to human and procedural elements of the environment as well as technology.",
+  "options": [
+   "The authorization boundary's network devices",
+   "The system's access control software module",
+   "The common control provider's data center",
+   "People and procedures in the environment"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-58",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "A cloud customer and provider disagree on who patches the guest operating system. What should resolve this?",
+  "explanation": "A responsibility matrix or contract assigns each control to customer, provider or both.",
+  "options": [
+   "The provider's current service-level targets",
+   "The provider's latest SOC 2 Type 2 report",
+   "The customer's approved security plan",
+   "A documented shared responsibility matrix"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-15",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "What is the main difference between scoping and supplementing a baseline?",
+  "explanation": "Scoping eliminates unneeded controls, while supplementing adds controls where risk demands.",
+  "options": [
+   "Scoping assigns control owners; supplementing assigns the assessors",
+   "Scoping sets parameter values; supplementing selects the baseline",
+   "Scoping adds controls for threats; supplementing removes extra ones",
+   "Scoping removes inapplicable controls; supplementing adds needed ones"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-57",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "The vulnerability policy requires fixing critical flaws in 15 days. Data shows an average of 14 days. Which fact should worry the risk owner MOST?",
+  "explanation": "Averages conceal outliers. Long-exposed critical flaws represent real risk and noncompliance.",
+  "options": [
+   "The average rose from 12 days last year",
+   "Two tools measure the average differently",
+   "Twenty percent of flaws take over 60 days",
+   "The target was chosen without vendor input"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-64",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "A control has technical and procedural parts, but only the technical part was allocated. Which outcome is MOST likely at assessment?",
+  "explanation": "All parts of a control must be met. Procedural elements need owners too.",
+  "options": [
+   "Satisfied, because the technical part is automated",
+   "Other than satisfied, due to unmet procedural parts",
+   "Satisfied, provided that staff have been trained",
+   "Not applicable, because procedures aren't controls"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-17",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "Which person should confirm that the list of information types for a system is complete?",
+  "explanation": "Information owners know what data is processed and the rules that apply.",
+  "options": [
+   "The system owner's security officer",
+   "The authorizing official's delegate",
+   "The control assessor's team leader",
+   "The information owner or steward"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-19",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "An analyst finds no SP 800-60 type that matches a system's unique data. What should the analyst do?",
+  "explanation": "Organizations can define information types not in SP 800-60 and judge impact with the FIPS 199 definitions.",
+  "options": [
+   "Omit it from categorization and note it in the POA&M",
+   "Use the nearest type and accept its provisional impact",
+   "Define the type and assign impact using FIPS 199 criteria",
+   "Assign high for all three objectives to be conservative"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-12",
+  "domain": "Scope of the System",
+  "task": "2.1.2",
+  "question": "A general support system's only data is routing tables, but it carries traffic for a high-impact system. Which approach is BEST?",
+  "explanation": "Supporting systems should reflect the impact on the missions that depend on them, especially for availability and integrity.",
+  "options": [
+   "Categorize as low since the routing data itself is not sensitive",
+   "Categorize as high for confidentiality only, as traffic may leak",
+   "Leave it uncategorized, as it processes no mission information",
+   "Consider the high-impact system's dependence in its categorization"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-07",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "An SSP was copied from a similar system, and its scope section still names the other system's data center. Which conclusion should an assessor draw?",
+  "explanation": "Scope errors undermine confidence in all that follows. Each system must be described as it is.",
+  "options": [
+   "The plan is unreliable until it is corrected and verified",
+   "The plan is acceptable, because both systems are similar",
+   "The other system's authorization can be applied to this one",
+   "The error is editorial and should be noted as minor only"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-03",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A common control provider's authorization expires tomorrow. Twelve systems inherit its controls. What should an inheriting system owner do FIRST?",
+  "explanation": "The owner assesses impact and informs the AO, who decides. Immediate shutdown or rebuilding may be disproportionate.",
+  "options": [
+   "Implement its own version of every inherited control",
+   "Determine the effect on the system's risk and tell the AO",
+   "Request the provider's assessor to extend the approval",
+   "Stop the system until the provider has been reauthorized"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-37",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "A report combines public statistics with one CUI paragraph. How should it be handled?",
+  "explanation": "Documents containing CUI must be marked and protected, though the CUI can be removed to permit release.",
+  "options": [
+   "Mark and protect the whole as CUI, or remove the paragraph",
+   "Mark it as public with a note that one part is sensitive",
+   "Protect the paragraph and publish the whole of the report",
+   "Leave it unmarked, as the majority of the report is public"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-08",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "Which change requires the system description to be updated but normally does NOT by itself require recategorization?",
+  "explanation": "Location changes the description and environment. New information, missions and aggregation can all change impact.",
+  "options": [
+   "Aggregating data from twelve regional systems into one",
+   "Taking on an additional mission of emergency response",
+   "Moving the servers to another building in the same city",
+   "Adding a module that processes tax return information"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-31",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "MFA for all users costs $400,000, and it lowers annual expected loss from $500,000 to $350,000. MFA for privileged users costs $60,000 and lowers it to $380,000. On annual cost-benefit alone, which is better?",
+  "explanation": "Privileged: 120,000 - 60,000 = +60,000. All users: 150,000 - 400,000 = -250,000.",
+  "options": [
+   "MFA for privileged users only",
+   "Neither, as both cost more than they save",
+   "MFA for all users",
+   "Both are equal in net value"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-33",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "A classified overlay and a privacy overlay both apply to a system. What should be done where they conflict?",
+  "explanation": "Conflicts are settled by accountable officials with documented reasons.",
+  "options": [
+   "Resolve with the AO and overlay owners and record it",
+   "Apply neither of them, and use the baseline as it is",
+   "Apply only the overlay that was published more recently",
+   "Apply only the privacy overlay, as law demands it"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-63",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "How does enterprise architecture MOST help control allocation?",
+  "explanation": "Architecture reveals shared services and placement, supporting efficient allocation (Tasks P-16, P-17).",
+  "options": [
+   "It shows where shared services can provide controls",
+   "It determines which controls assessors will test",
+   "It replaces the need for an authorization boundary",
+   "It sets the impact level for each of the systems"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-38",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "Information type X is (C low, I moderate, A low). Type Y is (C moderate, I low, A low). What is the system's category before other factors?",
+  "explanation": "Take the highest value for each objective across all types: C moderate, I moderate, A low.",
+  "options": [
+   "C moderate, I low, A moderate",
+   "C moderate, I moderate, A low",
+   "C high, I moderate, A low",
+   "C low, I low, A low"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-14",
+  "domain": "Scope of the System",
+  "task": "2.1.2",
+  "question": "What is the BEST reason to identify stakeholders before defining system requirements?",
+  "explanation": "Stakeholder needs drive assets, requirements and priorities (Tasks P-9, P-10 and P-15).",
+  "options": [
+   "They perform the independent assessment of the controls",
+   "They are responsible for writing the security plan's text",
+   "Protection needs come from what they value and stand to lose",
+   "They must sign the authorization decision before operation"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-41",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "An organization will send EU personal data to a processor in a country with no adequacy decision. Which safeguard is MOST suitable?",
+  "explanation": "SCCs are an Article 46 safeguard, supplemented as needed by a transfer impact assessment. Employee consent is weak because of unequal power.",
+  "options": [
+   "Consent collected from employees at time of hiring",
+   "A SORN published to give notice of the transfer",
+   "A data processing agreement on security measures only",
+   "Standard contractual clauses with a transfer assessment"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-43",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "Which factor MOST determines the retention requirement for a data set?",
+  "explanation": "Retention derives from obligations and need. Impact level concerns protection strength.",
+  "options": [
+   "Legal, regulatory and business obligations",
+   "Storage capacity and the cost of backups",
+   "The age of the application that created it",
+   "The impact level of the host system"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-09",
+  "domain": "Scope of the System",
+  "task": "2.1.2",
+  "question": "A system began as a training tool but is now used to dispatch ambulances. The categorization was not changed. What is the MOST important consequence?",
+  "explanation": "Emergency dispatch raises the harm from outage or error, so the baseline may be too weak.",
+  "options": [
+   "The training records must be moved into another system",
+   "Confidentiality impact is probably overstated as a result",
+   "Availability and integrity impact are probably understated",
+   "The system should be registered a second time under a new name"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-31",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "Under ISO/IEC 27001, what defines which locations, assets and processes the ISMS covers?",
+  "explanation": "Clause 4.3 requires the organization to determine and document ISMS boundaries and applicability.",
+  "options": [
+   "The internal audit checklist",
+   "The ISMS scope statement",
+   "The corrective action log",
+   "The certificate expiry date"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-25",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "A control cannot be met on legacy equipment. The team proposes an alternative offering about half the protection. What should happen?",
+  "explanation": "A compensating control should give equivalent or comparable protection. Any shortfall is risk for the AO.",
+  "options": [
+   "Accept it as compensating, as it addresses the same threat",
+   "Strengthen it, or have the AO accept the added risk",
+   "Remove the control, as the equipment cannot support it",
+   "Record the control as implemented with lower strength"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-10",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "Which control baseline element is NOT assigned to any impact level because it is deployed organization-wide?",
+  "explanation": "SP 800-53B describes PM controls as implemented at organization level and not associated with security baselines.",
+  "options": [
+   "Planning (PL) controls",
+   "Program Management (PM) controls",
+   "Contingency Planning (CP) controls",
+   "Personnel Security (PS) controls"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-29",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "How does an overlay differ from a system's own tailoring?",
+  "explanation": "Overlays are fully specified sets that many systems can use. They can add, remove or adjust controls.",
+  "options": [
+   "It may add controls but may never remove any of them",
+   "It is chosen by the assessor rather than by the owner",
+   "It is reusable for a community, technology or environment",
+   "It replaces the need for determining an impact level"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-32",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "A control's enhancement would improve security but blocks emergency clinical access. What should the team do?",
+  "explanation": "Selection balances risk with mission. Comparable alternatives, such as logged break-glass access, meet both needs.",
+  "options": [
+   "Drop it, and leave the risk out of the record",
+   "Let clinicians share one emergency password",
+   "Choose another safeguard giving similar protection",
+   "Implement it, as security outranks operations"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-53",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "When should the system-level continuous monitoring strategy be ready for AO review?",
+  "explanation": "Task S-5 develops the strategy in Select, and it goes with the plans to the AO.",
+  "options": [
+   "With the assessment report, in Assess",
+   "With the first status report, in Monitor",
+   "With the POA&M, in Authorize",
+   "With the security plan, in Select"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-41",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "The system owner and information owner disagree on an impact value. Who makes the final decision on categorization?",
+  "explanation": "Task C-3 gives approval to the AO or designated representative.",
+  "options": [
+   "Authorizing official",
+   "Control assessor",
+   "Information owner",
+   "System owner"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-24",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "In tailoring, which consideration justifies downgrading only a control supporting a lower-impact objective in a high-water-mark system?",
+  "explanation": "Where a control only supports an objective that is lower than the overall level, objective-related scoping can allow downgrading with conditions.",
+  "options": [
+   "Technology-related scoping",
+   "Security objective-related scoping",
+   "Operational environment scoping",
+   "Policy-related scoping"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-20",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "Which sequence follows SP 800-60?",
+  "explanation": "Types come first, then provisional impacts, then review and adjustment, then the system category.",
+  "options": [
+   "Select provisional impact, assign system category, identify types, adjust",
+   "Identify types, select provisional impact, adjust, assign system category",
+   "Identify types, assign system category, select provisional impact, adjust",
+   "Assign system category, identify types, adjust, select provisional impact"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-01",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "In which document is the system's name, scope, boundary and operating environment primarily described?",
+  "explanation": "The plan describes the system and its controls. The assessment report records findings.",
+  "options": [
+   "System security plan",
+   "Authorization decision document",
+   "Configuration management plan",
+   "Security assessment report"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-67",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "Two business units want different markings for one jointly produced report. Who should resolve the marking?",
+  "explanation": "Information owners have the authority over handling rules. Where policy fixes the marking, it prevails.",
+  "options": [
+   "The records officer, applying file plan codes",
+   "The information owners, applying law and policy",
+   "The assessor, applying SP 800-53A procedures",
+   "The system owner, applying the system's baseline"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-05",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "Two agencies connect systems under different authorizing officials. Which document is MOST suitable to set technical security requirements for the connection, and which for responsibilities and terms?",
+  "explanation": "An interconnection security agreement covers technical and security requirements. A memorandum of understanding covers purpose and responsibilities.",
+  "options": [
+   "ISA for technical requirements; MOU for responsibilities",
+   "SLA for technical requirements; SSP for responsibilities",
+   "MOU for technical requirements; ISA for responsibilities",
+   "SSP for technical requirements; BIA for responsibilities"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-26",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "A control costing $90,000 a year would reduce expected loss by $40,000 a year. No law or policy requires it. What is the BEST action?",
+  "explanation": "Spending should be proportionate to the risk reduced. Where nothing mandates the control, cheaper alternatives are considered and the risk stays recorded.",
+  "options": [
+   "Implement it for half of the assets to halve cost",
+   "Implement it, since security outweighs its cost",
+   "Look for a cheaper control giving similar reduction",
+   "Reject it, and leave the risk out of the register"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-09",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A low-impact system processes substantial PII. Which baselines are the starting point?",
+  "explanation": "The privacy baseline applies regardless of impact, alongside the security baseline for the level.",
+  "options": [
+   "Low security baseline plus privacy baseline",
+   "Moderate security baseline plus privacy baseline",
+   "Low security baseline alone, because impact is low",
+   "Privacy baseline alone, because PII takes priority"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-26",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "An information type has SC = {(confidentiality, NOT APPLICABLE), (integrity, MODERATE), (availability, LOW)}. What is the system's confidentiality impact if this is its only information type?",
+  "explanation": "At the system level, not applicable is not allowed. A minimum of low reflects the need to protect system-level information.",
+  "options": [
+   "Moderate",
+   "Low",
+   "Undefined",
+   "Not applicable"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-44",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "What should a continuous monitoring strategy define?",
+  "explanation": "The strategy covers frequency, methods, metrics, reporting and how changes are handled.",
+  "options": [
+   "Which controls are monitored, how often and how results are reported",
+   "Which controls were tailored out, and the rationale for each of them",
+   "Which officials accepted the residual risk and when it expires",
+   "Which findings the assessor reported and how severe each of them is"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-38",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "An employee receives an unmarked document that clearly appears to contain CUI. What should the employee do?",
+  "explanation": "Absence of marking doesn't remove the requirement to safeguard. CUI is not classified.",
+  "options": [
+   "Destroy it, as it was improperly marked",
+   "Treat it as public, since it has no marking",
+   "Safeguard it and notify the disseminator",
+   "Mark it as classified until it is reviewed"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-36",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "Which condition triggers a PIA under Section 208 of the E-Government Act?",
+  "explanation": "Section 208 covers IT that collects, maintains or disseminates identifiable information about the public. National security systems are excluded.",
+  "options": [
+   "Keeping a paper file on employees that is sorted by surname",
+   "Developing IT that collects identifiable information from the public",
+   "Processing national security information on a classified network",
+   "Publishing aggregate statistics with no identifiable information"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-44",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "All objectives are low, but the organization selects the moderate baseline because of a targeted threat. Which statement is correct?",
+  "explanation": "Impact and selection are distinct. Organizations may strengthen controls in response to risk without misstating impact.",
+  "options": [
+   "It is allowed, while the categorization stays low",
+   "It is allowed only if the categorization is raised",
+   "It is prohibited unless an overlay requires it",
+   "It is prohibited, since the baseline must match impact"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-13",
+  "domain": "Scope of the System",
+  "task": "2.1.2",
+  "question": "A stakeholder asks that a reporting function be added late in scoping. Which question should be answered FIRST?",
+  "explanation": "New information or users can change requirements, impact and privacy duties. The others are project concerns.",
+  "options": [
+   "Will the assessor need to have another team member?",
+   "Will it bring in new information types or users?",
+   "Will the developers be able to finish on time?",
+   "Will the current hardware support the function?"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-25",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "Which standard defines low, moderate and high potential impact for confidentiality, integrity and availability?",
+  "explanation": "FIPS 199 sets categorization. FIPS 200 sets minimum requirements, FIPS 140 covers crypto modules and FIPS 201 covers PIV.",
+  "options": [
+   "FIPS 201",
+   "FIPS 200",
+   "FIPS 140",
+   "FIPS 199"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-34",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "Why might an organization select an enhancement from the high baseline for a moderate system?",
+  "explanation": "Supplementation may draw on any controls or enhancements. It doesn't change the category.",
+  "options": [
+   "It raises the system's categorization to high",
+   "Risk assessment shows need for greater strength",
+   "High-baseline enhancements need no assessment",
+   "Moderate systems must have a third of them"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-29",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "For a public weather-warning site, confidentiality is not applicable. An analyst rates integrity and availability low because the data is public. What is the analyst's error?",
+  "explanation": "Public data may still cause harm if false or unavailable. The other actions are valid under FIPS 199.",
+  "options": [
+   "Rating the impact before knowing the likelihood of an attack",
+   "Treating public access as if it lowered integrity and availability",
+   "Rating each objective separately instead of using one value",
+   "Assigning not applicable to confidentiality of the information type"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-30",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "An analyst lowers a system's integrity impact because strong file integrity monitoring is in place. Why is this wrong?",
+  "explanation": "Potential impact is independent of existing controls. They affect likelihood and residual risk.",
+  "options": [
+   "Impact assumes a loss occurs, regardless of controls",
+   "Controls may reduce impact only for high systems",
+   "Monitoring affects confidentiality more than integrity",
+   "Only the assessor may change the impact for controls"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-14",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "What is tailoring?",
+  "explanation": "Tailoring includes scoping, compensating controls, parameter values and supplementation.",
+  "options": [
+   "Choosing a baseline from the system's impact level",
+   "Assigning controls to the system's various elements",
+   "Testing whether controls meet the system's needs",
+   "Modifying a baseline to fit the system's risk and environment"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-66",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "A system needs stronger protection than a baseline control offers, and the catalog lists a suitable enhancement. Which is the BEST reason to choose it over a custom control?",
+  "explanation": "Catalog items come with SP 800-53A procedures and common understanding. The selection must still be documented.",
+  "options": [
+   "It removes the need to record a tailoring rationale",
+   "It is certain to cost less than any of the alternatives",
+   "It has defined assessment procedures and is understood",
+   "It will be inherited automatically by other systems"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-65",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A provider changes a common control without telling inheriting owners, and one system's assessment then fails. Which process was MOST likely missing?",
+  "explanation": "Providers must communicate changes, because inheriting systems' risk depends on them.",
+  "options": [
+   "Registering the common control in the inventory",
+   "Assigning an assessor to each inheriting system",
+   "Tailoring the common control for each system",
+   "Notifying inheriting owners of control changes"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-36",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "Which handling rule is most important for backup tapes containing PII sent to offsite storage?",
+  "explanation": "Encryption protects content if tapes are lost, and custody records provide accountability.",
+  "options": [
+   "Hash them and label them with the owner",
+   "Compress them and use locked containers",
+   "Duplicate them and store both off site",
+   "Encrypt them and keep custody records"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-15",
+  "domain": "Scope of the System",
+  "task": "2.1.2",
+  "question": "A system supports two business processes, one critical and one routine. How should its purpose be documented?",
+  "explanation": "The complete purpose is documented and the more critical use drives protection unless the system is split.",
+  "options": [
+   "Describe the routine one only, to keep the impact low",
+   "Describe both, and base protection on an average of them",
+   "Describe both, and base protection on the more critical",
+   "Describe the critical one only, to simplify the document"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-50",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "The control list in the plan is complete, but the environment of operation is missing. What is the MOST direct consequence?",
+  "explanation": "Environment provides the context, such as physical and threat conditions, for judging control adequacy.",
+  "options": [
+   "Reviewers can't judge if the controls suit the threats",
+   "The controls can't be mapped to the SP 800-53 families",
+   "The plan can't be combined with the privacy plan",
+   "The system can't be registered in the inventory"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-59",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "Development and operations each believe that the other handles log review. Which RMF activity, performed properly, would have prevented this?",
+  "explanation": "Allocation (Task S-3) assigns controls to elements and responsible parties.",
+  "options": [
+   "Security categorization",
+   "System registration",
+   "Control allocation",
+   "Authorization reporting"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-11",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A team believes that inheriting a control removes it from the system's security plan. What is correct?",
+  "explanation": "Plans indicate which controls are inherited, so responsibility is clear. The provider's plan holds the details.",
+  "options": [
+   "The plan omits it, and the provider's plan replaces it",
+   "The plan lists it as not applicable with a rationale",
+   "The plan still identifies the control and its provider",
+   "The plan lists it only if the assessor requests it"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-13",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A baseline control is provided by a vendor product outside the boundary whose effectiveness cannot be verified. What is the MOST appropriate treatment?",
+  "explanation": "Reliance on external providers depends on the level of trust that evidence supports. Without it, use compensating measures or accept the risk formally.",
+  "options": [
+   "Treat it as inherited, since a vendor has contract liability",
+   "Treat it as satisfied, and note the vendor's product name",
+   "Treat it as not applicable, because it is outside the boundary",
+   "Treat the control as unverified and manage the resulting risk"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-20",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "A risk assessment shows an advanced threat targeting the system, and the moderate baseline does not address it. What should occur?",
+  "explanation": "Supplementation deals with threats beyond baseline assumptions. Categorization depends on impact, not threat.",
+  "options": [
+   "Recategorize the system as high to get more controls",
+   "Accept the baseline, as it is suited to the impact level",
+   "Supplement the baseline with controls for that threat",
+   "Wait for the assessment to show the controls have failed"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-71",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "After tailoring, what is the BEST test of whether the resulting control set is adequate?",
+  "explanation": "Tailoring aims at acceptable, risk-based protection. The count of controls proves nothing.",
+  "options": [
+   "The number of controls is close to that in the baseline",
+   "No control has been marked as inherited or as hybrid",
+   "All of the remaining controls are technically automated",
+   "Remaining risk is acceptable for mission and organization"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-42",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "Handling rules call for encryption \"where feasible,\" and a team stores PII unencrypted without explanation. What is the key deficiency?",
+  "explanation": "\"Where feasible\" requires a justified and documented decision with compensating measures.",
+  "options": [
+   "No penetration test to show that data is exposed",
+   "No approval from the encryption product's vendor",
+   "No documented determination that it was infeasible",
+   "No marking on the database's storage hardware"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-32",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "A controller plans large-scale automated profiling that decides loan eligibility. What must be done before processing begins?",
+  "explanation": "Article 35 expressly lists systematic, extensive automated evaluation with significant effects as requiring a DPIA.",
+  "options": [
+   "Notify all supervisory authorities in the EU",
+   "Appoint a processor established in the EU",
+   "Obtain certification under ISO/IEC 27701",
+   "Conduct a data protection impact assessment"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-27",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "A breach would cause significant financial loss and harm to individuals that does not involve loss of life or life-threatening injury. Which FIPS 199 level applies?",
+  "explanation": "FIPS 199 defines this as a serious adverse effect. Life-threatening injury or major financial loss would be high.",
+  "options": [
+   "Moderate",
+   "High",
+   "Low",
+   "Not applicable"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-40",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "A system with a moderate categorization is found to require 99.999% uptime for patient monitoring. What should the system owner do FIRST?",
+  "explanation": "The requirement suggests the original availability impact is too low. Correct the category, and then select controls.",
+  "options": [
+   "Ask the assessor to test the failover capability",
+   "Request acceptance of the availability risk from AO",
+   "Add redundancy controls and keep the categorization",
+   "Revisit the availability impact with the mission owner"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-16",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "A list of one million unremarkable badge records reveals movements of undercover staff when analyzed together. Which factor should be applied to the provisional impact?",
+  "explanation": "Compiling data can reveal more than individual items. Aggregation is a factor when adjusting impact.",
+  "options": [
+   "Availability of backups",
+   "Aggregation",
+   "System age",
+   "Control inheritance"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-22",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "Several systems repeatedly tailor the same controls in the same way. What should the organization consider?",
+  "explanation": "Repeated, common tailoring is well suited to a reusable tailored baseline (Task P-4) or overlay.",
+  "options": [
+   "Assigning the systems to one authorization boundary",
+   "Removing these controls from the catalog permanently",
+   "Requiring each system to get separate AO approval",
+   "Creating an organization-tailored baseline or overlay"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-02",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "Which publication contains the low, moderate and high security control baselines and the privacy baseline?",
+  "explanation": "SP 800-53B holds the baselines. 800-53A holds assessment procedures.",
+  "options": [
+   "NIST SP 800-39",
+   "NIST SP 800-60",
+   "NIST SP 800-53A",
+   "NIST SP 800-53B"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-40",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "Which requirement should be specified for PII used in a test environment, if it can't be avoided?",
+  "explanation": "The sensitivity doesn't change with the environment, so protection follows the data.",
+  "options": [
+   "Less protection, because tests are temporary",
+   "Same protection as production, with approval",
+   "Open access for all members of the test team",
+   "No logging, so that no more copies are made"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-21",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "A contractor's system holds both FCI and CUI in one file share. How should it be protected?",
+  "explanation": "When data cannot be separated, the stricter set applies. Segregation could narrow the scope.",
+  "options": [
+   "To CUI requirements, since the data is commingled",
+   "To FCI requirements, since FCI is more common",
+   "To whichever requirement was stated first in time",
+   "To an average of the two sets of requirements"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-37",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "A system has these impacts: confidentiality moderate, integrity low, availability high. What is its overall FIPS 200 impact level?",
+  "explanation": "The high water mark takes the highest of the three, so one high value makes the system high.",
+  "options": [
+   "Moderate-high",
+   "Low",
+   "Moderate",
+   "High"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-05",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A cloud provider's SOC 2 report lists a control as relying on the customer to review user accounts. The customer claims full inheritance. What is the customer's error?",
+  "explanation": "CUECs are the customer's responsibility. Without account review, the control is incomplete.",
+  "options": [
+   "It overlooked a complementary user entity control",
+   "It relied on a report that covers design and not operation",
+   "It used an attestation in place of a FedRAMP authorization",
+   "It failed to designate the control as compensating"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-03",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "What is the MOST appropriate time to register a new system?",
+  "explanation": "Registration is Task P-18, in the Prepare step. Waiting leaves the system invisible to governance.",
+  "options": [
+   "After the ATO has been signed",
+   "During system-level preparation",
+   "When assessment is complete",
+   "When users are first granted access"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-55",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "A system-level strategy monitors less often than the organization's minimum. What should occur?",
+  "explanation": "System strategies support and must be consistent with the organization's strategy, though they may be stricter.",
+  "options": [
+   "Change the organization's minimum to match the system",
+   "Align it to the minimum or obtain an approved exception",
+   "Keep it, as system owners know their system's risk best",
+   "Move the system to a separate authorization boundary"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-16",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "What must accompany every decision to tailor out a baseline control?",
+  "explanation": "Rationale lets the AO understand the risk of the omission.",
+  "options": [
+   "A POA&M entry with a target date",
+   "Written approval from the assessor",
+   "Documented, risk-based justification",
+   "A replacement compensating control"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-56",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "Which approach is MOST appropriate for a control that cannot be monitored automatically?",
+  "explanation": "Manual methods are acceptable. Excluding controls from the strategy leaves blind spots.",
+  "options": [
+   "Assess it only during reauthorization of the system",
+   "Remove it from the strategy until a tool is available",
+   "Schedule manual assessment at a risk-based frequency",
+   "Assume that it's effective until an incident occurs"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-39",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.3",
+  "question": "Data owner policy says \"confidential,\" but the storage system's label scheme has only \"public\" and \"restricted.\" What is the BEST action?",
+  "explanation": "Equal or better protection must be kept when labels differ.",
+  "options": [
+   "Leave the data unlabeled until the scheme changes",
+   "Ask system administrators to pick one for each file",
+   "Map it to the label that gives at least equal protection",
+   "Map it to the label with the lowest handling cost"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-11",
+  "domain": "Scope of the System",
+  "task": "2.1.2",
+  "question": "Which description BEST supports later categorization?",
+  "explanation": "Information types and functions determine impact. Architecture and user numbers are useful but secondary.",
+  "options": [
+   "Serves 4,000 users at 12 sites with an uptime of 99.5%",
+   "Stores applicants' tax data and issues benefit payments",
+   "Uses a three-tier architecture with a relational database",
+   "Replaces a legacy application that was retired last year"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-04",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A control was designated common, but an inheriting system finds that the provider covers only half of its required capability. How should the system's plan treat the control?",
+  "explanation": "When only part is inherited, the control is hybrid for that system. The plan describes the inherited and the system-specific parts.",
+  "options": [
+   "As hybrid, with the system covering the remainder",
+   "As common, since the provider has been authorized",
+   "As system-specific, with the inheritance withdrawn",
+   "As not applicable for the half that isn't covered"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-45",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "Which error would MOST likely result from averaging impact values instead of using the high water mark?",
+  "explanation": "Averaging dilutes the highest value. The high water mark may over-protect the lower objectives, but not under-protect.",
+  "options": [
+   "Over-protection of the least sensitive objective",
+   "Selection of controls from the wrong catalog",
+   "Under-protection of the most sensitive objective",
+   "Duplication of controls for inherited systems"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-35",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "Which practice addresses the weakness that a compensating control relies on one person's daily attention?",
+  "explanation": "Single-person dependence is fragile. Automation with monitoring gives more reliable protection.",
+  "options": [
+   "Automate it and monitor that it operates",
+   "Reassess the control every three years",
+   "Document the person's name in the plan",
+   "Reclassify it as a common control"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-04",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "A draft boundary diagram omits a vendor's remote maintenance link because it is used only twice a year. What should the system owner do?",
+  "explanation": "Rare connections still create attack paths. The vendor's documentation does not replace the owner's duty.",
+  "options": [
+   "Omit it, since the vendor's own plan will describe the link",
+   "Document it only if the vendor holds its own authorization",
+   "Omit it, since it is not active during the assessment period",
+   "Document it, since it is a connection whatever its frequency"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-69",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "A new automated tool covers 60% of the controls in the monitoring strategy. What should be done about the remaining 40%?",
+  "explanation": "All implemented controls are monitored. Automation is preferred but not always possible.",
+  "options": [
+   "Assess them manually at a defined frequency",
+   "Assess them when the tool supports them fully",
+   "Accept the risk that they are not monitored",
+   "Remove them from the system's control baseline"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-28",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "An outage significantly degrades the mission, but the primary functions still run with reduced effectiveness. Which availability impact is it?",
+  "explanation": "Significant degradation with significantly reduced effectiveness is moderate. If primary functions could not be performed, it would be high.",
+  "options": [
+   "Moderate",
+   "Low",
+   "High",
+   "Not applicable"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-06",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "A system owner wants to inherit physical protection from a building, but its provider documented and assessed the controls only to a low baseline. The system is high impact. What is the BEST action?",
+  "explanation": "The authorization of common controls indicates the impact level supported. Gaps are closed with system-specific or supplemental controls.",
+  "options": [
+   "Supplement the inherited controls to meet high-baseline needs",
+   "Inherit them unchanged, since they have been assessed",
+   "Lower the system's physical control requirements to match",
+   "Reject the inheritance and assess the building's controls again"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-54",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "Two controls fail equally often, but one protects the only path to high-impact data. What is the BEST monitoring decision?",
+  "explanation": "Frequency is risk-based, considering criticality as well as volatility.",
+  "options": [
+   "Monitor neither until both have been replaced",
+   "Monitor the control on the critical path more often",
+   "Monitor both at the same frequency for consistency",
+   "Monitor the control that costs less more often"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-10",
+  "domain": "Scope of the System",
+  "task": "2.1.2",
+  "question": "During scoping, the IT manager says the system is low priority while the mission owner says that missions stop without it. Whose input should carry MORE weight on mission impact?",
+  "explanation": "Mission or business owners have primary responsibility for mission focus (Task P-8) and understand consequences.",
+  "options": [
+   "The control assessor's",
+   "The system developer's",
+   "The mission owner's",
+   "The IT manager's"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-52",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.5",
+  "question": "Which vulnerability management rule best supports continued compliance?",
+  "explanation": "Risk-based time limits direct effort to the most dangerous weaknesses.",
+  "options": [
+   "Remediate findings in the order that they were discovered",
+   "Remediate within set times based on severity and exposure",
+   "Remediate all findings within one fixed time, for fairness",
+   "Remediate strictly in order of the CVSS base score alone"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-51",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "What is the MAIN value of a requirements traceability matrix at plan approval?",
+  "explanation": "At this stage, the matrix shows coverage. Testing occurs later.",
+  "options": [
+   "It shows that every control has been tested with success",
+   "It shows that every user has accepted rules of behavior",
+   "It shows that every vulnerability has an assigned owner",
+   "It shows that every requirement has an allocated control"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-62",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.6",
+  "question": "A network team refuses to operate a control allocated to it, saying it was never consulted. What should the system owner do FIRST?",
+  "explanation": "Allocation needs stakeholder agreement. Unresolved disagreement goes to a higher authority.",
+  "options": [
+   "Remove the control, because no team will operate it",
+   "Implement the control inside the application instead",
+   "Record the control as inherited, as already allocated",
+   "Negotiate and document agreement, escalating if needed"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-21",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "Which tailoring action is performed LAST, after the others are complete?",
+  "explanation": "SP 800-53B lists common control designation, scoping, compensating controls, parameter values, then supplementing and specification information.",
+  "options": [
+   "Supplementing with additional controls as needed",
+   "Identifying and designating common controls",
+   "Selecting compensating controls",
+   "Applying the scoping considerations"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-24",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "A privacy officer asks whether IP addresses collected by a website are personal data. Which answer is BEST?",
+  "explanation": "Linkability determines the status. Under GDPR, online identifiers may be personal data.",
+  "options": [
+   "They always are, under all national privacy legislation",
+   "They can be, depending on whether they link to a person",
+   "They never are, as they identify only network devices",
+   "They are only if the user's name is in the same record"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-42",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "For a system processing PII, who joins the authorizing official in approving the categorization?",
+  "explanation": "Task C-3 lists the SAOP for systems processing PII.",
+  "options": [
+   "Senior agency information security officer",
+   "Inspector general",
+   "Senior agency official for privacy",
+   "Chief information officer"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-49",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "A privacy plan and security plan describe one shared control differently. What is the BEST resolution?",
+  "explanation": "Shared controls need agreement between programs on selection, implementation and assessment.",
+  "options": [
+   "Use the security plan, as it was written first",
+   "Use the privacy plan, since PII laws override",
+   "Keep both, since they serve different officials",
+   "Coordinate one agreed description across both plans"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-18",
+  "domain": "Scope of the System",
+  "task": "2.2.1",
+  "question": "The information owner insists that system logs are not an information type and need not be considered. What is the BEST response?",
+  "explanation": "All information processed, stored or transmitted is considered. Log controls protect data but do not categorize it.",
+  "options": [
+   "Consider them only if they are kept more than one year",
+   "Agree, because only mission data determines categorization",
+   "Agree, as logs are covered by the AU control family",
+   "Consider them, as they may reveal sensitive or personal data"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-48",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "Which document should record the rationale for a tailored-out control?",
+  "explanation": "Tailoring decisions are recorded in the plan. A POA&M is for correcting weaknesses.",
+  "options": [
+   "Risk register only",
+   "Security plan",
+   "Assessment report",
+   "POA&M"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-08",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "Who identifies, documents and publishes organization-wide common controls?",
+  "explanation": "Task P-5 assigns this primarily to the SAISO and the SAOP.",
+  "options": [
+   "Senior agency information security officer and privacy official",
+   "System owners and their information system security officers",
+   "Authorizing officials and their designated representatives",
+   "Control assessors and the office of the inspector general"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d2-46",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "A reorganization moves a system's critical mission elsewhere. The owner wants the category lowered now. What must happen FIRST?",
+  "explanation": "Categorization can decrease, but it requires analysis and AO approval before controls are reduced.",
+  "options": [
+   "Reassess impact and get the new category approved",
+   "Wait until the authorization period has finished",
+   "Remove the controls that will no longer be needed",
+   "Update the POA&M to close the related findings"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-19",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "A control states that accounts are disabled after \"[organization-defined time period]\" of inactivity. Agency policy says 35 days. The system owner prefers 60. Which value is used?",
+  "explanation": "Organization policy sets the parameter, and system-level deviation needs approval.",
+  "options": [
+   "Either, since NIST left the value open",
+   "47 days, as a reasonable compromise",
+   "60 days, since owners tailor their systems",
+   "35 days, unless a deviation is approved"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-47",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "Which method lets an organization divide its moderate systems into finer priority groups?",
+  "explanation": "Optional Task P-6 further prioritizes systems with the same impact level, for example low-moderate or high-moderate.",
+  "options": [
+   "Quantitative loss expectancy",
+   "Privacy threshold analysis",
+   "Control inheritance mapping",
+   "Impact-level prioritization"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-48",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "Two moderate systems have the same category, but one supports a mission leaders have ranked as critical. Which statement about using RMF Task P-6 here is correct?",
+  "explanation": "Impact-level prioritization is optional. It orders systems that share an impact level, and the FIPS 199 category stays the same.",
+  "options": [
+   "It lowers the other one's category so that resources can be moved",
+   "It raises the critical one's category to high for control selection",
+   "It is mandatory, and must be completed before system registration",
+   "It can rank the critical one higher without changing its category"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d3-01",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "An access control policy is written centrally, but each system implements its own access procedures. How should this control be designated?",
+  "explanation": "A hybrid control is part common and part system-specific.",
+  "options": [
+   "System-specific",
+   "Hybrid",
+   "Compensating",
+   "Common"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-46",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "Which RMF Select output is the AO asked to approve before implementation begins?",
+  "explanation": "Task S-6 is plan review and approval. The assessment plan is approved later in Assess.",
+  "options": [
+   "Assessment plan",
+   "Security and privacy plans",
+   "POA&M",
+   "Authorization package"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-06",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "A discovery scan finds 412 hosts, but the SSP inventory lists 390. What should be done FIRST?",
+  "explanation": "Investigate before acting. They might be legitimate omissions, out-of-boundary devices or rogue hosts, each handled differently.",
+  "options": [
+   "Add the 22 hosts to the SSP so that the totals agree",
+   "Ask the AO to accept the risk of the 22 unknown hosts",
+   "Determine what the 22 hosts are and whether they belong",
+   "Remove the 22 hosts from the network immediately"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-17",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "A system has no public interface, so the team removes AC-22, publicly accessible content. The team documents the reason. What kind of tailoring is this?",
+  "explanation": "The control is eliminated because it does not apply to the system's technology or use.",
+  "options": [
+   "Scoping",
+   "Parameterizing",
+   "Supplementing",
+   "Compensating"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-30",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "A risk assessment shows insiders could alter logs to hide fraud. Which enhancement choice is BEST?",
+  "explanation": "Separate storage limits an insider's ability to alter records. Frequent review cannot detect what was already erased.",
+  "options": [
+   "Compress audit records to keep more of them",
+   "Review audit records on a monthly basis",
+   "Store audit records on a separate system",
+   "Increase the audit record storage space"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-72",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "Which statement about baselines is MOST accurate?",
+  "explanation": "SP 800-53B baselines rest on assumptions and are tailored, up or down, for actual conditions.",
+  "options": [
+   "They are starting points that assume typical threats and conditions",
+   "They are ceilings that prevent spending beyond the impact level",
+   "They are minimum sets from which no control may be removed",
+   "They are complete protection sets that need no supplementation"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-27",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.2",
+  "question": "A team selects AC-2(1), automated account management, but not AC-2. What is wrong?",
+  "explanation": "Enhancements add to the base control and are not used alone.",
+  "options": [
+   "The enhancement must be approved by NIST prior to its use",
+   "An enhancement cannot be selected without its base control",
+   "Enhancements are reserved for systems of high impact only",
+   "The enhancement requires the AC-2(2) control to come first"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-43",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "To avoid the cost of a high baseline, an owner proposes splitting a system so that one subsystem holds all high-impact data. Under which condition is this acceptable?",
+  "explanation": "Separation may be legitimate if boundary protection truly isolates the high-impact data. Paper separation is not enough.",
+  "options": [
+   "The low-side subsystem is assessed by an independent team",
+   "The subsystems are truly separated, with controlled interfaces",
+   "The owner documents that the split lowers operating cost",
+   "The two subsystems have different owners on the inventory"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-02",
+  "domain": "Scope of the System",
+  "task": "2.1.1",
+  "question": "An SSP describes the system accurately, but the inventory lists it under an older name with another owner. What is the GREATEST risk?",
+  "explanation": "Mismatched identity breaks traceability of findings, reports and accountability. It does not change impact or legality.",
+  "options": [
+   "Findings and accountability may attach to the wrong system",
+   "The common controls can no longer be inherited by it",
+   "The system's impact level becomes invalid by default",
+   "The assessor cannot legally evaluate the system's controls"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-18",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.1",
+  "question": "A team removes contingency plan testing from a high-availability system because testing is expensive. The rationale is documented. Why is the decision still improper?",
+  "explanation": "Tailoring is risk-based. Cost may influence the choice of a compensating control, but not removal alone.",
+  "options": [
+   "Cost alone does not make a control inapplicable",
+   "Documented rationale must come from the vendor",
+   "Contingency controls can never be tailored at all",
+   "Tailoring may only be used to add further controls"
+  ],
+  "correct": 0
+ },
+ {
+  "id": "cgrc-d3-45",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "An SSP entry reads: \"The organization reviews accounts quarterly using the IAM tool; the IAM team performs the review.\" Which information is MOST needed to make it assessable?",
+  "explanation": "Scope and evidence let an assessor verify the control. Purchase details do not.",
+  "options": [
+   "What version of the IAM tool was purchased",
+   "What is reviewed and what evidence results",
+   "What the review costs the organization yearly",
+   "Which vendor was considered but not selected"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d3-68",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.2.4",
+  "question": "A control is inherited, but the plan does not name the provider. Which reviewer concern is MOST valid?",
+  "explanation": "Without a named provider, evidence and status can't be located.",
+  "options": [
+   "The system can't use any control from its baseline",
+   "Nobody can verify whether the control is effective",
+   "The provider's authorization is therefore invalid",
+   "Nobody can verify that the plan has been approved"
+  ],
+  "correct": 1
+ },
+ {
+  "id": "cgrc-d2-34",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "A national security system is C-high, I-moderate, A-low. Which approach to baseline selection is correct?",
+  "explanation": "CNSSI 1253 retains separate values for each objective rather than a high water mark.",
+  "options": [
+   "Select the high baseline for all objectives",
+   "Select the moderate baseline as an average",
+   "Select the low baseline and add overlays",
+   "Select for each objective at its own value"
+  ],
+  "correct": 3
+ },
+ {
+  "id": "cgrc-d2-39",
+  "domain": "Scope of the System",
+  "task": "2.2.3",
+  "question": "Two information types are: X = (C moderate, I low, A low) and Y = (C low, I low, A high). What are the system's category and overall level?",
+  "explanation": "Take the highest per objective, then the highest overall. The high water mark sets the level but does not rewrite each objective.",
+  "options": [
+   "(C moderate, I low, A high), moderate",
+   "(C low, I low, A low), low",
+   "(C moderate, I low, A high), high",
+   "(C high, I high, A high), high"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d3-12",
+  "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+  "task": "3.1",
+  "question": "During system design, an owner decides against using an available common control for incident response and builds a local one. What is the GREATEST concern?",
+  "explanation": "Common controls bring consistency and savings. Local substitutes need a strong reason, such as unmet requirements.",
+  "options": [
+   "The system can no longer inherit any other control",
+   "The local control cannot be assessed independently",
+   "Duplicate cost and inconsistent response across systems",
+   "The local control must be listed in another baseline"
+  ],
+  "correct": 2
+ },
+ {
+  "id": "cgrc-d2-35",
+  "domain": "Scope of the System",
+  "task": "2.2.2",
+  "question": "An organization sets the scope of its ISO/IEC 27001 ISMS. Its data center is run by a supplier. What must it do about the supplier when determining the scope?",
+  "explanation": "Clause 4.3 requires the organization to consider interfaces and dependencies between its own activities and those performed by others when setting the scope.",
+  "options": [
+   "Require the supplier to hold its own certificate",
+   "Exclude it, as the supplier owns the controls",
+   "Consider the interfaces and dependencies with it",
+   "Include the supplier's whole organization in scope"
+  ],
+  "correct": 2
+ }
+]
