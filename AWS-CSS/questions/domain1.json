@@ -1,0 +1,2114 @@
+[
+ {
+  "id": "scs-e1-06",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team wants to build operational dashboards that combine CloudWatch metrics, CloudWatch Logs Insights results, and AWS X-Ray trace data into unified security visualizations. They need role-based access control for dashboard viewers and editors, with authentication through their existing SAML identity provider. Which solution meets these requirements with the least operational overhead?",
+  "explanation": "Amazon Managed Grafana provides a fully managed Grafana environment that natively supports SAML authentication, CloudWatch, CloudWatch Logs, and X-Ray as data sources. It offers built-in role-based access control with viewer and editor roles, eliminating the need to manage infrastructure. CloudWatch dashboards lack SAML integration and the rich visualization capabilities of Grafana. A self-managed Grafana instance on ECS would require significant operational overhead for patching, scaling, and authentication configuration. Reference: https://docs.aws.amazon.com/grafana/latest/userguide/what-is-Amazon-Managed-Service-Grafana.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Build custom dashboards using Amazon QuickSight with CloudWatch as a data source, and configure QuickSight to use the existing SAML identity provider for authentication.",
+   "Deploy a self-managed Grafana instance on Amazon ECS Fargate, configure CloudWatch and X-Ray data source plugins, and integrate SAML authentication through an Application Load Balancer.",
+   "Create Amazon CloudWatch dashboards with cross-account and cross-Region widgets, and use IAM policies to control access for different security team members.",
+   "Amazon Managed Grafana with SAML sign-in, CloudWatch and X-Ray data sources, and roles."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-88",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "When sending logs to an S3 bucket in an account you do not own, what must the bucket owner add to their bucket policy?",
+  "explanation": "If the S3 bucket is in an account you don't own, the bucket owner must add permissions for the delivery.logs.amazonaws.com service principal (PutObject, GetBucketAcl) and optionally your account for ListBucket. Reference: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-query-logs-choosing-target-resource.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Nothing; cross-account log delivery works automatically without a policy",
+   "A bucket policy that allows s3:GetObject from your account",
+   "PutObject and GetBucketAcl for delivery.logs.amazonaws.com",
+   "A lifecycle rule that expires delivered logs after 90 days"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-26",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Application logs are sent to a CloudWatch Logs log group. The security team has created a metric filter counting failed login attempts. They want an alarm that adapts to the application's normal traffic patterns instead of using a static threshold that generates false positives during low-traffic periods. Which approach should they use?",
+  "explanation": "CloudWatch anomaly detection uses machine learning to analyze a metric's historical data and build a model of expected behavior, accounting for daily, weekly, and seasonal patterns. An anomaly detection alarm triggers when the metric value falls outside the expected band. This reduces false positives during low-traffic periods while still detecting genuine spikes compared to the baseline. Lookout for Metrics is a separate service not designed for direct CloudWatch metric integration. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Anomaly_Detection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a CloudWatch composite alarm that combines the failed login metric alarm with a separate traffic volume metric alarm, requiring both to trigger before sending a notification.",
+   "Create a CloudWatch alarm with a static threshold and pair it with a scheduled Lambda function that adjusts the threshold value based on historical traffic patterns for the same time window.",
+   "Enable CloudWatch anomaly detection on the failed login metric, which uses machine learning to model expected behavior and alerts when the metric deviates beyond the expected band.",
+   "Use Amazon Lookout for Metrics to ingest the login failure metric from CloudWatch, detect anomalies using built-in machine learning, and provide automatic root cause grouping for analysis."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-80",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security lead worries that automated discovery analyzing all objects would be too expensive. How does automated discovery actually work?",
+  "explanation": "Automated discovery uses intelligent sampling - analyzing representative subsets across your S3 estate. It prioritizes new/modified objects and buckets with sensitivity indicators for efficient, cost-effective assessment. Reference: https://docs.aws.amazon.com/macie/latest/user/discovery-asdd-how-it-works.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "It analyzes all objects once, then only new objects uploaded after initial discovery",
+   "It analyzes all objects on a rotating schedule, completing full analysis over 30 days",
+   "It only analyzes objects that match pre-defined sensitive data patterns in their names",
+   "It samples representative objects, prioritizing new and risky ones"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-130",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which of the following is considered a signal in Extended Threat Detection?",
+  "explanation": "Extended Threat Detection uses 'signals' which include both existing GuardDuty findings (of any severity) and individual API activities that might not trigger standalone findings. This allows it to detect attack patterns that involve both obvious malicious activity and subtle reconnaissance behaviors. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty-extended-threat-detection.html#extended-threat-detection-how-it-works (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Both GuardDuty findings and individual API activities",
+   "Only CloudTrail management events",
+   "Only GuardDuty findings with High or Critical severity",
+   "Only Runtime Monitoring agent data"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-39",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company uses AWS Managed Microsoft AD in us-east-1 for authentication across their AWS workloads. They are expanding to eu-west-1 and need domain controllers in the European Region to reduce authentication latency for EC2 instances deployed there. How should they extend their directory to the new Region?",
+  "explanation": "AWS Managed Microsoft AD supports multi-Region replication, allowing you to add additional Regions to an existing directory. This automatically deploys domain controllers in the target Region, providing low-latency authentication for local workloads while maintaining a single directory identity. Creating a separate directory with forest trust adds operational complexity. AD Connector routes all requests cross-Region, increasing latency. VPC peering without local domain controllers does not reduce authentication latency. Reference: https://docs.aws.amazon.com/directoryservice/latest/admin-guide/ms_ad_configure_multi_region_replication.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Add eu-west-1 as a new Region for the existing directory.",
+   "Use VPC peering between the two Regions and configure the eu-west-1 VPC's DHCP options to use the us-east-1 domain controllers as DNS servers.",
+   "Create a new AWS Managed Microsoft AD directory in eu-west-1 and configure a two-way forest trust between the two directories for cross-Region authentication.",
+   "Deploy an AD Connector in eu-west-1 that proxies authentication requests over a VPN connection back to the Managed AD domain controllers in us-east-1."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-110",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "How does Extended Threat Detection handle findings that are archived due to suppression rules?",
+  "explanation": "Extended Threat Detection doesn't consider archived findings, including those automatically archived because of suppression rules. This ensures only active, relevant signals contribute to attack sequence detection. You should review existing suppression rules to ensure you're not missing important signals. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/findings_suppression-rule.html#using-suppression-rules-with-extended-threat-detection (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Creates duplicate findings for correlation purposes",
+   "Includes them with lower weight in correlation analysis",
+   "Does not consider them for attack sequence correlation",
+   "Automatically unarchives them when part of a detected sequence"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-03",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A multinational company collects security logs from AWS CloudTrail, Amazon VPC Flow Logs, Amazon Route 53 resolver query logs, and several third-party security tools. Each source uses a different log format, making it difficult for analysts to correlate events across sources. The company needs to normalize all security data into a single schema for efficient cross-source analysis. Which solution addresses this requirement?",
+  "explanation": "Amazon Security Lake automatically normalizes supported AWS sources including CloudTrail, VPC Flow Logs, and Route 53 into the OCSF standard schema. OCSF provides a vendor-agnostic open standard for security event data, enabling consistent cross-source correlation. Third-party sources can also be ingested via custom source integrations that conform to OCSF. Custom ETL solutions with Glue or Kinesis would require ongoing maintenance as schemas evolve and do not leverage a recognized industry standard. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/open-cybersecurity-schema-framework.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create AWS Glue ETL jobs for each log source that transform data into a common Parquet schema stored in S3, then query using Athena with federated views.",
+   "Configure Amazon OpenSearch Service with index patterns for each log source and use OpenSearch dashboards to create cross-index visualizations that present a unified view.",
+   "Deploy Amazon Kinesis Data Firehose streams for each source with Lambda transformation functions that convert logs into a standardized JSON format in a central S3 bucket.",
+   "Enable Amazon Security Lake."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-12",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company needs to deploy a consistent set of 40 AWS Config rules across 200 AWS accounts in their organization to evaluate compliance with their internal security baseline. The rules and remediation actions must be deployed as a single unit and must be identical across all accounts. Updates to the rule set should be propagated automatically. Which feature provides this capability?",
+  "explanation": "AWS Config organizational conformance packs allow deploying a bundle of Config rules and remediation actions as a single unit across all accounts in an AWS Organization. Updates to the conformance pack are automatically propagated to all member accounts. This provides centralized management and consistent compliance evaluation. CloudFormation StackSets can deploy rules but do not provide the bundled conformance pack management features like drift detection and compliance score aggregation. Reference: https://docs.aws.amazon.com/config/latest/developerguide/conformance-pack-organization-apis.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use AWS Security Hub with the AWS Foundational Security Best Practices standard enabled across all accounts, which automatically deploys and evaluates the required Config rules.",
+   "Create an AWS Config aggregator in the management account that collects compliance data from all 200 accounts, and deploy individual Config rules in each account using CloudFormation StackSets.",
+   "Create an AWS Service Catalog portfolio with a Config rules product that member account administrators deploy, ensuring consistent rule sets through version-controlled product updates.",
+   "An organization conformance pack bundling the rules and remediations for all accounts."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-29",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company ingests 500 GB of security logs daily into Amazon OpenSearch Service. Logs older than 30 days are rarely queried but must be retained for one year to meet compliance requirements. The team wants to reduce storage costs without losing the ability to query historical data. Which OpenSearch feature should they implement?",
+  "explanation": "OpenSearch UltraWarm and cold storage tiers provide significantly lower-cost storage for infrequently accessed data while keeping it queryable directly within OpenSearch. Index State Management (ISM) policies automate the lifecycle transition between hot, UltraWarm, and cold tiers based on index age. Automated snapshots require manual restoration for queries. Cross-cluster replication duplicates data rather than reducing costs. Exporting to S3 removes the data from OpenSearch and requires a separate query tool. Reference: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ultrawarm.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable automated snapshots to back up indices to S3 daily and delete indices older than 30 days, restoring them manually when historical queries are needed.",
+   "Export indices older than 30 days to S3 using a Lambda function and query them with Amazon Athena, removing the data from OpenSearch entirely after export.",
+   "Use Index State Management policies to automatically migrate indices older than 30 days to UltraWarm storage and indices older than 90 days to cold storage.",
+   "Configure cross-cluster replication to a smaller, cost-optimized OpenSearch domain and route historical queries to the replica cluster when required."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-09",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company requires that all EC2 instances in their production environment maintain specific security configurations including antivirus definitions, CIS benchmark settings, and CloudWatch agent configuration. If any instance drifts from the desired state, the configuration should be automatically reapplied without manual intervention. Which service enforces this continuous desired state?",
+  "explanation": "Systems Manager State Manager applies configuration documents (SSM documents) to managed instances on a defined schedule, continuously enforcing the desired state. If an instance drifts from the desired configuration, State Manager automatically reapplies it on the next scheduled run. This is specifically designed for enforcing desired state across a fleet. AWS Config detects compliance drift but its auto-remediation is reactive to evaluation events rather than continuously enforcing a desired state on a schedule. Reference: https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-state.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Config rules with auto-remediation using SSM Automation documents that reapply configurations when instances are found non-compliant during periodic evaluations.",
+   "AWS OpsWorks with Chef recipes that define the desired configuration and run on a periodic convergence schedule to correct any configuration drift.",
+   "Amazon EventBridge rules that detect EC2 configuration changes through CloudTrail events and trigger Lambda functions to restore the desired configuration.",
+   "Systems Manager State Manager associations that reapply the desired state on a schedule."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-111",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which CloudTrail feature helps detect potentially suspicious activity involving AWS accounts?",
+  "explanation": "CloudTrail Insights helps detect potentially suspicious activity by identifying unusual patterns in API call rates and error rates. It establishes a baseline of normal activity and alerts you when activity deviates significantly. Reference: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-insights-events-with-cloudtrail.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "CloudTrail Insights, for unusual API activity",
+   "Organization trails for centralized account logging",
+   "Multi-Region trails for cross-region event logging",
+   "Log file integrity validation using digest files"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-63",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A central S3 bucket should be accessible by principals in one specific OU, including future accounts added to that OU, but not by accounts in sibling OUs. Which global condition key best supports this policy?",
+  "explanation": "aws:PrincipalOrgPaths supports policy decisions based on the caller's organization path, which enables OU-specific access controls. aws:PrincipalOrgID is organization-wide and cannot isolate a single OU by itself. The other keys do not express organization hierarchy membership. Reference: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-principalorgpaths (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use the aws:RequestedRegion condition key to restrict access by Region, relying on the assumption that accounts in different OUs operate exclusively in different AWS Regions.",
+   "Use the aws:SourceAccount condition key to list each account ID in the target OU, updating the bucket policy manually whenever new accounts are added to or removed from the OU.",
+   "Use aws:PrincipalOrgPaths, because it lets the bucket policy match principals by organization hierarchy path.",
+   "Use the aws:PrincipalOrgID condition key, which matches all principals in the specified organization but cannot distinguish between individual OUs or restrict access to a specific OU path."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-86",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company wants to receive Security Hub findings from third-party security tools. What is required for this integration?",
+  "explanation": "For third-party products to integrate with Security Hub, they must send findings in AWS Security Finding Format (ASFF). AWS maintains a list of verified third-party partner integrations that have been validated to work with Security Hub. Partners map their findings to ASFF before sending them to Security Hub. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-partner-providers.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "An AWS Direct Connect connection to the third-party provider's infrastructure",
+   "A custom Lambda function to translate findings from proprietary formats",
+   "The third-party tool must be installed in the same VPC as Security Hub",
+   "The third-party product must send findings in ASFF format to Security Hub"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-102",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "For a central S3 bucket storing query logs across the organization, what approach does AWS recommend?",
+  "explanation": "To store logs in a central S3 bucket for your organization, AWS recommends setting up the query logging configuration from a centralized account (with permissions to write to the central bucket) and using AWS RAM to share the configuration across accounts. Reference: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-query-logs-choosing-target-resource.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create the config in a central account and share it with RAM",
+   "Use a single account and peer all VPCs into it",
+   "Each account writes to the central bucket with its own cross-account permissions",
+   "Use Firehose in every account to aggregate logs before S3"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-05",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A healthcare company uses Amazon Macie to scan S3 buckets for sensitive data. In addition to standard PII detection, they need to identify proprietary internal patient record identifiers that follow a specific format: three uppercase letters followed by a hyphen and seven digits (e.g., MRN-1234567). Macie built-in managed data identifiers do not recognize this format. How should the company extend Macie detection capabilities?",
+  "explanation": "Macie custom data identifiers allow defining regex patterns to detect proprietary or organization-specific sensitive data that managed data identifiers do not cover. Keywords can be optionally specified to provide context that improves detection accuracy by requiring the pattern to appear near relevant terms. Custom data identifiers are included in sensitive data discovery jobs alongside managed identifiers. Allow lists are used to exclude known safe patterns from findings, not to add new detection patterns. Reference: https://docs.aws.amazon.com/macie/latest/user/custom-data-identifiers.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Submit a feature request to AWS to add the proprietary identifier format as a managed data identifier, and use an S3 event-triggered Lambda for detection in the interim.",
+   "A Macie custom data identifier with the regex and keywords, used in discovery jobs.",
+   "Configure Macie allow lists that define the proprietary identifier format so Macie includes matching patterns in its sensitive data findings alongside managed data identifiers.",
+   "Create a Lambda function triggered by Macie findings that performs additional regex scanning on flagged S3 objects and generates custom findings for proprietary identifier matches."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-91",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Macie generates two finding types. Sensitive data findings show detected data. What do policy findings indicate?",
+  "explanation": "Policy findings indicate S3 bucket security/privacy configuration issues - public accessibility, disabled default encryption, missing bucket policies, etc. They complement sensitive data findings by highlighting the containers at risk. Reference: https://docs.aws.amazon.com/macie/latest/user/findings-types.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Bucket issues such as public access or disabled encryption",
+   "AWS Organizations SCP violations affecting S3 bucket access patterns",
+   "Violations of IAM policies that could lead to sensitive data exposure",
+   "Deviations from AWS security best practices in the account's overall configuration"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-76",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company uses proprietary patient identifiers (format: PT-XXXXXXXX) that Macie doesn't detect by default. How can they configure Macie to find these?",
+  "explanation": "Custom data identifiers let you define regex patterns for organization-specific data types like employee IDs, patient identifiers, or project codes. Managed identifiers are AWS-maintained and cannot be customized. Reference: https://docs.aws.amazon.com/macie/latest/user/custom-data-identifiers.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Contact AWS Support to add the pattern to managed data identifiers",
+   "A custom data identifier with a regex for the PT-XXXXXXXX format",
+   "Tag S3 objects containing patient IDs and configure Macie to scan tagged objects",
+   "Enable enhanced detection mode which automatically learns custom patterns from your data"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-13",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A large enterprise operates OpenSearch Service domains in five different AWS accounts, each collecting security logs from services in that account. The central security team needs to search across all five domains from a single interface to investigate incidents that span multiple accounts, without consolidating all data into a single domain. Which approach should they use?",
+  "explanation": "OpenSearch cross-cluster search enables querying multiple remote domains from a single domain without moving or duplicating data. The central security domain establishes connections to each remote domain, and analysts can run queries that span all connected clusters. This avoids the storage costs and complexity of data replication or consolidation. OpenSearch Serverless collections operate independently and do not provide cross-domain query federation. Reference: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/cross-cluster-search.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure OpenSearch cross-cluster search connections between the central security account domain and each remote account domain.",
+   "Deploy an OpenSearch Serverless collection with a data access policy that grants the security team read access to indices across all five account domains.",
+   "Configure each OpenSearch domain to replicate indices to a central domain using OpenSearch cross-cluster replication, then query the central domain.",
+   "Set up Amazon Kinesis Data Firehose streams in each account to duplicate security log data to a shared S3 bucket, then use a central OpenSearch domain to index the shared data."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-02",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A financial services company is implementing an AI system on AWS to automate credit risk assessments for mortgage applications. The system will analyze applicant financial data and make preliminary lending decisions. The compliance team is reviewing whether this requires human oversight under AWS Responsible AI guidelines. According to AWS Responsible AI principles, which approach correctly implements oversight for this use case?",
+  "explanation": "Under AWS Responsible AI principles, mortgage lending is classified as a consequential decision — one that affects fundamental rights such as access to credit and housing. For consequential decisions, AWS requires three things: appropriate human oversight, rigorous testing and validation, and use case-specific safeguards. The correct approach applies all three: human reviewers evaluate AI recommendations before final decisions are made, the model is tested for fairness and bias across demographic groups, and safeguards such as explainability, audit trails, and an applicant appeals process are built in. Why the other options are incorrect: Fully automate lending decisions with only automated model monitoring: This directly violates the AWS Responsible AI requirement for human oversight on consequential decisions. AI objectivity does not remove the need for human accountability — models can encode historical bias and produce systematically unfair outcomes that automated monitoring alone will not catch or correct.; Human approval only for loan denials: Approvals are equally subject to bias and error as denials. An AI system that over-approves certain demographic groups or approves unsuitable applicants also causes harm. Limiting human review to denials provides incomplete oversight and does not satisfy the requirement for review of all consequential decisions.; Hybrid approach based on loan amount threshold: The dollar amount of a mortgage does not change whether the decision is consequential. A $40,000 loan decision impacts the applicant's financial rights just as much as a $500,000 one. AWS Responsible AI principles do not allow arbitrary thresholds to substitute for genuine human oversight of consequential decisions. Reference: https://d1.awsstatic.com/products/generative-ai/responsbile-ai/AWS-Responsible-Use-of-AI-Guide-Final.pdf (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Fully automate the lending decisions since AI models are more objective and consistent than humans; deploy the system with automated model monitoring only.",
+   "Implement human oversight for all lending decisions.",
+   "Implement a hybrid approach where AI makes decisions for loan amounts under $50,000, and humans review only larger loans to balance efficiency with oversight.",
+   "Use AI for final lending decisions but require human approval only for loan denials to reduce bias and improve customer experience."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-100",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which service can you use to query CloudTrail logs stored in S3 without loading them into a database?",
+  "explanation": "Amazon Athena allows you to query CloudTrail logs stored in S3 using standard SQL without loading them into a database. You can create tables that reference your CloudTrail log location and run ad-hoc queries for security investigations. Reference: https://docs.aws.amazon.com/athena/latest/ug/cloudtrail-logs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Amazon DynamoDB with global secondary indexes for performance",
+   "Amazon RDS with query optimization for JSON logs",
+   "Amazon Athena using standard SQL for serverless queries",
+   "Amazon ElastiCache with Redis for in-memory query processing"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-35",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security operations team shares an Athena environment with data analysts. The security team queries sensitive CloudTrail logs and requires that all query results be encrypted with a specific KMS key. They also need to prevent their query costs from exceeding a monthly budget. How should this be configured in Athena?",
+  "explanation": "Athena workgroups provide isolation for different teams with workgroup-level settings including enforced query result encryption with a specific KMS key and data usage controls such as per-query scan limits. These settings override client-side configurations when enforcement is enabled. IAM policies control access but cannot enforce Athena encryption settings. Modifying the default workgroup would affect all users. A separate account is unnecessarily complex for this requirement. Reference: https://docs.aws.amazon.com/athena/latest/ug/workgroups.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure the default Athena workgroup with KMS encryption for all query results and use SCPs to restrict the data analysts from querying CloudTrail tables.",
+   "Apply an IAM policy to the security team's role that mandates SSE-KMS encryption on the S3 results bucket and set a billing alarm in CloudWatch.",
+   "Create a dedicated Athena workgroup for the security team with enforced query result encryption using the specified KMS key and a per-query data scan limit.",
+   "Create a separate AWS account for security queries with its own Athena configuration and use RAM to share the Glue Data Catalog tables across accounts."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-98",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A bucket uses SSE-KMS encryption with a customer managed key. Can Macie analyze objects in this bucket?",
+  "explanation": "Macie analyzes SSE-S3 objects automatically. For SSE-KMS with customer managed keys, grant Macie's service role kms:Decrypt permission. SSE-C objects cannot be analyzed since Macie lacks the customer-provided keys. Reference: https://docs.aws.amazon.com/macie/latest/user/discovery-supported-encryption-types.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, Macie cannot decrypt any server-side encrypted objects regardless of encryption type",
+   "No, Macie can only analyze unencrypted objects or those using SSE-S3",
+   "Yes, Macie automatically has access to all KMS keys in the account where it's enabled",
+   "Yes, if Macie's role is allowed kms:Decrypt on the key"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-114",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What type of events does CloudTrail record by default (without additional configuration)?",
+  "explanation": "By default, CloudTrail logs management events, which capture control plane operations like creating S3 buckets, launching EC2 instances, or modifying IAM policies. Data events (like S3 object-level operations) and Insights events require additional configuration. Reference: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-management-events-with-cloudtrail.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Data events only",
+   "Management events only",
+   "Both management and data events",
+   "Insights events only"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-96",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team in a member account should manage Macie across the organization. How is this configured?",
+  "explanation": "A delegated administrator is a member account designated to manage Macie across all organization accounts. This follows AWS best practice of not using the management account for day-to-day service management. Reference: https://docs.aws.amazon.com/macie/latest/user/macie-organizations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a cross-account role allowing the member account to access Macie in all accounts",
+   "Grant the member account OrganizationsFullAccess and MacieFullAccess policies",
+   "Share Macie findings with the member account using AWS Resource Access Manager",
+   "Make it the Macie delegated administrator from the management account"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-54",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company runs containerized microservices on Amazon EKS. They want to detect Kubernetes-specific threats such as anonymous API server access, privilege escalation within pods, and unauthorized resource creation using a managed service. Which feature should they enable?",
+  "explanation": "GuardDuty EKS Audit Log Monitoring is specifically designed to analyze Kubernetes audit logs from EKS clusters. It detects Kubernetes-specific threats such as anonymous API access, access from malicious IPs, privilege escalation within pods, and suspicious RBAC usage. GuardDuty generates findings with Kubernetes context including pod name, namespace, and user agent. CloudTrail captures EKS management API calls (like CreateCluster) but not Kubernetes API server audit logs. Inspector scans container images for CVEs, not runtime behavior. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/kubernetes-protection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable GuardDuty EKS Audit Log Monitoring.",
+   "Enable CloudTrail data events for the EKS cluster to capture all Kubernetes API server calls in the trail, then create CloudWatch metric filters to surface suspicious request patterns.",
+   "Deploy a Falco DaemonSet on all EKS worker nodes configured with custom security rules, forwarding runtime alerts to a CloudWatch Logs group for centralized analysis and notification.",
+   "Use Amazon Inspector to continuously scan container images running on EKS worker nodes for OS and language package vulnerabilities, generating findings when CVE severity exceeds a threshold."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-37",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team uses Amazon OpenSearch Service for centralized log analysis. They need automated notifications via email and Slack when detection rules identify specific conditions, such as more than 10 failed SSH connections from a single source IP within 5 minutes. Which OpenSearch feature should they configure?",
+  "explanation": "OpenSearch Alerting is a built-in plugin that lets you create monitors running scheduled queries against indices and evaluating results against trigger conditions. When a condition is met (e.g., failed SSH count exceeds 10), OpenSearch sends notifications to destinations including email, Slack, Chime, and custom webhooks. This enables complex, data-driven alerting directly within OpenSearch. CloudWatch alarms operate on domain-level infrastructure metrics, not on indexed log data content. Reference: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/alerting.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "An OpenSearch alerting monitor with a per-query trigger and notifications.",
+   "Create CloudWatch alarms on OpenSearch domain metrics such as CPUUtilization and JVMMemoryPressure, using high threshold values as a proxy indicator for security-related event spikes.",
+   "Deploy a Kinesis Data Analytics application with SQL-based tumbling window queries on the log ingestion stream, detecting threshold breaches and publishing SNS alerts for matched patterns.",
+   "Configure Amazon EventBridge rules that monitor OpenSearch API calls via CloudTrail and invoke an SNS topic to notify the security team when suspicious management-plane activity is detected."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-128",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Can Extended Threat Detection identify attacks that span multiple AWS accounts?",
+  "explanation": "Extended Threat Detection correlates events and identifies attack sequences within a single AWS account. It does not currently correlate activities across multiple AWS accounts, even within an AWS Organization. Each account's Extended Threat Detection operates independently. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty-extended-threat-detection.html#extended-threat-detection-how-it-works (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, it only correlates events within a single AWS account",
+   "Yes, but requires cross-account IAM roles to be configured",
+   "Yes, when using AWS Organizations with a delegated administrator",
+   "Yes, but only for accounts in the same Region"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-87",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team needs to identify S3 buckets containing customer PII across 500+ buckets. Which service should they use?",
+  "explanation": "Amazon Macie uses ML and pattern matching to discover sensitive data (PII, PHI, financial data) in S3. Config tracks configuration, GuardDuty detects threats, and Inspector scans for vulnerabilities - none analyze S3 object contents for sensitive data. Reference: https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Inspector to scan S3 buckets for sensitive data exposure vulnerabilities",
+   "AWS Config with custom rules to scan S3 object contents for PII patterns",
+   "Amazon GuardDuty with S3 protection to detect sensitive data access patterns",
+   "Amazon Macie, which finds sensitive data in S3 at scale"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-127",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What severity level does GuardDuty assign to all attack sequence finding types?",
+  "explanation": "Because of the nature of the associated threat scenarios, GuardDuty considers ALL attack sequence finding types as Critical. This reflects the serious nature of multi-stage attacks that typically indicate active compromise. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_findings-severity.html#guardduty-finding-severity-level-critical (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Critical",
+   "Medium to High (varies by attack type)",
+   "High",
+   "Severity is determined dynamically based on impact"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-41",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Your company is deploying a generative AI application on AWS that will make recommendations for loan approvals. The security and compliance team wants to ensure the system adheres to AWS's Responsible AI principles throughout the AI lifecycle. Which dimension is part of AWS's Responsible AI framework?",
+  "explanation": "AWS's Responsible AI Framework defines eight key dimensions across the AI lifecycle: Fairness (equitable outcomes across stakeholder groups), Transparency, Explainability, Accountability, Privacy and Security, Safety, Controllability, and Veracity and Robustness. Fairness is the only option from the list that corresponds to an actual dimension of the framework. Why the other options are incorrect: Profitability — maximizing revenue while minimizing costs: Profitability is not a dimension of the AWS Responsible AI Framework. The framework focuses on ethical, safe, and equitable AI deployment, not business financial outcomes.; Automation — eliminating human oversight to increase speed: This directly contradicts a core Responsible AI principle. For consequential decisions (such as loan approvals), AWS requires appropriate human oversight, rigorous testing, and use case-specific safeguards. Eliminating human oversight is explicitly discouraged for high-stakes AI applications.; Cost Optimization — reducing infrastructure spending: Cost optimization is not a Responsible AI dimension. It is an operational and architectural consideration addressed elsewhere in the AWS Well-Architected Framework, not in the Responsible AI principles. Reference: https://d1.awsstatic.com/products/generative-ai/responsbile-ai/AWS-Responsible-Use-of-AI-Guide-Final.pdf (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Profitability - Ensuring AI systems maximize revenue while minimizing operational costs",
+   "Fairness: impact on stakeholder groups and equitable outcomes",
+   "Cost Optimization - Reducing infrastructure spending while maintaining AI model accuracy",
+   "Automation - Eliminating human oversight to increase processing speed and efficiency"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-105",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What is a key benefit of Security Lake's multi-account and multi-Region data management capability?",
+  "explanation": "You can centrally enable Security Lake across all Regions where it's available and across multiple AWS accounts. In Security Lake, you can designate rollup Regions to consolidate security log and event data from multiple Regions. This capability helps you comply with data residency compliance requirements by keeping data in specific geographic locations. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/multi-account-management.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "It creates cross-Region VPC peering connections for secure data transfer",
+   "It implements AWS Organizations SCPs to control data access across accounts",
+   "Rollup Regions that consolidate data and help with residency",
+   "It automatically replicates all security findings to a central Security Hub account"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-14",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "An auditor requires that all object-level API operations on an S3 bucket containing financial records be logged for compliance. The team needs to capture GetObject, PutObject, and DeleteObject activity for the specific bucket without generating excessive logs for other S3 buckets. What is the MOST efficient configuration?",
+  "explanation": "CloudTrail data events capture object-level API activity for S3 and can be scoped to specific bucket ARNs, avoiding unnecessary log volume from other buckets. S3 server access logging provides access records but in a different format and without CloudTrail integration for centralized analysis. CloudTrail management events do not capture object-level operations. A custom Lambda function adds unnecessary complexity compared to the native CloudTrail data events feature. Reference: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable S3 server access logging on the target bucket and configure the logs to be delivered to a separate logging bucket for auditor review.",
+   "Enable CloudTrail management events and use CloudWatch Logs metric filters to isolate S3 object-level operations for the target bucket.",
+   "Create a Lambda function triggered by S3 event notifications that logs each object operation to a DynamoDB table for compliance tracking.",
+   "Configure a CloudTrail trail with data event logging for S3, scoped to the specific bucket ARN, to capture all object-level API operations."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-116",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Can subscribers query Security Lake data directly, or must they receive notifications?",
+  "explanation": "Subscribers have flexibility in how they consume data. They may be automatically notified about new objects as they're written to the data lake (push model), or subscribers can query data from the data lake (pull model). You control which access method each subscriber uses based on their needs and your security requirements. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/subscriber-management.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Subscribers can either be notified about new objects or query data from the data lake",
+   "All subscribers automatically have both notification and query access",
+   "Subscribers can only receive notifications via EventBridge; querying is not supported",
+   "Subscribers must use AWS Glue jobs to extract data before querying"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-77",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A development bucket contains test data with fake SSNs that Macie keeps flagging. How can this be addressed without disabling Macie for the bucket?",
+  "explanation": "Allow lists specify text or patterns Macie should ignore. Add the test SSN values or a regex pattern matching them. This reduces false positives while maintaining detection for real SSNs in other buckets. Reference: https://docs.aws.amazon.com/macie/latest/user/allow-lists.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Disable the SSN managed data identifier for all buckets in the account",
+   "Mark the findings as false positives which trains Macie to ignore similar patterns",
+   "Add the bucket to Macie's exclusion list to skip all analysis of its contents",
+   "An allow list of the test SSN values or patterns"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-122",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "When sending query logs to an S3 bucket with SSE-KMS encryption, what is required?",
+  "explanation": "If you choose Server-Side Encryption with AWS KMS Keys (SSE-KMS), you must update the key policy for your customer managed key so that the log delivery account can write to your Amazon S3 bucket. Reference: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-query-logs-choosing-target-resource.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Update the KMS key policy so log delivery can use it",
+   "Create a separate KMS key in each account that sends logs",
+   "Use SSE-S3 only, because SSE-KMS is not supported here",
+   "Nothing extra; KMS permissions are granted automatically"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-109",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which protection plans should be enabled for maximum EKS coverage with Extended Threat Detection?",
+  "explanation": "For maximum EKS coverage, GuardDuty recommends enabling both EKS Protection and Runtime Monitoring. EKS Protection monitors control plane activities through audit logs (RBAC changes, privileged pod creation), while Runtime Monitoring observes container-level behaviors (cryptomining, malicious processes). Together, they detect complex attack patterns. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty-extended-threat-detection.html#extended-threat-detection-eks-clusters (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Only Runtime Monitoring for EKS",
+   "EKS Protection and Runtime Monitoring",
+   "Only EKS Audit Log Monitoring, nothing else",
+   "S3 Protection and Lambda Protection"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-08",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Macie has detected a large number of objects containing PII (Social Security numbers and credit card numbers) in an S3 bucket that was inadvertently configured with public access. CloudTrail shows that multiple anonymous GetObject requests were made from external IP addresses over the past 48 hours. What is the MOST critical immediate action?",
+  "explanation": "The most critical immediate action is to stop the bleeding by blocking public access to the bucket. S3 Block Public Access at the bucket level overrides any bucket policies or ACLs that may be granting public access. After stopping the exposure, the next step is to assess the scope by reviewing CloudTrail data events and S3 server access logs to identify exactly which objects were accessed and from which IP addresses. Deleting objects destroys evidence. Encryption and Object Lock do not address the public access issue. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Delete all objects containing PII from the bucket to prevent additional exposure.",
+   "Enable S3 Object Lock in Compliance mode to prevent further data modification.",
+   "Enable S3 default encryption with an AWS KMS key to protect the data at rest.",
+   "Turn on Block Public Access for the bucket, then assess exposure in the logs."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-18",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A data governance team needs to automatically discover and classify sensitive data (PII, financial data, credentials) across all S3 buckets in their account. They want a continuous, low-touch solution that provides a sensitivity score showing which buckets contain the most sensitive data. Which approach is BEST?",
+  "explanation": "Amazon Macie automated sensitive data discovery continuously samples objects across S3 buckets using machine learning and pattern matching to identify sensitive data types including PII, financial data, and credentials. It provides a sensitivity score for each bucket and an interactive visualization showing the distribution of sensitive data across the account. This is a fully managed, continuous solution that requires minimal configuration. S3 Storage Lens provides storage metrics but does not inspect object contents for sensitive data. Reference: https://docs.aws.amazon.com/macie/latest/user/discovery-asdd.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure S3 Storage Lens with advanced metrics to identify buckets with sensitive content.",
+   "Deploy a Lambda function triggered by S3 events that uses Amazon Comprehend to detect PII in new objects.",
+   "Enable Amazon Macie automated sensitive data discovery.",
+   "Use AWS Glue DataBrew with PII detection recipes to profile all S3 data."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-67",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A multinational company operates workloads in us-east-1, eu-west-1, and ap-southeast-1. Their security operations center (SOC) in us-east-1 needs a unified view of all Security Hub findings across all Regions from a single pane of glass. Which configuration achieves this requirement?",
+  "explanation": "Security Hub supports cross-Region aggregation natively. You designate one Region as the aggregation Region and link other Regions to it. This provides a unified view of findings, compliance status, and security scores across all linked Regions without custom automation or additional infrastructure. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/finding-aggregation.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create an EventBridge rule in each Region to forward Security Hub findings to an SQS queue in us-east-1.",
+   "Set us-east-1 as the aggregation Region and link the other Regions.",
+   "Deploy a Lambda function in each Region that periodically exports findings to an S3 bucket in us-east-1.",
+   "Enable AWS Config aggregator in us-east-1 and use Config rules to evaluate Security Hub findings."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-119",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "When you enable GuardDuty in a Region, what happens with Extended Threat Detection?",
+  "explanation": "When you enable GuardDuty in a Region, Extended Threat Detection is enabled automatically by default at no additional cost. There's no need to configure or enable it separately. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty-extended-threat-detection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "You must enable it separately with a 30-day free trial",
+   "It is enabled automatically at no additional cost",
+   "It is only available in the management account",
+   "It requires Runtime Monitoring to be enabled first"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-90",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team uses Security Hub to aggregate findings from multiple services. How do Macie findings appear there?",
+  "explanation": "Macie automatically integrates with Security Hub, publishing findings in ASFF. This provides centralized visibility alongside GuardDuty, Inspector, and other security findings without manual configuration. Reference: https://docs.aws.amazon.com/macie/latest/user/securityhub-integration.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Macie findings must be manually exported and imported into Security Hub",
+   "Security Hub must be configured to poll Macie for new findings periodically",
+   "Macie publishes findings to Security Hub automatically",
+   "Macie findings appear in Security Hub only if you configure EventBridge as an intermediary"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-66",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security architect is designing a centralized security monitoring solution that will ingest logs from multiple AWS services and third-party security tools. The solution must normalize all security data into a consistent schema for analysis. Which approach best meets these requirements?",
+  "explanation": "Amazon Security Lake automatically converts AWS service logs (CloudTrail, VPC Flow Logs, Security Hub findings, etc.) to OCSF format and stores them centrally. OCSF provides a vendor-agnostic schema that simplifies ingestion from third-party tools. This eliminates the need for custom transformation logic and provides industry-standard normalization. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/open-cybersecurity-schema-framework.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Deploy Amazon OpenSearch Service with custom Logstash pipelines to transform incoming logs into a normalized internal schema for indexing and search",
+   "Configure CloudWatch Logs Insights to query logs from different sources using custom field mappings and create unified dashboards across all log groups",
+   "Use Amazon Security Lake, which normalizes AWS and third-party data to OCSF",
+   "Use AWS Glue DataBrew to profile and transform security logs from various sources into Parquet format stored in S3 with a standardized column structure"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-74",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A backup bucket legitimately contains sensitive data and generates constant Macie findings. How can these be handled without deleting the bucket from Macie scope?",
+  "explanation": "Suppression rules automatically archive findings matching your criteria (bucket, finding type, etc.). Findings are still recorded for compliance but don't clutter active views. This manages expected findings without disabling detection. Reference: https://docs.aws.amazon.com/macie/latest/user/findings-suppression.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure the bucket as a Macie-exempt resource in the account settings",
+   "Disable all managed data identifiers for the specific bucket",
+   "Suppression rules that archive matching findings for it",
+   "Manually dismiss each finding as they appear in the Macie console"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-10",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security analyst needs to investigate a potential data exfiltration incident by querying VPC Flow Logs stored in CloudWatch Logs. The analyst must identify the top 10 source IP addresses that sent the most traffic to external destinations during a specific 24-hour window. Which approach is MOST effective for this ad-hoc investigation?",
+  "explanation": "CloudWatch Logs Insights provides an interactive, purpose-built query language for exploring log data directly within CloudWatch Logs. Analysts can perform ad-hoc investigations without exporting data or provisioning additional services. Exporting to S3 for Athena adds latency. Contributor Insights provides ongoing top-N monitoring but is not as flexible for ad-hoc queries. OpenSearch requires separate infrastructure provisioning. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Run a CloudWatch Logs Insights query using the stats and sort commands to aggregate bytes by source address and return the top 10 results.",
+   "Create a CloudWatch Contributor Insights rule on the log group to identify the highest-volume source IPs and review the time-series dashboard output.",
+   "Use Amazon OpenSearch Service to ingest the flow logs, build an index pattern, and run aggregation queries to identify the top source IP addresses.",
+   "Export the CloudWatch Logs group to S3, create an Athena table over the exported data, and run a SQL query to aggregate traffic by source IP."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-55",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security analyst suspects that a compromised EC2 instance is using DNS tunneling to exfiltrate data. The analyst needs to capture all DNS queries made by resources within the VPC to identify suspicious query patterns. Which service should the analyst enable?",
+  "explanation": "Route 53 Resolver query logging captures all DNS queries made by resources within a VPC, including the query name, type, response, and the source ENI. This data is essential for detecting DNS tunneling, which uses encoded data in DNS query names to exfiltrate information. Logs can be sent to CloudWatch Logs, S3, or Kinesis Data Firehose. VPC Flow Logs do not include DNS query content. CloudTrail captures Route 53 management API calls (like creating hosted zones), not actual DNS resolution queries. GuardDuty uses DNS logs internally for detection but does not expose raw DNS query logs to the customer. Reference: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-query-logs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable CloudTrail data events for Route 53 to capture DNS API calls.",
+   "Route 53 Resolver query logging for the VPC",
+   "Enable GuardDuty DNS monitoring, which logs all DNS queries to an S3 bucket for analysis.",
+   "Enable VPC Flow Logs with DNS query metadata fields."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-70",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "An organization wants to create custom security analytics queries that join data from AWS CloudTrail, VPC Flow Logs, and third-party EDR solutions. All data must be stored in a standardized format. Which Security Lake capability enables this use case?",
+  "explanation": "Security Lake stores all ingested data in OCSF format as Parquet files in S3. You can query this data directly using Amazon Athena with standard SQL, joining data across different sources because they all use the same OCSF schema. The OCSF event classes provide common fields (like IP addresses, usernames, timestamps) that enable effective correlation. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/subscriber-query-access.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Security Lake's ASFF (AWS Security Finding Format) converter that transforms all security events into a unified findings format compatible with Security Hub",
+   "Security Lake's real-time streaming API that publishes normalized events to Amazon MSK for complex event processing using Apache Flink",
+   "Security Lake's built-in correlation engine that automatically joins events from different sources based on common entity identifiers like IP addresses",
+   "Security Lake's integration with Amazon Athena to query OCSF-formatted Parquet files stored in the Security Lake S3 bucket using standard SQL"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-131",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which of the following is a valid use case for Security Hub custom actions?",
+  "explanation": "Custom actions in Security Hub allow you to send selected findings to Amazon EventBridge. From there, you can define EventBridge rules to trigger automated responses like invoking Lambda functions, sending SNS notifications, or creating tickets. Custom actions do not directly invoke Lambda; they work through EventBridge integration. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-cwe-custom-actions.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create new IAM policies based on findings to automatically remediate issues",
+   "Automatically enable new security standards across all accounts in an organization",
+   "Send specific findings to Amazon EventBridge for automated response",
+   "Directly invoke AWS Lambda functions from findings without intermediate services"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-33",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A reliability engineering team is running AWS Fault Injection Service experiments that simulate EC2 instance terminations in production. They need a safety mechanism that automatically halts the experiment if the application's error rate exceeds a defined threshold during the test. Which FIS feature provides this safeguard?",
+  "explanation": "FIS stop conditions allow you to reference CloudWatch alarms in the experiment template. If a stop condition alarm enters the ALARM state during the experiment, FIS automatically stops the experiment and attempts to roll back injected faults. This is the native safety mechanism designed for this purpose. FIS does not have a separate rollback action type. EventBridge with Lambda adds complexity and latency compared to native stop conditions. Logging with metric filters provides notification but does not automatically stop the experiment. Reference: https://docs.aws.amazon.com/fis/latest/userguide/stop-conditions.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable FIS experiment logging to CloudWatch and create a metric filter with an associated alarm that sends an SNS notification to the operations team.",
+   "Stop conditions referencing CloudWatch alarms in the experiment template.",
+   "Set up an EventBridge rule that monitors the application error rate metric and invokes a Lambda function to call the StopExperiment API automatically.",
+   "Configure the FIS experiment template with a rollback action that reverts all injected faults when a CloudWatch alarm transitions to the ALARM state."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-125",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which security-related metrics can you monitor with VPC Flow Logs in CloudWatch?",
+  "explanation": "VPC Flow Logs capture network traffic metadata that can be sent to CloudWatch Logs. You can monitor accepted/rejected connections, traffic patterns, unusual data transfers, and connections to/from known malicious IPs for security analysis. Reference: https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Lambda function errors and execution duration metrics",
+   "S3 bucket access patterns and object-level operations",
+   "Traffic patterns, rejected connections, IP traffic",
+   "IAM policy changes and user permission modifications"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-64",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A multinational company collects security logs from AWS workloads in us-east-1, eu-west-1, and ap-southeast-1. They want to centralize all security log data into a single Region for their SOC team to query using Amazon Athena without manually replicating S3 data. Which approach achieves this centralization MOST efficiently?",
+  "explanation": "Security Lake supports rollup Regions, which automatically consolidate security data from multiple contributing Regions into a designated Region. This eliminates manual replication and normalizes data into the OCSF format for consistent querying with Athena. CloudTrail organization trails only cover CloudTrail logs, not other security sources. S3 Cross-Region Replication requires manual setup per bucket and does not normalize data formats. Kinesis to OpenSearch adds cost and complexity. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/manage-regions.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Deploy Amazon Kinesis Data Firehose streams in each Region to forward security logs to a central OpenSearch domain in the SOC Region.",
+   "Amazon Security Lake with a rollup Region that consolidates the data.",
+   "Set up S3 Cross-Region Replication from each Region's log bucket to a central bucket in the SOC Region and query the central bucket with Athena.",
+   "Enable AWS CloudTrail organization trail with a multi-Region configuration and deliver all logs to a single S3 bucket in the SOC Region."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-46",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Your organization has 200 AWS accounts managed through AWS Organizations. The security team needs to enable Amazon GuardDuty across all accounts and centrally manage findings. The management account should not be used for day-to-day security operations. What is the RECOMMENDED approach?",
+  "explanation": "The recommended approach is to designate a dedicated security account (not the management account) as the GuardDuty delegated administrator. This account can auto-enable GuardDuty for all existing and new organization accounts and centrally view and manage findings. Using the management account for day-to-day operations is an anti-pattern because it concentrates too many responsibilities. The delegated administrator model follows the principle of least privilege while providing centralized visibility. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_organizations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable GuardDuty in each account individually and use EventBridge rules to forward findings to a central SNS topic.",
+   "Create a CloudFormation StackSet to deploy GuardDuty in all accounts and aggregate findings using a centralized S3 bucket.",
+   "Enable GuardDuty only in the management account and configure cross-account IAM roles for each member account.",
+   "Make a security account the GuardDuty delegated admin and auto-enable all accounts."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-61",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team wants to deploy a network-based Intrusion Detection System (IDS) that analyzes full packet captures from specific EC2 instances without affecting production traffic performance. Which feature should they use?",
+  "explanation": "VPC Traffic Mirroring creates a copy of network traffic from source ENIs and sends it to a target (IDS appliance ENI or NLB fronting an IDS fleet). The mirrored traffic includes full packet content (headers and payloads), enabling deep packet inspection by the IDS. Mirroring does not affect the performance of source instances. VPC Flow Logs only capture metadata (IPs, ports, bytes, action) without packet payloads, which is insufficient for IDS analysis. Reference: https://docs.aws.amazon.com/vpc/latest/mirroring/what-is-traffic-mirroring.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Deploy a transparent inline proxy between the target instances and the internet gateway that duplicates all traffic to the IDS appliance, inspecting both inbound and outbound packet payloads.",
+   "Configure VPC Traffic Mirroring to copy network traffic from the ENIs of target instances to the IDS appliance, providing full packet capture including headers and payloads.",
+   "Enable VPC Flow Logs with maximum field granularity on the target instance ENIs and feed them to a SIEM for analysis, providing network connection metadata but not packet payload content.",
+   "Use AWS Network Firewall in alert-only mode with Suricata rules matching known attack signatures, generating CloudWatch alerts for traffic patterns without performing full packet capture analysis."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-89",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "In Security Hub cross-Region aggregation, which types of data are replicated from linked Regions to the home Region?",
+  "explanation": "When cross-Region aggregation is enabled, Security Hub replicates findings, resources, and trends from linked Regions to the home Region. This allows you to manage all security data from a single Region. Automation rules are NOT replicated; they must be created in each Region, though rules in the home Region apply to all linked Regions. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/security-hub-region-aggregation.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Findings, resources, trends, and automation rules from all linked Regions",
+   "Findings and insights, including managed and custom insights",
+   "Findings, resources, and trends",
+   "Findings only, without any additional metadata"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-75",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Macie detected credit card numbers in several buckets. A security architect asks how Macie knows what a credit card number looks like. What should you explain?",
+  "explanation": "Managed data identifiers are pre-built, AWS-maintained criteria for common sensitive data types. They use pattern matching, ML, and proximity detection. AWS updates them as formats evolve. No training data or external feeds required. Reference: https://docs.aws.amazon.com/macie/latest/user/managed-data-identifiers.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Managed data identifiers maintained by AWS for common data types",
+   "Macie learns from your organization's data over time using unsupervised machine learning",
+   "Macie requires you to upload sample credit card data for training its detection models",
+   "Macie connects to external threat intelligence feeds that contain credit card format definitions"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-28",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "When GuardDuty generates a finding of type UnauthorizedAccess:EC2/MaliciousIPCaller.Custom, the security team wants to automatically isolate the instance by replacing its security groups with a quarantine group that blocks all traffic. Which automated approach preserves the original security group configuration for investigation?",
+  "explanation": "An EventBridge rule can match specific GuardDuty finding types and trigger a Lambda function that saves the current security group configuration as instance tags (preserving evidence for investigation) and then replaces them with a quarantine group with no inbound or outbound rules. This automated approach ensures rapid containment within seconds of detection. Saving the original groups as tags preserves the forensic record of the instance's network exposure at the time of compromise. GuardDuty does not have built-in auto-remediation for instance isolation. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_remediate.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create an EventBridge rule matching GuardDuty findings that invokes a Step Functions workflow to evaluate finding severity, execute the appropriate SSM Automation document, and log results to CloudWatch.",
+   "Configure OpsCenter to receive GuardDuty findings via EventBridge and automatically create OpsItems that link to predefined SSM Automation runbooks for each GuardDuty finding type severity level.",
+   "Deploy a Lambda function triggered by GuardDuty that evaluates finding attributes and returns remediation recommendations to the security team via SNS notifications for manual execution steps.",
+   "Set up GuardDuty auto-archive rules that automatically suppress informational findings, combined with CloudWatch alarms that notify the team only when high-severity findings accumulate beyond a threshold."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-42",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A compliance requirement mandates that any usage of the AWS root account credentials must generate an immediate alert to the security team. The solution should work across all API calls made with root credentials. What is the MOST effective approach?",
+  "explanation": "A CloudWatch metric filter applied to the CloudTrail log group is the standard approach for detecting root account usage. The filter matches events where userIdentity.type equals Root and triggers a CloudWatch alarm that sends an SNS notification. This is a CIS AWS Foundations Benchmark recommendation and provides near-real-time alerting. The Config rule only checks if MFA is enabled, not if root is being used. GuardDuty and IAM Access Analyzer do not provide this specific detection mechanism. Reference: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "A metric filter on the CloudTrail log group for userIdentity.type Root, with an SNS alarm.",
+   "Enable AWS Config rule root-account-mfa-enabled and configure automatic remediation to notify the security team.",
+   "Create a GuardDuty custom threat list that includes the root account ARN and configure finding notifications.",
+   "Use IAM Access Analyzer to monitor root account API calls and generate findings when root credentials are used."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-20",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security operations team using AWS Security Hub wants to enable analysts to trigger specific remediation workflows directly from the Security Hub console when reviewing findings. For example, an analyst should be able to select a finding and initiate an automated quarantine of the affected EC2 instance. Which Security Hub feature enables this workflow?",
+  "explanation": "Security Hub custom actions allow analysts to select findings in the console and manually send them to EventBridge, which then triggers downstream remediation workflows such as Lambda functions or Step Functions. This provides an analyst-in-the-loop mechanism for initiating automated responses. Automation rules trigger automatically without analyst intervention. OpsCenter integration creates OpsItems but does not provide the same direct analyst-triggered workflow. Security Hub does not support executing scripts directly from the console. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-custom-actions.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable Security Hub member account delegation so that individual analysts can execute remediation scripts directly within the Security Hub findings dashboard.",
+   "Configure Security Hub automation rules with specific criteria that automatically trigger remediation Lambda functions whenever matching findings are received.",
+   "Custom actions that send chosen findings to EventBridge for remediation.",
+   "Set up Security Hub integrations with AWS Systems Manager OpsCenter to automatically create OpsItems that link to predefined SSM Automation documents."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-57",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Application logs sent to CloudWatch Logs occasionally contain sensitive customer data such as email addresses and credit card numbers. Compliance requires this data be masked in real-time before anyone can view it. Which feature should they use?",
+  "explanation": "CloudWatch Logs data protection policies automatically detect and mask sensitive data in log events using managed data identifiers. Masked data appears as asterisks in log output. This operates in real-time during log ingestion, requiring no custom Lambda functions or processing pipelines. Macie is designed for S3 data classification, not CloudWatch Logs. Logs Insights regex masking would only work at query time and requires manual effort. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/mask-sensitive-log-data.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure Amazon Macie to connect to CloudWatch Logs as a data source and run scheduled sensitive data discovery jobs that scan log content for PII patterns and generate findings in Security Hub.",
+   "Use CloudWatch Logs Insights queries with regular expression extraction and masking functions to redact sensitive fields at query time, returning sanitized results without modifying the stored log data.",
+   "Create a CloudWatch Logs subscription filter that streams matching log events to a Lambda function performing regex-based PII detection and replacement before forwarding sanitized logs to S3.",
+   "Enable CloudWatch Logs data protection policies with managed data identifiers to automatically detect and mask sensitive data patterns like credit card numbers, SSNs, and email addresses in log events."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-113",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What is a primary security use case for Route 53 DNS Firewall (which works with Resolver)?",
+  "explanation": "DNS Firewall helps prevent DNS exfiltration—when a compromised instance uses DNS lookups to send data to a domain the attacker controls. You can monitor and control which domains applications can query, deny known-bad domains, or allow only trusted domains. Reference: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Stopping DNS exfiltration by filtering outbound queries",
+   "Blocking inbound DDoS attacks against public DNS zones",
+   "Replacing VPC Flow Logs for network traffic visibility in the VPC",
+   "Encrypting all DNS queries from the VPC with TLS"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-107",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which Security Hub standard can help you determine whether your AWS resources have proper tagging?",
+  "explanation": "The AWS Resource Tagging Standard, developed by Security Hub, helps determine whether your AWS resources have tags. Tags are key-value pairs that act as metadata for AWS resources and help with identification, categorization, management, and searching for resources. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/standards-tagging.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Resource Tagging Standard",
+   "PCI DSS",
+   "AWS Foundational Security Best Practices",
+   "CIS AWS Foundations Benchmark"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-79",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team wants to control costs and receive alerts when a workgroup exceeds a data-scanning threshold. What Athena feature supports this?",
+  "explanation": "Athena supports per-query and per-workgroup data usage controls. Athena can cancel queries when they exceed a specified threshold, or activate an Amazon SNS alarm when a workgroup threshold is breached. Reference: https://docs.aws.amazon.com/athena/latest/ug/workgroups-manage-queries-control-costs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Usage controls that cancel queries or raise alarms",
+   "CloudWatch Logs integration for query logging",
+   "Reserved capacity pricing for predictable costs",
+   "Cost allocation tags only; no threshold-based alerts"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-93",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which of the following correctly describes the workflow status values available for Security Hub findings?",
+  "explanation": "Security Hub findings have four workflow status values: NEW (initial status), NOTIFIED (owner has been notified), RESOLVED (finding has been remediated), and SUPPRESSED (finding is suppressed and not actively tracked). The workflow status helps track the investigation and remediation progress of findings. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/findings-workflow-status.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "OPEN, IN_PROGRESS, CLOSED, RESOLVED",
+   "ACTIVE, PENDING, COMPLETED, ARCHIVED",
+   "DETECTED, INVESTIGATING, MITIGATED, CLOSED",
+   "NEW, NOTIFIED, RESOLVED, SUPPRESSED"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-97",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A bucket contains Parquet files, compressed archives, and PDF documents. Can Macie analyze all of these?",
+  "explanation": "Macie supports numerous formats: text, CSV, TSV, JSON, Parquet, Avro, PDF, Microsoft Office (Word, Excel, PowerPoint), Open Document formats, and compressed archives (ZIP, GZIP, TAR) - analyzing contents within archives. Reference: https://docs.aws.amazon.com/macie/latest/user/discovery-supported-formats.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Compressed archives must be extracted first; Macie cannot analyze archive contents directly",
+   "Yes; text, CSV, JSON, Parquet, PDF, Office files and archives",
+   "PDF and Office documents require the Macie Enhanced analysis add-on feature",
+   "Only plain text and CSV files are supported; binary formats require pre-processing"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-62",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company wants to manage AWS Config rules and aggregators across all member accounts from a central security account without using the management account for day-to-day operations. How should they set this up?",
+  "explanation": "AWS Organizations trusted access allows AWS services to perform actions across member accounts. By enabling trusted access for Config and designating a delegated administrator, the security account can create organization-wide Config rules, conformance packs, and aggregators without individual account setup. This follows the best practice of delegating administration away from the management account. StackSets achieve similar results but require more operational management and lack native delegated administration. Reference: https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-config.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use CloudTrail organization trails as a substitute for Config compliance monitoring, analyzing management events to infer resource configuration state changes across all member accounts.",
+   "Deploy AWS Config individually in each member account using CloudFormation StackSets, creating cross-account IAM roles that grant the security account read and write access to Config resources.",
+   "Enable trusted access for AWS Config in AWS Organizations and designate the security account as the delegated administrator.",
+   "Share Config rules from the management account to member accounts using AWS Resource Access Manager (RAM), then create a Config aggregator in the security account to collect compliance results."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-47",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company stores VPC Flow Logs in S3 partitioned by account, Region, and date. When analysts query the data with Amazon Athena, they must frequently run MSCK REPAIR TABLE or Glue Crawlers to discover new partitions, causing delays. How can they eliminate partition management overhead?",
+  "explanation": "Partition projection allows Athena to calculate partition values at query time from defined patterns, eliminating the need for partition metadata in the Glue Data Catalog entirely. This is particularly effective for time-series data like VPC Flow Logs where partitions follow a predictable hierarchical pattern (account/region/year/month/day). It reduces query planning time and eliminates the operational overhead of crawlers, Lambda functions, or manual partition management. Reference: https://docs.aws.amazon.com/athena/latest/ug/partition-projection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use Athena partition projection with key patterns matching the S3 paths.",
+   "Convert the VPC Flow Log data from its default format to compressed Parquet using a Glue ETL job, then create a new Athena table pointing to the Parquet output for faster query execution.",
+   "Use a CloudWatch Events rule to trigger a Lambda function whenever new S3 prefixes appear, calling the Glue BatchCreatePartition API to register each new partition in the Data Catalog.",
+   "Create a scheduled Glue Crawler that runs every hour to scan the S3 prefix hierarchy, automatically discover new date and Region partitions, and register them in the Glue Data Catalog."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-121",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which AWS service is NOT a native integration that sends findings to Security Hub?",
+  "explanation": "AWS CloudTrail is not a native integration that sends findings directly to Security Hub. GuardDuty, Inspector, and Macie are native AWS security services that automatically send their findings to Security Hub. CloudTrail provides logging of API calls but doesn't generate security findings in ASFF format for Security Hub. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-findings-providers.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS CloudTrail",
+   "Amazon Inspector",
+   "Amazon Macie",
+   "Amazon GuardDuty"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-68",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "An organization wants to query Security Lake data using Athena to investigate security incidents. They notice OCSF-formatted data has different event classes (Authentication, Network Activity, File Activity). How do OCSF event classes benefit security investigations?",
+  "explanation": "OCSF event classes (Authentication, Network Activity, File Activity, Process Activity, etc.) provide standardized schemas with consistent field names and structures. This means an investigator can query for 'src_endpoint.ip' across CloudTrail authentication events, VPC Flow network events, and third-party security tool data without learning different field names for each source. This dramatically simplifies investigation queries and correlation. Event classes don't define severity, automatic correlation, or retention policies - they provide schema standardization. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/open-cybersecurity-schema-framework.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Event classes define retention periods for different data types, ensuring high-value authentication events are retained longer than low-value network flow logs",
+   "Event classes provide consistent field names and structures across different security sources",
+   "Event classes partition data by severity level (Critical, High, Medium, Low) enabling investigators to query only high-priority security events efficiently",
+   "Event classes automatically correlate related security events using machine learning, creating investigation timelines that link authentication events to subsequent network activity"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-44",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Account A (111111111111) needs to allow a Lambda function in Account B (222222222222) to invoke a Lambda function in Account A. The Lambda function in Account B has an execution role LambdaExecRole. What is the SIMPLEST approach that does NOT require Account B to assume a role in Account A?",
+  "explanation": "Lambda functions support resource-based policies that can grant cross-account access directly. By adding a policy statement to the Lambda function in Account A that specifies Account B's execution role ARN as the principal with the lambda:InvokeFunction action, Account B's Lambda function can invoke it directly without needing to assume a cross-account role. This is the simplest approach because it only requires a single policy change on the target function. Reference: https://docs.aws.amazon.com/lambda/latest/dg/access-control-resource-based.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "A resource-based policy on the function allowing Account B's role to invoke it.",
+   "Create an IAM role in Account A and grant Account B permission to assume it with lambda:InvokeFunction permissions.",
+   "Create a VPC peering connection between the two accounts and invoke the function via a VPC endpoint.",
+   "Use AWS Resource Access Manager to share the Lambda function with Account B."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-132",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which CloudWatch feature allows you to detect anomalies in metric patterns?",
+  "explanation": "CloudWatch Anomaly Detection uses machine learning to analyze metric data and create a model of expected values. It can then detect when metrics deviate from normal patterns, which is valuable for identifying unusual security-related activity. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Anomaly_Detection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "CloudWatch Insights for interactive log analysis",
+   "CloudWatch anomaly detection, using ML models",
+   "CloudWatch Alarms with static threshold configurations",
+   "CloudWatch Dashboards with custom visualization widgets"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-124",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What authentication options does Amazon Managed Grafana support for user sign-in?",
+  "explanation": "For user authentication and authorization, Amazon Managed Grafana can integrate with identity providers (IdPs) that support SAML 2.0 and also can integrate with AWS IAM Identity Center. Reference: https://docs.aws.amazon.com/grafana/latest/userguide/what-is-Amazon-Managed-Service-Grafana.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Only IAM users that sign in with long-term access keys",
+   "SAML 2.0 identity providers and IAM Identity Center",
+   "Only users and passwords stored in Grafana itself",
+   "OAuth 2.0 only, with no SAML support at all"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-32",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A network security team wants to identify which AWS services their EC2 instances are communicating with by analyzing VPC Flow Logs. They need to distinguish between traffic destined for S3, DynamoDB, and other AWS services without performing IP address lookups against published AWS IP ranges. What should the team configure?",
+  "explanation": "VPC Flow Logs version 5 introduced the pkt-dst-aws-service field, which directly identifies the AWS service associated with the destination IP address in each flow record. This eliminates the need for external IP range lookups or Lambda enrichment. The field provides values such as S3, DYNAMODB, and other AWS service identifiers. Using Lambda to query the AWS IP ranges file adds latency, cost, and complexity compared to the native field. Reference: https://docs.aws.amazon.com/vpc/latest/userguide/flow-log-records.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure VPC Flow Logs with a version 5 custom format that includes the pkt-dst-aws-service field.",
+   "Enable VPC Flow Logs in the default format and use AWS Lambda to enrich each flow record by querying the AWS IP address ranges JSON file to resolve service names.",
+   "Configure VPC Flow Logs to publish to CloudWatch Logs and create metric filters that match known AWS service IP ranges to identify service-specific traffic patterns.",
+   "Enable AWS Network Manager and use its built-in traffic analytics to automatically classify VPC traffic by destination AWS service name."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-115",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "When diagnosing security group vs NACL behavior in flow logs, what is a key difference?",
+  "explanation": "Security groups are stateful—responses to allowed traffic are allowed even if outbound rules don't permit it. NACLs are stateless—responses to allowed traffic are subject to NACL rules. This affects how you interpret REJECT records. Reference: https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-records-examples.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Flow logs never differ between security group and NACL denials",
+   "Security groups are stateful; NACLs are stateless",
+   "NACLs are stateful while security groups are stateless",
+   "They behave the same way, and both are stateful"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-71",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A healthcare application stores patient records in CloudWatch Logs. The security team needs to prevent accidental logging of Social Security Numbers, credit card numbers, and medical record numbers. Which approach provides this protection?",
+  "explanation": "CloudWatch Logs data protection policies use machine learning and pattern matching to detect sensitive data (PII, credentials, financial information) and automatically mask it when viewing logs in the console or via API. You can use AWS-managed data identifiers (for SSN, credit cards, etc.) and custom regex patterns. This protection is applied at query time, not during ingestion. Macie doesn't scan CloudWatch Logs. Encryption protects data at rest but doesn't mask sensitive content from authorized users. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/mask-sensitive-log-data.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable CloudWatch Logs encryption with AWS KMS and configure key policies to restrict decryption permissions only to users who require access to sensitive data",
+   "Configure AWS Macie to continuously scan CloudWatch Log Groups for sensitive data patterns and automatically redact matches by overwriting log events in place",
+   "Deploy an AWS Lambda function triggered by CloudWatch Logs Subscription Filters that scans log events for PII using Amazon Comprehend and publishes sanitized logs to a new log group",
+   "A CloudWatch Logs data protection policy with managed identifiers plus a custom regex identifier"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-17",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company has an on-premises Active Directory forest and wants to allow on-premises AD users to access AWS resources and applications while preventing AWS Managed Microsoft AD users from authenticating to on-premises resources. The trust relationship must minimize the security exposure of the on-premises directory. Which trust configuration should be established?",
+  "explanation": "A one-way forest trust where AWS Managed Microsoft AD trusts the on-premises AD forest allows on-premises users to authenticate to AWS-hosted resources and applications. The trust is directional, so AWS Managed Microsoft AD users cannot authenticate to on-premises resources, minimizing security exposure. A two-way trust would allow authentication in both directions, which violates the requirement. AD Connector proxies authentication but does not support all AWS Managed Microsoft AD features like seamless domain join. Reference: https://docs.aws.amazon.com/directoryservice/latest/admin-guide/ms_ad_setup_trust.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a one-way forest trust where the on-premises AD trusts the AWS Managed Microsoft AD domain, allowing AWS users to authenticate to on-premises resources.",
+   "Create an AD Connector pointing to the on-premises AD, which proxies authentication requests without creating a trust relationship between the directories.",
+   "Create a one-way forest trust where the AWS Managed Microsoft AD trusts the on-premises AD forest.",
+   "Create a two-way forest trust between AWS Managed Microsoft AD and on-premises AD, and use Group Policy Objects to restrict AWS users from accessing on-premises resources."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-50",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company enables Route 53 Resolver query logging for all VPCs in their account. They want to query the DNS logs using SQL to investigate suspicious domains over the past 90 days with minimal infrastructure management. Which log destination and query approach should they use?",
+  "explanation": "Route 53 Resolver query logging supports three destinations: CloudWatch Logs, S3, and Kinesis Data Firehose. CloudWatch Logs with Logs Insights provides a serverless, built-in query capability for structured log data without additional infrastructure. Logs Insights supports SQL-like queries on fields such as query name, response code, source VPC, and source ENI. Athena is not a direct destination for Resolver query logs; data would need to flow to S3 first. Reference: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-query-logs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Send Resolver query logs to Amazon OpenSearch Service and use its Discover interface for interactive, ad-hoc exploration of DNS query names, response types, and resolver endpoint activity.",
+   "Send logs to a CloudWatch Logs log group and use CloudWatch Logs Insights to run SQL-like queries on DNS query data including query names, response codes, and source IPs.",
+   "Send Resolver query logs to Amazon Kinesis Data Firehose, which buffers and delivers them in batches to an S3 bucket partitioned by date for visualization with Amazon QuickSight dashboards.",
+   "Send Resolver query logs to an S3 bucket and create an Athena table with manual partition management so analysts can write full SQL queries against 90 days of historical DNS resolution data."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-58",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "An application assumes Role A, then from Role A assumes Role B (role chaining). When assuming Role B, the maximum session duration is limited to 1 hour despite Role B being configured with a 12-hour maximum. Why is this happening?",
+  "explanation": "When using role chaining (assuming a role from credentials obtained by assuming another role), AWS STS limits the maximum session duration to 1 hour. This applies regardless of the maximum session duration configured on the target role and cannot be overridden by specifying DurationSeconds. The only way to use sessions longer than 1 hour is to assume the role directly from long-term credentials (IAM user) or from an EC2 instance profile. This security measure prevents indefinite credential escalation through role chains. Reference: https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Role B's trust policy includes a session duration condition that explicitly limits chained role assumptions to 1 hour, overriding the role's configured maximum when the caller is already using temporary credentials.",
+   "The DurationSeconds parameter was omitted in the AssumeRole API call for Role B, so STS applied the 1-hour default instead of using Role B's configured 12-hour maximum session duration.",
+   "Role A's own maximum session duration of 1 hour propagates to all downstream role assumptions in the chain, capping Role B's effective session to the same limit regardless of its independent configuration.",
+   "Role chaining limits sessions to 1 hour; assume Role B directly from other credentials."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-31",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Your security team received a GuardDuty finding of type AttackSequence:S3/CompromisedData with a critical severity. The finding describes a multi-stage attack involving credential discovery, S3 enumeration, and data exfiltration from a sensitive bucket. What does this finding type represent, and how should you prioritize it?",
+  "explanation": "GuardDuty Extended Threat Detection identifies attack sequences by correlating multiple activities across data sources that collectively indicate an in-progress attack. The AttackSequence finding type represents a critical-severity, multi-stage threat (such as credential compromise followed by data exfiltration) rather than a single anomalous event. These findings are always critical severity and require immediate investigation. GuardDuty generates them natively using AI/ML correlation - they are not imported from third-party tools. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/extended-threat-detection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "A single suspicious API call to an S3 bucket that should be treated as a medium-severity informational finding.",
+   "A correlated attack sequence in progress; Critical, investigate first.",
+   "A finding from a third-party integration that GuardDuty imported via the BatchImportFindings API.",
+   "A potential false positive generated by automated scanning tools that requires tuning the GuardDuty threat intelligence feed."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-04",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company uses Amazon GuardDuty and frequently receives findings for authorized penetration testing activities conducted by their internal red team from known IP addresses. These findings create noise and make it difficult for analysts to focus on genuine threats. The team needs to automatically suppress these expected findings without disabling GuardDuty detection. What should the team configure?",
+  "explanation": "GuardDuty suppression rules (also called auto-archive rules) automatically archive findings that match specified filter criteria such as source IP addresses. Archived findings are still generated and available for review but do not appear in the current findings view, reducing noise for analysts. Trusted IP lists prevent findings from being generated entirely, which could mask genuine threats if the red team infrastructure were compromised. Suppression rules preserve the detection while removing operational noise. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/findings_suppression-rule.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create GuardDuty suppression rules with filter criteria matching the red team source IP addresses.",
+   "Add the red team IP addresses to the GuardDuty trusted IP list, which prevents GuardDuty from generating any findings associated with traffic from those addresses.",
+   "Configure a Security Hub automation rule that automatically sets the workflow status to SUPPRESSED for findings originating from the red team known IP addresses.",
+   "Create an EventBridge rule that matches GuardDuty findings from the red team IP addresses and triggers a Lambda function to call the GuardDuty ArchiveFindings API."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-22",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company has deployed Amazon OpenSearch Service for centralized log analysis. They ingest VPC Flow Logs, CloudTrail logs, and application logs. The security team wants automated alerting when detection rules identify anomalous patterns like brute-force authentication attempts across their applications. Which OpenSearch Service feature should they use?",
+  "explanation": "OpenSearch Security Analytics is purpose-built for detecting security threats from log data. It supports pre-packaged and custom detection rules in Sigma format, which is an open standard for SIEM detection rules. These rules can identify patterns like brute-force authentication attempts, anomalous login patterns, and other security events. When a rule matches, Security Analytics generates findings and can trigger notifications. Cross-cluster search queries across domains but is not a detection engine. ISM manages index lifecycle, not security alerting. Reference: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/security-analytics.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "OpenSearch cross-cluster search to query authentication logs across multiple domains.",
+   "A Logstash pipeline with custom filters to count authentication failures and send alerts.",
+   "OpenSearch Index State Management (ISM) policies that send alerts based on index size.",
+   "OpenSearch Security Analytics with Sigma-based detection rules"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-123",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A dashboard shows a bucket with sensitivity score of 45. What does this indicate?",
+  "explanation": "Sensitivity score (0-100) indicates the estimated percentage of objects containing sensitive data. Macie calculates this through intelligent sampling during automated discovery. Higher scores warrant investigation. Reference: https://docs.aws.amazon.com/macie/latest/user/discovery-asdd-how-it-works.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The bucket received 45 access attempts from external principals this month",
+   "The bucket has 45 policy findings requiring remediation",
+   "About 45% of the bucket's objects hold sensitive data",
+   "45% of objects in the bucket are encrypted with customer-managed keys"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-92",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What is the typical attack pattern that Extended Threat Detection is designed to identify in EKS environments?",
+  "explanation": "Extended Threat Detection in EKS environments looks for multi-stage attacks such as: initial reconnaissance through Kubernetes API calls, privilege escalation through RBAC manipulation or privileged pod creation, followed by malicious activity like cryptomining or data exfiltration. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty-extended-threat-detection.html#extended-threat-detection-eks-clusters (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Outdated EKS versions vulnerable to known CVEs",
+   "API reconnaissance, privilege escalation, mining",
+   "Misconfigured security groups allowing external access",
+   "Direct pod deletion from unauthorized IP addresses"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-73",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A development team is building an LLM-powered chatbot. To align with OWASP Top 10 for LLM Applications security guidance, which combination of controls should they implement?",
+  "explanation": "OWASP Top 10 for LLM Applications identifies specific AI/ML risks: prompt injection, sensitive information disclosure, supply chain vulnerabilities, data poisoning, denial of wallet, and others. The correct controls address these LLM-specific threats: input sanitization (prompt injection), output filtering (data leakage), rate limiting (cost attacks), and training data access controls (poisoning). Traditional application security controls (WAF for SQL injection, Shield for DDoS) don't address LLM-specific attack vectors. Reference: https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/gensec02-bp01.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Input validation on the frontend, TLS encryption for data in transit, and CloudWatch monitoring for API call volumes to detect anomalies in usage patterns",
+   "WAF rules to block SQL injection attempts, Network ACLs to restrict inbound traffic, AWS Shield for DDoS protection, and Amazon Macie to scan model artifacts for PII",
+   "Prompt injection defenses, output filtering, rate limiting against denial of wallet, training data access control",
+   "VPC endpoints for private Bedrock access, KMS encryption for prompt history storage, IAM roles with least privilege, and AWS Config rules to audit model configurations"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-104",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Does Security Lake automatically transform data from natively supported AWS services to OCSF format?",
+  "explanation": "Yes, Security Lake automatically partitions incoming data from natively supported AWS services and converts it to Parquet format. It also transforms data from natively supported AWS services to the Open Cybersecurity Schema Framework (OCSF) open-source schema. This makes the data compatible with other AWS services and third-party providers without the need for post-processing. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/internal-sources.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, OCSF conversion applies only to third-party sources",
+   "Yes, but only for CloudTrail and VPC Flow Logs",
+   "No, you must build AWS Glue jobs to convert to OCSF",
+   "Yes, for natively supported AWS sources"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-51",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team is investigating potential data exfiltration from an EC2 instance. They need to analyze all network traffic leaving the instance, including the traffic direction and destination service information. Which VPC Flow Log configuration provides the necessary data?",
+  "explanation": "For investigating potential data exfiltration from a specific instance, ENI-level flow logs with a custom format provide the most targeted and useful data. Including flow-direction distinguishes inbound from outbound traffic, bytes reveals data volume, and pkt-dst-aws-service identifies whether traffic is going to AWS services or external destinations. The default format lacks flow-direction and pkt-dst-aws-service fields. Capturing only REJECT traffic would miss exfiltration attempts that were allowed through. Reference: https://docs.aws.amazon.com/vpc/latest/userguide/flow-log-records.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable VPC Flow Logs at the subnet level with the default format and a REJECT filter.",
+   "ENI-level flow logs with a custom format incl. flow-direction and pkt-dst-aws-service",
+   "Enable VPC Flow Logs with the default format at the instance level, delivering to an S3 bucket.",
+   "Enable default VPC Flow Logs at the VPC level, delivering to CloudWatch Logs, capturing all traffic."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-78",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team wants to analyze CloudTrail logs to identify API calls made from a specific IP address. Which approach would be most appropriate?",
+  "explanation": "Athena with CloudTrail logs is a powerful way to analyze AWS service activity. You create tables for CloudTrail log files (from the CloudTrail console or manually in Athena) and run SQL queries to identify trends and isolate activity by attributes such as source IP address or user. Reference: https://docs.aws.amazon.com/athena/latest/ug/cloudtrail-logs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use CloudWatch Logs Insights to search the logs in real-time",
+   "Use Amazon OpenSearch Service to index and search the log files",
+   "Query the CloudTrail files in S3 with Athena SQL, filtering on source IP",
+   "Use Amazon Redshift to load CloudTrail logs into a data warehouse and run complex joins"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-01",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company conducts regular penetration testing from a set of known IP addresses. These tests generate a large number of GuardDuty findings that overwhelm the security team's triage workflow. The team wants to prevent GuardDuty from generating findings for traffic originating from these known pen-test IP addresses entirely. What is the BEST approach?",
+  "explanation": "GuardDuty trusted IP lists prevent findings from being generated for traffic originating from the listed IP addresses. This differs from suppression rules, which still generate findings but auto-archive them. For known pen-test sources where no findings are desired at all, trusted IP lists are the correct mechanism. Threat lists are for marking IPs as malicious, not trusted. NACLs would block legitimate test traffic rather than suppressing GuardDuty findings. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_upload-lists.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Add the penetration testing IP addresses to a GuardDuty threat intelligence list and configure the threat list action to ignore rather than alert on traffic.",
+   "Configure a VPC Network ACL that blocks the pen-test IP addresses during non-testing periods so that GuardDuty does not observe the test traffic patterns.",
+   "Create GuardDuty suppression rules with a filter matching the pen-test source IP addresses to auto-archive the findings and remove them from active view.",
+   "Upload a trusted IP list to GuardDuty containing the penetration testing IP addresses so that GuardDuty skips finding generation for those sources."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-24",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team uses Amazon Athena to query CloudTrail logs stored in S3. Their queries scan terabytes of raw JSON data daily, resulting in slow performance and high costs. They want to optimize query performance and reduce costs while maintaining the ability to run ad-hoc security investigations on historical data. What should the team implement?",
+  "explanation": "Athena CTAS allows transforming raw JSON CloudTrail logs into optimized columnar formats like Apache Parquet with partitioning by date, region, or event source. Parquet provides columnar compression and predicate pushdown, dramatically reducing the amount of data scanned. Partition pruning further limits scans to relevant time ranges. CloudTrail does not natively deliver logs in ORC format, and migrating to Redshift introduces unnecessary infrastructure management for ad-hoc investigations. Reference: https://docs.aws.amazon.com/athena/latest/ug/ctas.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure CloudTrail to deliver logs directly in Apache ORC format to S3 and create Athena tables with projection-based partitioning on the delivery prefix.",
+   "Use Athena CTAS to convert the JSON logs into partitioned Parquet to scan less data.",
+   "Migrate all CloudTrail logs from S3 to Amazon Redshift Serverless, which provides columnar storage and automatic compression for faster analytical queries.",
+   "Enable Athena query result reuse caching and increase the DPU allocation for the Athena workgroup to improve query processing speed."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-120",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "After creating a VPC or Transit Gateway flow log, can you change its configuration?",
+  "explanation": "After you create a flow log, you cannot change its configuration or the flow log record format. You cannot associate a different IAM role or add/remove fields. Delete the flow log and create a new one with the required configuration. Reference: https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No; delete the flow log and create a new one",
+   "You can add fields to the custom format but not change the destination",
+   "You can change the destination but not the record format",
+   "Yes; you can update the destination, format, and IAM role at any time"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-82",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which of the following security standards is developed by AWS and focuses on security best practices regardless of sector or size?",
+  "explanation": "AWS Foundational Security Best Practices (FSBP) is developed by AWS and industry professionals. It provides a set of controls that detect when your AWS accounts and resources deviate from security best practices, along with prescriptive guidance about how to improve and maintain your security posture. It applies to organizations of any sector or size. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/fsbp-standard.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "CIS AWS Foundations Benchmark, developed by the Center for Internet Security",
+   "AWS Foundational Security Best Practices (FSBP)",
+   "PCI DSS, the Payment Card Industry Data Security Standard",
+   "NIST SP 800-53, a comprehensive security control framework"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-84",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team wants to automate responses to Macie findings and maintain a long-term archive. Where should findings be sent?",
+  "explanation": "Macie integrates with Security Hub (centralized findings), EventBridge (automation triggers), and optionally S3 (long-term storage of detailed results). CloudWatch/SNS/CloudTrail aren't direct Macie integration points. Reference: https://docs.aws.amazon.com/macie/latest/user/findings.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "SNS for immediate notification with S3 configured as a dead-letter queue for archival",
+   "CloudWatch Logs for archival with automatic response via CloudWatch Alarms",
+   "Security Hub to manage, EventBridge to automate, S3 to archive",
+   "CloudTrail for audit logging with Lambda triggers for automated remediation"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-21",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A Security Analyst at your company discovers that an AWS access key has been posted on a public GitHub repository. The key ID begins with ASIA. The analyst needs to determine the scope of the compromise and take appropriate remediation steps. What is the MOST important first step the analyst should take?",
+  "explanation": "The ASIA prefix identifies the key as a short-term temporary credential from AWS STS (unlike AKIA, which indicates long-term IAM user credentials). The most important first step is to examine the sessionIssuer element in CloudTrail logs to identify how the temporary credential was generated — whether via AssumeRole, GetFederationToken, or GetSessionToken — and which IAM role or user is the source. Deleting or rotating through the IAM console does not apply to STS temporary credentials. Rotating all access keys is overkill and does not address the actual source. Waiting for expiration ignores the need to identify and secure the underlying principal that generated the credential. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/compromised-creds.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Immediately delete or rotate the key via the IAM console since it's associated with an IAM user.",
+   "Wait for the key to expire since it's a long-term credential that will eventually become invalid.",
+   "Rotate all IAM user access keys in the account as a precautionary measure.",
+   "Check sessionIssuer in CloudTrail to see how the temporary credential was obtained."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-49",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A SOC team receives thousands of Security Hub findings daily. They want to automatically suppress all findings from sandbox accounts and auto-set findings with CRITICAL severity to a NOTIFIED workflow status, without writing any custom code. Which feature provides this capability?",
+  "explanation": "Security Hub automation rules allow you to automatically update or suppress findings based on defined criteria such as account ID, severity, resource type, or finding title. Rules can change the workflow status, add notes, or suppress findings without writing any custom code, Lambda functions, or EventBridge rules. This is a native, codeless feature designed to reduce SOC operational toil in high-volume environments. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/automation-rules.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create EventBridge rules that match Security Hub finding events by account and severity, then invoke Lambda functions to call the BatchUpdateFindings API and update workflow status.",
+   "Create Security Hub automation rules that match findings based on account ID and severity criteria, and automatically update workflow status or suppress findings.",
+   "Use Security Hub custom insights to build filtered views grouped by account ID and severity, then select matching findings in bulk and manually change workflow statuses through the console.",
+   "Create AWS Config custom rules that evaluate Security Hub finding severity labels and trigger SSM Automation documents to update finding workflow status through cross-service API calls."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-36",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team receives a GuardDuty finding indicating that an EC2 instance may be compromised. They want GuardDuty to automatically scan the instance EBS volumes for malware without installing any antivirus agents on the instance and without affecting the running workload. Which feature provides this capability?",
+  "explanation": "GuardDuty Malware Protection performs agentless malware scanning by creating snapshots of the affected EC2 instance EBS volumes and analyzing them in an isolated AWS-managed environment. This approach does not require installing agents on the instance and has no impact on the running workload. The scanning occurs automatically when certain GuardDuty findings are generated. Inspector provides vulnerability scanning rather than malware detection, and Detective provides investigation tools rather than malware scanning. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/malware-protection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable GuardDuty Malware Protection.",
+   "Configure AWS Systems Manager to run an on-demand antivirus scan document on the affected EC2 instance when triggered by a GuardDuty finding through EventBridge.",
+   "Enable Amazon Detective malware analysis, which performs automated forensic scanning of EBS volumes associated with GuardDuty findings.",
+   "Enable Amazon Inspector deep inspection for EC2, which automatically scans EBS volumes for malware signatures when a GuardDuty finding is generated."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-72",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company wants continuous visibility into sensitive data across all S3 buckets, plus the ability to run deep scans on specific high-risk buckets. What Macie features address this?",
+  "explanation": "Automated sensitive data discovery continuously samples across your S3 estate. Sensitive data discovery jobs provide targeted, scheduled analysis of specific buckets you define for deeper inspection. Reference: https://docs.aws.amazon.com/macie/latest/user/data-classification.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Automated discovery for ongoing sampling, plus targeted discovery jobs",
+   "Real-time monitoring for continuous visibility, plus batch scanning for targeted deep analysis",
+   "Continuous discovery for all buckets, plus enhanced discovery for specific bucket deep analysis",
+   "Active mode for continuous scanning, plus passive mode for on-demand detailed analysis"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-60",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "The operations team uses AWS Systems Manager OpsCenter for incident management. They want critical Security Hub findings to automatically create OpsItems in OpsCenter with minimal configuration. What is the SIMPLEST approach?",
+  "explanation": "Systems Manager OpsCenter has a native integration with Security Hub. When enabled, OpsCenter automatically creates OpsItems from Security Hub findings based on configurable severity thresholds. This requires no custom code, Lambda functions, or EventBridge rules. The OpsItems include finding details and can be assigned, tracked, and managed through the standard OpsCenter workflow. Reference: https://docs.aws.amazon.com/systems-manager/latest/userguide/OpsCenter-integrate-with-security-hub.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a Lambda function that polls Security Hub findings every 5 minutes using the GetFindings API and creates corresponding OpsItems in Systems Manager OpsCenter via the CreateOpsItem API.",
+   "Enable the built-in Security Hub integration with OpsCenter in Systems Manager, which automatically creates OpsItems from Security Hub findings based on configurable severity filters.",
+   "Create an EventBridge rule matching Security Hub IMPORTED finding events that triggers a Step Functions state machine to format finding details and create OpsItems in OpsCenter programmatically.",
+   "Configure Security Hub custom actions that allow analysts to manually select findings in the console and push them to OpsCenter through an EventBridge target for ad-hoc incident tracking."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-52",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company stores sensitive customer data in multiple S3 buckets. They want to detect unauthorized access attempts, anomalous data access patterns, and potential data exfiltration from their S3 buckets using a managed threat detection service. Which feature should they enable?",
+  "explanation": "GuardDuty S3 Protection uses CloudTrail S3 data events combined with machine learning to identify threats such as anomalous data access patterns, S3 API calls from unusual locations, and access from known malicious IP addresses. It detects credential exfiltration and privilege escalation related to S3 without requiring custom metric filters or Lambda functions. Macie focuses on data classification and sensitive data discovery, not real-time threat detection from API activity patterns. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/s3-protection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure Amazon Macie with automated sensitive data discovery jobs that scan S3 objects for PII and flag buckets with unusual access frequency as potential exfiltration targets.",
+   "Deploy a scheduled Lambda function that queries S3 server access logs, correlates access patterns against a baseline, and publishes anomaly alerts to an SNS topic for the security team.",
+   "Enable CloudTrail data events for S3 and create CloudWatch metric filters that trigger alarms on suspicious API patterns like bulk GetObject or DeleteObject calls from unfamiliar principals.",
+   "Enable GuardDuty S3 Protection."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-106",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which format does AWS Security Hub use to normalize and aggregate findings from different sources?",
+  "explanation": "AWS Security Hub uses the AWS Security Finding Format (ASFF) to normalize and aggregate findings. ASFF is a standard JSON format that eliminates the need for time-consuming data conversion efforts when processing findings from multiple sources. All integrated AWS services and third-party products send findings in ASFF format. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-findings-format.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "STIX/TAXII format",
+   "AWS Security Finding Format (ASFF)",
+   "JSON Web Token (JWT) format",
+   "Common Vulnerability Scoring System (CVSS)"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-53",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "An organization uses a third-party firewall appliance that generates security logs in a proprietary format. They want to include these logs in Amazon Security Lake alongside native AWS log sources for unified threat analysis. How should they integrate the third-party logs?",
+  "explanation": "Security Lake supports custom sources for integrating third-party security data. You register a custom source specifying a unique name and the OCSF event class. Security Lake provides an S3 location and role ARN for the custom source to deliver data. The data must be normalized into OCSF format and stored as Apache Parquet files. Writing directly to the Security Lake bucket without registering a custom source bypasses Security Lake's management, partitioning, and subscriber delivery mechanisms. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/custom-sources.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Stream the firewall logs to Amazon OpenSearch Service via Kinesis Data Firehose, then configure an OpenSearch pipeline that normalizes records and forwards them to Security Lake as a subscriber.",
+   "Configure an Amazon EventBridge partner integration with the firewall vendor to transform proprietary events into CloudTrail-compatible format and route them natively into Security Lake.",
+   "Register it as a Security Lake custom source and deliver OCSF Parquet data.",
+   "Convert the firewall logs to JSON format, map each field to the OCSF schema manually, and upload the normalized records directly to the Security Lake managed S3 bucket using the PutObject API."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-81",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which compliance framework standard in Security Hub is specifically designed for protecting Controlled Unclassified Information (CUI)?",
+  "explanation": "NIST SP 800-171 Revision 2 aligns with NIST security recommendations for protecting the confidentiality of Controlled Unclassified Information (CUI) in systems and organizations that aren't part of the U.S. federal government. CUI is sensitive information that doesn't meet government classification criteria but requires protection. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/standards-reference-nist-800-171.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "NIST SP 800-171 Revision 2",
+   "PCI DSS",
+   "CIS AWS Foundations Benchmark",
+   "NIST SP 800-53 Revision 5"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-48",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company uses IAM Identity Center (AWS SSO) with an external IdP (Okta). They need to grant developers temporary access to production accounts for troubleshooting, limited to 1 hour per session, with read-only permissions to EC2, RDS, and CloudWatch. How should they configure this?",
+  "explanation": "IAM Identity Center permission sets define the level of access that users and groups have in assigned AWS accounts. A permission set can include AWS managed policies, customer managed policies, or inline policies. The session duration can be configured between 1 and 12 hours (default is 1 hour). By assigning the permission set to the Developers group for the production accounts, developers can access production through the IAM Identity Center portal and receive temporary credentials that expire after the configured session duration. Reference: https://docs.aws.amazon.com/singlesignon/latest/userguide/permissionsetsconcept.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "A read-only permission set with a 1-hour session, assigned to the Developers group.",
+   "Configure Okta to issue SAML assertions with 1-hour session timeout and let developers assume roles directly via SAML federation.",
+   "Create a temporary IAM user in each production account with programmatic access keys that expire after 1 hour.",
+   "Create an IAM role in each production account with a 1-hour maximum session duration and manually share the role ARN with developers."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-126",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "When can you use an open domain access policy (no principal or IP restrictions)?",
+  "explanation": "If your domain is in a VPC or uses fine-grained access control, you can use an open domain access policy. Otherwise, your domain access policy must contain some restriction, either by principal or IP address, for security. Reference: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ac.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Never; OpenSearch always requires restrictive policies",
+   "In a VPC, or with fine-grained access control",
+   "Only when the domain uses Amazon Cognito authentication",
+   "Only for development domains"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-25",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company has enabled AWS Security Hub across all accounts in their organization. The compliance team needs to evaluate their AWS environment against the CIS AWS Foundations Benchmark while also being able to disable specific controls that do not apply to their environment. How should they configure Security Hub to meet this requirement?",
+  "explanation": "Security Hub supports multiple built-in security standards including CIS AWS Foundations Benchmark. Administrators can enable a standard and selectively disable individual controls that are not relevant. Custom standards cannot be created within Security Hub. Config conformance packs are separate and do not natively feed into Security Hub standards. Third-party tools can send findings but would not provide the integrated standard compliance view. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-standards.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable the CIS standard in Security Hub and disable the controls that do not apply.",
+   "Create a custom Security Hub standard that includes only the CIS controls relevant to the environment and deploy it across all member accounts.",
+   "Use AWS Config conformance packs with CIS templates and integrate the results into Security Hub using a custom EventBridge integration pipeline.",
+   "Deploy third-party CIS scanning tools on EC2 instances and forward the results to Security Hub using the BatchImportFindings API for aggregation."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-19",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A disaster recovery team needs to validate that their application can withstand an Availability Zone failure. They want to simulate the failure of an AZ by stopping EC2 instances and pausing Auto Scaling in a specific AZ, observe the application behavior, and automatically roll back if critical CloudWatch alarms trigger. Which approach should the team use?",
+  "explanation": "AWS Fault Injection Service (FIS) is purpose-built for chaos engineering experiments. FIS experiment templates support actions like stopping EC2 instances and pausing Auto Scaling in a specific AZ, with stop conditions that automatically halt the experiment when CloudWatch alarms breach thresholds. This provides controlled blast radius and automatic safety mechanisms. Custom Lambda solutions lack the built-in safety controls and experiment tracking that FIS provides natively. Reference: https://docs.aws.amazon.com/fis/latest/userguide/experiment-templates.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a Lambda function that terminates EC2 instances in the target AZ and suspends Auto Scaling processes, with a CloudWatch alarm trigger that re-launches instances if metrics breach thresholds.",
+   "An FIS experiment that stops instances in the AZ, with CloudWatch alarm stop conditions.",
+   "Configure AWS Application Recovery Controller to simulate an AZ failure by shifting traffic away from the affected AZ using routing controls, while monitoring readiness checks for automatic recovery.",
+   "Use AWS Systems Manager Automation to run a runbook that stops instances in the target AZ and creates a CloudWatch composite alarm that triggers a rollback runbook if the application becomes unhealthy."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-23",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A DevOps team writes CloudFormation templates and wants to validate them for syntax errors, incorrect resource property types, and unsupported resource attributes before deploying. They need a tool that runs as a pre-commit check in their local development environment. Which tool is designed specifically for this CloudFormation validation use case?",
+  "explanation": "cfn-lint is an open-source linter specifically designed for CloudFormation templates. It validates templates against the CloudFormation resource specification, catching syntax errors, incorrect property types, deprecated features, and unsupported attributes. It runs locally as a pre-commit hook or in CI pipelines. The validate-template CLI command only checks basic JSON/YAML syntax, not resource property types. CloudFormation Guard validates templates against custom policy rules, not the resource specification. Change sets require an AWS account and network connectivity. Reference: https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/validate-aws-cloudformation-templates-by-using-cfn-lint-and-cfn-guard.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use aws cloudformation validate-template CLI command, which checks template syntax and validates resource property types against the CloudFormation specification.",
+   "Use cfn-lint to validate templates against the CloudFormation resource specification, checking for syntax errors, incorrect property types, and unsupported attributes.",
+   "Deploy a CloudFormation change set in a sandbox account to identify errors during the planning phase without actually creating or modifying any infrastructure resources.",
+   "Run AWS CloudFormation Guard ( cfn-guard) to validate templates against policy rules, which verifies resource property values match organizational compliance requirements."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-112",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which IAM permissions are required to run Athena queries? (Select the most complete answer)",
+  "explanation": "Permissions for Athena include: (1) S3 locations where the data is stored, (2) metadata and resources in the AWS Glue Data Catalog (databases, tables), and (3) Athena API actions. All three are required to run queries successfully. Reference: https://docs.aws.amazon.com/athena/latest/ug/security-iam-athena.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Athena actions, S3 read access to data, and Glue access",
+   "Only athena:StartQueryExecution and athena:GetQueryResults",
+   "IAM Identity Center federation with no additional permissions",
+   "S3 and Glue permissions only; Athena API is public"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-99",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "In a resource-based domain access policy, what does the trailing '/*' in the Resource element indicate?",
+  "explanation": "The trailing /* in the Resource element is significant: resource-based policies apply only to the domain's subresources (indexes, OpenSearch APIs), not the domain configuration itself. Accessing the configuration API requires identity-based policies. Reference: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ac.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "It is required in every policy for cross-account access",
+   "It enables wildcard matching for all AWS resources",
+   "It covers the domain's subresources, not the domain",
+   "It grants access to the domain configuration API only"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-108",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which of the following is NOT a native AWS service from which Security Lake can collect log data?",
+  "explanation": "Security Lake natively collects data from: AWS CloudTrail (management and data events for S3 and Lambda), Amazon EKS Audit Logs, Route 53 resolver query logs, AWS Security Hub CSPM findings, Amazon VPC Flow Logs, and AWS WAFv2 Logs. CloudFront access logs are not listed as a native source, though custom sources can be configured. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/internal-sources.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS CloudTrail management and data events",
+   "Amazon CloudFront access logs",
+   "AWS WAFv2 Logs",
+   "Amazon VPC Flow Logs"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-40",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "An organization CISO requires that CloudTrail logging and AWS Config recording cannot be disabled or modified in any member account, including by account administrators. This must be enforced as a preventive control that cannot be overridden at the account level. Which approach enforces this requirement?",
+  "explanation": "Service Control Policies (SCPs) are the only mechanism that can restrict permissions for all IAM principals in member accounts, including account administrators. An SCP denying CloudTrail and Config modification actions prevents anyone in the member account from disabling these services, regardless of their IAM permissions. Config auto-remediation is a detective and corrective control that reacts after the fact, not a preventive control. CloudFormation stack policies can be modified by account administrators. Reference: https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure CloudTrail and Config as organization-level services managed from the management account, and remove IAM permissions for CloudTrail and Config APIs from all member account users.",
+   "Create AWS Config rules that monitor CloudTrail and Config status, with auto-remediation that re-enables them using an SSM Automation document if they are disabled.",
+   "An SCP that denies StopLogging, DeleteTrail and stopping or deleting the Config recorder.",
+   "Enable CloudTrail and Config in each account using CloudFormation StackSets with termination protection and stack policy that prevents deletion or modification of these resources."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-30",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security operations team has configured VPC Flow Logs to publish to CloudWatch Logs. They are investigating a network scanning incident and need to quickly identify the top source IP addresses generating the most rejected traffic across their VPCs over the past 24 hours. Which approach provides this analysis most efficiently?",
+  "explanation": "CloudWatch Contributor Insights is designed to analyze log data and identify the top contributors to a metric, making it ideal for finding the top source IP addresses generating rejected traffic. It provides real-time, continuously updated rankings without requiring manual query execution. While CloudWatch Logs Insights can run ad-hoc queries, Contributor Insights provides a persistent and auto-updating view. Exporting to S3 and using Athena introduces unnecessary latency and complexity for real-time analysis. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ContributorInsights.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "A Contributor Insights rule on the flow log group for REJECT, ranked by source address.",
+   "Create a CloudWatch Logs Insights query that parses the flow log data and computes the count of REJECT actions grouped by source address.",
+   "Configure Amazon Detective to ingest VPC Flow Logs and use the Detective console to visualize the top contributing IP addresses in the behavior graph.",
+   "Export the VPC Flow Logs from CloudWatch to S3, then use Amazon Athena to run SQL queries grouping rejected packets by source IP address."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-43",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company runs serverless workloads using AWS Lambda for payment processing. The security team is concerned about compromised Lambda functions making unexpected network connections to cryptocurrency mining pools or command-and-control servers. Which feature should they enable to detect this threat?",
+  "explanation": "GuardDuty Lambda Protection monitors network activity logs from Lambda functions to detect suspicious communication such as connections to known cryptocurrency mining pools or command-and-control servers. Inspector Lambda scanning analyzes code dependencies for vulnerabilities, not runtime network behavior. VPC Flow Logs require Lambda to be VPC-attached and need manual analysis rules. Network Firewall blocks traffic but does not provide detection findings for security investigation. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/lambda-protection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable Amazon Inspector Lambda standard scanning to analyze function code for network call patterns that match known malicious endpoint signatures.",
+   "Deploy AWS Network Firewall in the Lambda function's VPC with Suricata rules that block connections to cryptocurrency mining pools and C2 servers.",
+   "Enable Amazon GuardDuty Lambda Protection.",
+   "Configure VPC Flow Logs for the Lambda function's VPC and create CloudWatch metric filters to alert on connections to known malicious IP addresses."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-27",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A financial services company runs Amazon Aurora PostgreSQL databases containing sensitive customer data. The security team wants to detect anomalous login attempts such as logins from unusual IP addresses or failed authentication spikes without installing agents on database instances. Which AWS service provides this capability natively?",
+  "explanation": "GuardDuty RDS Protection monitors and profiles RDS login activity for Aurora databases using ML models to detect anomalous login behavior such as logins from unusual IPs without requiring agents. Inspector scans for software vulnerabilities, not login anomalies. Detective analyzes existing findings but does not directly monitor database authentication. CloudTrail captures API calls to the RDS service, not database-level authentication events. Reference: https://docs.aws.amazon.com/guardduty/latest/ug/rds-protection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable AWS CloudTrail data events for RDS and create CloudWatch Logs Insights queries to detect unusual login patterns from captured API activity.",
+   "Enable Amazon GuardDuty RDS Protection, which monitors Aurora login events and uses ML models to identify anomalous access patterns without agents.",
+   "Configure Amazon Detective with Aurora as a data source to build behavior graphs that identify unusual database login activity automatically.",
+   "Enable Amazon Inspector database scanning to monitor Aurora login patterns and generate findings for anomalous authentication behavior across all instances."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-83",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A compliance team needs to scan a specific bucket containing financial reports every week. What Macie feature should they use?",
+  "explanation": "Sensitive data discovery jobs (classification jobs) let you target specific buckets, prefixes, or objects. Configure them to run on a schedule (weekly) or one-time. You control scope, criteria, and timing for targeted analysis. Reference: https://docs.aws.amazon.com/macie/latest/user/discovery-jobs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure a CloudWatch Events rule to trigger Macie API calls weekly",
+   "Enable automated discovery with the bucket marked as high-priority",
+   "Enable continuous monitoring which automatically prioritizes compliance-tagged buckets",
+   "Create a sensitive data discovery job targeting the bucket with weekly scheduling"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-85",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A CISO asks what categories of sensitive data Macie can identify beyond credit cards and SSNs. What should you tell them?",
+  "explanation": "Macie detects multiple categories out of the box: PII (names, SSNs, passports), PHI (health records), financial data (cards, accounts), credentials (API keys, passwords). Custom identifiers extend detection to organization-specific patterns. Reference: https://docs.aws.amazon.com/macie/latest/user/managed-data-identifiers.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Macie focuses exclusively on financial data types like credit cards and bank account numbers",
+   "Macie only detects data types required by GDPR and cannot be extended for other categories",
+   "Macie detects whatever patterns you explicitly configure; there are no built-in categories",
+   "PII, PHI, financial data, credentials, plus custom patterns"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-07",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A financial services company wants to detect unusual spikes in AWS API activity that might indicate compromised credentials being used for reconnaissance or data exfiltration. The security team needs an automated mechanism that baselines normal API call patterns and alerts when significant deviations occur, without writing custom anomaly detection code. Which approach meets these requirements?",
+  "explanation": "CloudTrail Insights automatically analyzes management events to establish a baseline of normal API call patterns for your account. When it detects unusual activity volumes such as spikes in write or read API calls, it generates insight events without requiring custom anomaly detection code. This is specifically designed for detecting API activity anomalies like credential abuse reconnaissance. GuardDuty uses CloudTrail as a data source but focuses on specific threat types rather than general API volume anomalies. Reference: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-insights-events-with-cloudtrail.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Deploy Amazon GuardDuty with the CloudTrail data source enabled to detect all anomalous API call patterns using machine learning models.",
+   "Enable AWS Config with managed rules to monitor API call frequency and trigger Lambda functions when thresholds are exceeded.",
+   "Create CloudWatch Alarms with anomaly detection on CloudTrail log metric filters for each API action that requires monitoring.",
+   "Enable CloudTrail Insights events on the trail."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-34",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "An organization's CloudTrail data event costs have increased significantly due to high-volume kms:Decrypt and kms:Encrypt API calls from application workloads. The security team still needs to log all other data events but wants to exclude these specific KMS operations to reduce costs. How should they configure CloudTrail?",
+  "explanation": "CloudTrail advanced event selectors support exclusion filters that allow administrators to exclude specific data event sources such as KMS from logging. By excluding events where eventSource equals kms.amazonaws.com, the organization can reduce costs without losing visibility into other data events. Creating a separate trail still incurs costs. S3 lifecycle policies delete entire log files, not individual events. SCPs control IAM actions, not CloudTrail recording behavior. Reference: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use an S3 lifecycle policy on the CloudTrail log bucket to automatically delete log files that contain KMS encryption and decryption API call records.",
+   "Apply an SCP that prevents CloudTrail from recording KMS API calls by denying the cloudtrail:PutEventSelectors action for KMS-related operations.",
+   "Configure advanced event selectors on the trail to exclude KMS data events by specifying eventSource equals kms.amazonaws.com as an exclusion.",
+   "Create a separate CloudTrail trail that only captures KMS events and disable KMS data event logging on the primary trail to split the log volume."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-59",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Your organization has a custom security requirement: all RDS instances must have deletion protection enabled. There is no AWS managed Config rule for this specific check. How should you implement automated compliance checking?",
+  "explanation": "AWS Config custom rules allow you to define custom compliance checks using Lambda functions. The Lambda function receives the configuration item from Config when a resource is created or modified, evaluates it against your custom logic (in this case, checking if DeletionProtection is true), and reports the resource as COMPLIANT or NON_COMPLIANT. Config tracks compliance over time and can trigger automatic remediation for non-compliant resources. An IAM policy cannot enforce RDS configuration attributes; it can only control API permissions. Reference: https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config_develop-rules.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create an IAM policy that prevents launching RDS instances without deletion protection.",
+   "Use AWS Trusted Advisor to check RDS instances for deletion protection settings.",
+   "Create a CloudWatch Events rule that monitors RDS API calls and triggers a Lambda function to check deletion protection.",
+   "A Config custom rule backed by Lambda that checks DeletionProtection."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-95",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "When using Security Hub with AWS Organizations, which account can designate the delegated administrator?",
+  "explanation": "Only the organization management account can designate a delegated administrator for Security Hub. Once designated, the delegated administrator can enable Security Hub for member accounts, manage central configuration, and view findings from all member accounts across the organization. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/designate-orgs-admin-account.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Any account in the organization that has been granted appropriate permissions",
+   "Any account with SecurityHubFullAccess policy attached to its IAM users or roles",
+   "Only accounts with administrator IAM role that have been explicitly authorized",
+   "Only the organization management account"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e1-11",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "During a security incident, a security analyst discovers multiple GuardDuty findings across different AWS accounts and services that appear to be related to the same threat actor. The analyst needs to visualize how these findings are connected and understand the attack chain across IAM users, EC2 instances, and S3 buckets involved. Which service provides this correlation capability?",
+  "explanation": "Amazon Detective finding groups automatically correlate related security findings from GuardDuty across multiple accounts and services. Detective uses graph analysis to identify connections between affected resources such as IAM users, EC2 instances, and S3 buckets, presenting the attack chain as a visual group. This provides cross-service and cross-account correlation without manual linking. Security Hub can aggregate findings but does not automatically correlate them into attack chain visualizations. Reference: https://docs.aws.amazon.com/detective/latest/userguide/finding-groups-about.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable Amazon Security Lake and use Athena queries to join findings from different accounts based on common attributes like source IP and user identity.",
+   "Configure Security Hub with cross-account aggregation and use the Related Findings feature to manually link findings that share common indicators of compromise.",
+   "Use Amazon Detective finding groups.",
+   "Deploy Amazon OpenSearch Security Analytics with correlation rules that match findings from different accounts based on shared IP addresses, IAM principals, and timestamps."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-16",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company receives thousands of Security Hub findings daily across 50 AWS accounts. The security operations team struggles to identify the most impactful findings. They need a prioritized view that shows findings grouped by resource type where the severity is CRITICAL, filtered to only production accounts tagged with env:production. What should the team configure?",
+  "explanation": "Security Hub custom insights allow creating filtered and grouped views of findings based on attributes such as severity label, resource tags, and account IDs. By configuring a custom insight with appropriate filters and grouping by resource type, the team gets a prioritized dashboard directly within Security Hub. Custom insights are purpose-built for this use case and require no additional infrastructure. Automation rules modify findings but do not provide the analytical grouping view needed for prioritization. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-custom-insights.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Set up an EventBridge rule to capture CRITICAL findings, enrich them with account tags using Lambda, and publish prioritized reports to an SNS topic.",
+   "Configure a CloudWatch dashboard that queries Security Hub findings using CloudWatch Logs Insights and creates widgets filtered by severity and account tags.",
+   "A Security Hub custom insight for CRITICAL and tag env:production, grouped by resource type.",
+   "Create a Security Hub automation rule that moves CRITICAL findings from production accounts into a separate findings collection for manual review."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-69",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security team wants to detect when developers accidentally log AWS access keys, database passwords, or API tokens in CloudWatch Logs across hundreds of log groups. The solution must provide alerts when sensitive data is detected. Which approach is most efficient?",
+  "explanation": "CloudWatch Logs data protection policies provide purpose-built capability for detecting sensitive data including credentials (AWS keys, API tokens, passwords) using AWS-managed data identifiers. When configured in audit mode, they can publish findings to EventBridge for automated alerting. Applying policies at scale via Organizations is efficient. Lambda with subscription filters creates operational overhead and doesn't scale well. Macie doesn't scan CloudWatch Logs directly. Secrets Manager rotation doesn't detect logging of credentials. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/protect-sensitive-log-data-types.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable Amazon Macie with custom data identifiers for credential patterns, configure it to scan CloudWatch Logs on a schedule, and create findings for detected secrets",
+   "An account-level data protection policy with managed credential identifiers, sending findings to EventBridge",
+   "Use AWS Secrets Manager to rotate all credentials automatically, then configure CloudWatch Logs Insights queries to search for old credential patterns on a schedule",
+   "Deploy a Lambda function triggered by CloudWatch Logs Subscription Filters that uses regex patterns to scan for credential patterns, then publishes alerts to SNS when matches are found"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-15",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security operations team in Account A needs to receive and analyze CloudWatch Logs from application workloads running in Accounts B and C. They want a near-real-time streaming solution that delivers logs from the source accounts to the central monitoring account without deploying additional infrastructure. Which approach provides this cross-account log streaming?",
+  "explanation": "CloudWatch Logs subscription filters support cross-account log streaming by sending log events in near-real-time to a destination in another account, such as a Kinesis Data Stream, Kinesis Data Firehose, or Lambda function. This requires setting up a destination in the receiving account and configuring subscription filters in the source accounts. Cross-account observability provides a read-only console view but does not stream data for processing. S3 export is batch-based, not near-real-time. CloudTrail captures API calls, not application log data from CloudWatch Logs. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CrossAccountSubscriptions.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable CloudWatch cross-account observability in Accounts B and C with Account A as the monitoring account, then access log groups from Account A's CloudWatch console.",
+   "Create CloudWatch Logs cross-account subscription filters in Accounts B and C that stream log events to a destination in Account A such as a Kinesis Data Stream or Lambda.",
+   "Configure S3 export tasks on each log group in Accounts B and C to deliver log data to a central S3 bucket in Account A, then query the exported data using Athena.",
+   "Use AWS CloudTrail organization trails to aggregate all log data from Accounts B and C into Account A, since CloudTrail captures CloudWatch Logs events for centralized analysis."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-103",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What happens to existing findings when a Region becomes a linked Region in cross-Region aggregation?",
+  "explanation": "Any findings that existed in a Region at the time it becomes a linked Region will NOT be replicated to the home Region unless there is an update to the finding. Once a Region is linked, there will be a difference in findings between the home Region and linked Region until findings are updated or age out. New findings are replicated immediately. Reference: https://docs.aws.amazon.com/securityhub/latest/userguide/security-hub-region-aggregation.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "They are archived in both Regions and marked as historical data",
+   "They are automatically deleted from the linked Region to prevent duplication",
+   "They are only replicated if there is an update to the finding",
+   "They are immediately replicated to the home Region upon linking"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-65",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A fintech startup is building an LLM application that processes financial documents. To mitigate OWASP LLM risks, they implement input sanitization. An attacker attempts prompt injection by embedding instructions in a PDF document. Which additional control from OWASP Top 10 for LLM should they implement?",
+  "explanation": "Even with input sanitization, attackers can embed instructions in document content that the LLM processes. Insecure Output Handling (OWASP LLM04) addresses this by treating all LLM outputs as potentially unsafe and implementing validation/sanitization before using outputs in downstream systems. This creates defense-in-depth. Training data poisoning (LLM03) relates to model training, not inference. DoS protection (LLM06) addresses availability, not injection. Supply chain (LLM05) addresses component risks, not prompt injection. Reference: https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/gensec02-bp02.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Model Denial of Service protection by implementing rate limiting and request throttling on the document processing API",
+   "Output handling controls that validate and sanitize all LLM output",
+   "Training Data Poisoning detection by validating all documents against known good patterns before processing them through the LLM",
+   "Supply Chain Vulnerabilities mitigation by scanning all third-party libraries and model artifacts for known vulnerabilities"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-56",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A security engineer is configuring AWS Security Lake to collect logs from multiple AWS services. They want to ensure they're not creating duplicate logging configurations. Which statement is TRUE about collecting data from AWS services in Security Lake?",
+  "explanation": "AWS Security Lake collects data from supported AWS services (CloudTrail, VPC Flow Logs, Route 53 Resolver query logs, Security Hub findings, EKS audit logs, WAF logs) through an independent stream of events. You do not need to pre-configure logging in each source service — Security Lake taps into them directly. It converts collected data into OCSF format and stores it as Parquet in your Security Lake S3 bucket. AWS Config rules are not involved in log collection, and custom Lambda functions are only needed for third-party or non-native data sources, not for supported AWS services. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/internal-sources.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "You must first enable CloudTrail logging, VPC Flow Logs, and Route 53 query logs in each source account before Security Lake can collect them.",
+   "Security Lake creates AWS Config rules in each member account to collect configuration data and transforms it into OCSF format.",
+   "It collects data from supported services itself; you do not configure logging separately.",
+   "You must create custom Lambda functions to extract logs from CloudWatch Logs and send them to Security Lake's S3 bucket."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-129",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which AWS service can CloudTrail deliver log files to for real-time monitoring?",
+  "explanation": "CloudTrail can deliver log files to Amazon CloudWatch Logs for real-time monitoring and alerting. You can create metric filters and alarms to detect specific API calls or patterns, enabling rapid response to security events. Reference: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/send-cloudtrail-events-to-cloudwatch-logs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Lambda functions only for automated processing",
+   "Amazon SQS queues only for decoupled processing",
+   "Amazon CloudWatch Logs, for monitoring and alarms",
+   "Amazon Kinesis Data Streams only for log processing"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-94",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Which service does Athena integrate with to provide a persistent metadata store for tables and databases?",
+  "explanation": "Athena integrates with the AWS Glue Data Catalog, which offers a persistent metadata store for your data in S3. This allows you to create tables and query data in Athena based on a central metadata store available throughout your AWS account, integrated with ETL and data discovery features. Reference: https://docs.aws.amazon.com/athena/latest/ug/when-should-i-use-ate.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Amazon RDS for schema storage",
+   "Amazon DocumentDB for document schemas",
+   "The AWS Glue Data Catalog",
+   "DynamoDB for table definitions"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-101",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What does the AWS Well-Architected OpenSearch lens recommend for protecting access to sensitive data?",
+  "explanation": "Secure access to sensitive data using advanced security controls. Use index, document, or field-level security to limit access to specific indices, documents, or fields. Implement least privilege with IAM policies or fine-grained access control. Reference: https://docs.aws.amazon.com/wellarchitected/latest/amazon-opensearch-service-lens/security.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Disabling OpenSearch Dashboards to prevent access",
+   "Index-, document- or field-level security",
+   "Encryption at rest alone, with no access limits",
+   "Only VPC security groups, with no other controls"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-45",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "Your organization has deployed Amazon Security Lake and wants to grant a third-party SIEM tool access to consume security events. The SIEM tool needs to receive events in near-real-time as they are ingested into Security Lake. How should you configure subscriber access for this use case?",
+  "explanation": "For near-real-time consumption, Security Lake supports subscriber data access, which notifies the subscriber via an SQS queue (or HTTPS endpoint) when new data is available in the S3 bucket. The subscriber then retrieves the data directly from S3. This is the recommended pattern for SIEM integrations that need near-real-time event ingestion. Query access subscribers use Athena for ad-hoc queries and are better suited for on-demand analysis rather than continuous streaming. Reference: https://docs.aws.amazon.com/security-lake/latest/userguide/subscriber-management.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a subscriber with data access that receives event notifications via SQS and retrieves new objects from the S3 bucket.",
+   "Create a data access subscriber that queries the Security Lake S3 bucket directly using Athena.",
+   "Create a query access subscriber and schedule automated Athena queries every 5 minutes.",
+   "Configure an S3 event notification on the Security Lake bucket to trigger a Lambda function that forwards events to the SIEM."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e1-117",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What region requirement exists when creating a Resolver query logging configuration?",
+  "explanation": "The query logging configuration must be in the same Region where you created the VPCs you want to log. If you have VPCs in multiple Regions, you must create at least one query logging configuration for each Region. Reference: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-query-logging-configurations-managing.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Any Region at all, because the logs flow globally",
+   "Only us-east-1, which serves every other Region",
+   "The same Region as the VPCs; create one per Region",
+   "The Region of the destination; the VPC Region does not matter"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e1-118",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "What AWS service can you use to automatically respond to Config compliance changes?",
+  "explanation": "Amazon EventBridge receives Config compliance change events, allowing you to trigger automated responses like Lambda functions, Step Functions, or SNS notifications when resources become non-compliant. Reference: https://docs.aws.amazon.com/config/latest/developerguide/monitor-config-with-cloudwatchevents.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Step Functions with state machines that periodically query Config API endpoints",
+   "Amazon EventBridge with rules matching Config compliance change event patterns",
+   "AWS Lambda with scheduled CloudWatch Events rules polling for compliance status changes",
+   "Amazon SNS with filter policies that route compliance notifications to subscribers"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e1-38",
+  "domain": "Detection",
+  "skill": "1.x",
+  "question": "A company currently uses SSH bastion hosts in public subnets to access EC2 instances in private subnets. The security team wants to eliminate bastion hosts to reduce attack surface while maintaining the ability to access instances for troubleshooting. All sessions must be logged. What should they implement?",
+  "explanation": "Systems Manager Session Manager provides secure shell access to EC2 instances without requiring bastion hosts, SSH keys, or inbound security group rules. Traffic is encrypted using TLS and routed through the SSM service endpoints (via VPC endpoints for private instances). All session activity can be logged to S3 and CloudWatch Logs for audit purposes, including full session data capture. This eliminates the bastion host attack surface entirely. EC2 Instance Connect still requires port 22 to be open in the security group. Reference: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure a VPN connection to the VPC and use SSH directly to private instances, logging sessions via CloudTrail.",
+   "Deploy AWS Cloud9 environments pre-configured for accessing production instances.",
+   "Use EC2 Instance Connect to establish SSH connections through the AWS console without bastion hosts.",
+   "Deploy AWS Systems Manager Session Manager."
+  ],
+  "correct": [
+   3
+  ]
+ }
+]

@@ -1,0 +1,2146 @@
+[
+ {
+  "id": "scs-e5-57",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An application references KMS keys by ARN. A key needs to be rotated manually to new key material. How can this be done without updating the application?",
+  "explanation": "Key aliases are friendly names (alias/my-key) that point to KMS keys. Update the alias to point to a different key without changing application code. Note: if using ARNs directly, you'd need to update to use alias ARNs instead. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/kms-alias.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create the new key with the same key ID as the old key to maintain the same ARN",
+   "Enable automatic rotation which replaces the key ARN transparently",
+   "Use an alias and point it to the new key (apps must use the alias)",
+   "Import new key material into the existing key, which doesn't change the key ID or ARN"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-114",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What types of data can be encrypted at rest in Amazon EMR using security configurations?",
+  "explanation": "Amazon EMR security configurations allow you to encrypt both: 1) EMRFS data in S3 (using SSE or CSE), and 2) Data on local disks including HDFS data on instance store volumes and EBS-attached storage. You can choose to encrypt one, both, or neither based on your requirements. Reference: https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-data-encryption-options.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "EMRFS data in S3, local disk data and EBS volumes",
+   "EMRFS data in S3 and HDFS data on local disks; EBS encryption requires EC2-level configuration",
+   "Only EMRFS data in S3 can be encrypted; local disk and EBS volumes require separate configuration",
+   "Only local disk and EBS volumes; S3 encryption must be configured directly in S3 bucket policies"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-113",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An ACM certificate was validated using email. What happens when renewal time approaches?",
+  "explanation": "Email-validated certificates require responding to renewal emails. DNS-validated certificates renew automatically if the CNAME record exists. This is why DNS validation is preferred for automation. Reference: https://docs.aws.amazon.com/acm/latest/userguide/managed-renewal.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "ACM automatically renews without any action since the initial validation proved ownership",
+   "ACM revokes the certificate and requires a completely new certificate request",
+   "ACM automatically converts email validation to DNS validation for seamless renewal",
+   "ACM sends renewal emails to domain contacts requiring a response to complete renewal"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-121",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Who is responsible for the availability and durability of imported key material?",
+  "explanation": "The customer is responsible for the availability and durability of imported key material. AWS KMS keeps imported material highly available while in use, but does NOT maintain it at the same durability level as AWS-generated keys. You must maintain external copies of your imported key material to reimport if deleted or expired. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys-considerations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS KMS maintains the same availability and durability guarantees as AWS-generated keys through redundant storage",
+   "The customer is responsible; AWS KMS does not maintain imported key material at the same durability level",
+   "Shared responsibility: AWS maintains availability while customers ensure durability through external backup copies",
+   "AWS KMS for availability during active use; customers for durability if key material expires or is deleted"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-109",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Which AWS service should you enable for AWS Private CA to create an audit trail of API calls?",
+  "explanation": "AWS recommends enabling CloudTrail logging before creating and operating a Private CA. CloudTrail captures a history of all API calls including who made them, source IP addresses, and timestamps. This provides audit trails for CA management, certificate issuance, and revocation operations. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/ca-best-practices.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Config to record all configuration changes to certificate authorities and issued certificates",
+   "Amazon CloudWatch Logs to capture certificate request and validation events for compliance reporting",
+   "AWS Security Hub to aggregate certificate authority security findings and compliance violations",
+   "AWS CloudTrail to log all API operations including CA creation, certificate issuance, and revocation"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-37",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company stores sensitive data in S3 and wants to ensure that all API requests to the bucket use HTTPS. Requests over unencrypted HTTP should be denied. Which bucket policy approach enforces this?",
+  "explanation": "The aws:SecureTransport condition key evaluates to true for TLS/HTTPS requests and false for HTTP. A bucket policy Deny statement with this condition blocks all unencrypted requests regardless of the caller's permissions. This is a CIS AWS Foundations Benchmark recommendation for data-in-transit protection. SSE-S3 protects data at rest, not in transit. CloudFront HTTPS only protects the viewer-to-CloudFront connection, not direct S3 API access. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure SSE-S3 default encryption on the bucket with a bucket policy requiring the x-amz-server-side-encryption header, which ensures data is encrypted and implicitly enforces HTTPS for all API calls.",
+   "Enable S3 Transfer Acceleration on the bucket, which negotiates optimized TLS connections through CloudFront edge locations and implicitly rejects any non-HTTPS upload or download requests.",
+   "Add a Deny statement with the condition \"Bool\": {\"aws:SecureTransport\": \"false\"}, which rejects any request not made over a TLS/HTTPS connection regardless of the caller's IAM permissions.",
+   "Place a CloudFront distribution with an HTTPS-only viewer protocol policy in front of the S3 bucket origin, ensuring viewers connect over TLS while CloudFront handles origin requests internally."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-12",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Your company has an organization trail in CloudTrail that logs all API activity. Due to the high volume of KMS API calls (millions per day from S3 and EBS encryption), you're incurring significant CloudTrail storage costs. Management wants to reduce costs by excluding KMS events while maintaining audit capability for all other services. What should you do?",
+  "explanation": "To exclude AWS KMS events from a CloudTrail trail, use the ExcludeManagementEventSources parameter: Configuration: { \"ExcludeManagementEventSources\": [\"kms.amazonaws.com\"] } This excludes all AWS KMS events from the trail, significantly reducing volume and costs for KMS-heavy workloads (S3 encryption, EBS encryption, etc. generate many KMS API calls). Important considerations: This setting is applied at the trail level; You lose audit visibility into KMS API calls (who accessed which keys, when); For compliance, you may need to keep KMS events despite costs; You can still use CloudWatch metrics to monitor KMS without full CloudTrail logs Option \"Create an S3 lifecycle policy on the...\" is incorrect because S3 lifecycle policies can't filter by JSON content (and you'd lose non-KMS events in the same log files). Option \"Disable CloudTrail for the entire organization and...\" creates operational complexity. Option \"Use AWS Config to track KMS key...\" is incorrect because AWS Config tracks configuration, not API activity. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/logging-using-cloudtrail.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable the ExcludeManagementEventSources parameter in the trail configuration with value kms.amazonaws.com to exclude all KMS events.",
+   "Use AWS Config to track KMS key configuration changes instead of CloudTrail, then disable KMS logging in CloudTrail.",
+   "Disable CloudTrail for the entire organization and enable individual trails per account excluding KMS, then aggregate logs manually.",
+   "Create an S3 lifecycle policy on the CloudTrail bucket to delete logs with eventSource: \"kms.amazonaws.com\" immediately after delivery."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-78",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An application uploads objects to S3 and needs to verify encryption was applied. Which response header confirms server-side encryption?",
+  "explanation": "S3 returns x-amz-server-side-encryption in responses. Values include 'AES256' (SSE-S3), 'aws:kms' (SSE-KMS), or 'aws:kms:dsse' (DSSE-KMS). For SSE-C, the header isn't returned but encryption occurs server-side. Reference: https://docs.aws.amazon.com/AmazonS3/latest/API/API_PutObject.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "x-amz-server-side-encryption showing AES256 or aws:kms",
+   "x-amz-encryption-status returning 'encrypted' or 'unencrypted' status",
+   "x-amz-meta-encryption custom metadata set by the S3 encryption process",
+   "Content-Encoding header showing 'encrypted' as the encoding type"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-127",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Where does AWS Private CA include the OCSP responder URL when OCSP is enabled?",
+  "explanation": "When OCSP is enabled for a CA, AWS Private CA includes the URL of the OCSP responder in the Authority Information Access (AIA) extension of each new certificate. This allows clients like web browsers to query the responder and determine certificate trust status. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/revocation-setup.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "In the CRL Distribution Points extension alongside traditional revocation list locations",
+   "In the Key Usage extension indicating that the certificate supports OCSP validation",
+   "In the Subject Alternative Name (SAN) extension of each certificate for client discovery",
+   "In the Authority Information Access (AIA) extension"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-98",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What is the difference between S3 server-side encryption (SSE) and client-side encryption (CSE) for EMRFS?",
+  "explanation": "With SSE, Amazon S3 handles encryption/decryption at the object level when writing/reading. With CSE, the EMRFS client on the EMR cluster encrypts objects before uploading to S3 and decrypts after downloading. CSE provides client-side control but only encrypts EMRFS data, not all cluster data. Reference: https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-data-encryption-options.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "SSE encrypts metadata only; CSE encrypts both object data and metadata in S3",
+   "SSE encrypts in S3; CSE encrypts in the EMRFS client before upload",
+   "SSE uses KMS keys; CSE uses certificates generated by AWS Certificate Manager for encryption",
+   "SSE is automatic for all data; CSE requires explicit configuration in the security configuration"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-95",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A developer wants to install an ACM certificate directly on an EC2 instance running Apache. Is this possible?",
+  "explanation": "ACM certificates cannot be directly installed on EC2. ACM integrates with CloudFront, ELB, API Gateway, Elastic Beanstalk, CloudFormation, and App Runner. For EC2, put an ALB in front, or use exportable certificates from ACM Private CA. Reference: https://docs.aws.amazon.com/acm/latest/userguide/acm-services.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Yes, ACM certificates can be installed on any AWS compute resource including EC2",
+   "No; put an ALB in front of EC2 or export certificates from ACM Private CA",
+   "No, ACM certificates only work with CloudFront and no other services",
+   "Yes, but only for instances in the same VPC as the ACM certificate"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-61",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A team asks whether to use Secrets Manager or Parameter Store for their configuration values and database credentials. What guidance should you provide?",
+  "explanation": "Secrets Manager has built-in rotation and costs $0.40/secret/month. Parameter Store is free for standard parameters but lacks native rotation. Use Secrets Manager for rotating credentials; Parameter Store for static configuration. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Secrets Manager for rotated credentials; Parameter Store for config",
+   "Use Secrets Manager exclusively - it's the newer service and will eventually replace Parameter Store",
+   "Use both interchangeably - they have identical features and differ only in naming conventions",
+   "Use Parameter Store for everything - it supports SecureString encryption and is more cost-effective"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-18",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company is implementing a private PKI using AWS Private Certificate Authority. They need a two-tier CA hierarchy where the root CA is used only for issuing subordinate CA certificates, and the subordinate CA handles all end-entity certificate issuance for internal services. What is the correct configuration for this hierarchy?",
+  "explanation": "A two-tier PKI hierarchy in AWS Private CA consists of a root CA with a long validity period that issues only subordinate CA certificates, and a subordinate CA that handles all end-entity certificate issuance. This separation allows the root CA to remain minimally used, reducing its exposure. A single CA issuing both types lacks hierarchy separation. Multiple root CAs with cross-signing adds unnecessary complexity. A subordinate signed by an external public CA is not a standard private PKI design. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/ca-hierarchy.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a single Private CA configured as a root CA that directly issues both subordinate CA certificates and end-entity certificates for all internal services and applications.",
+   "Create a subordinate CA in Private CA and have it signed by an external public CA such as DigiCert, eliminating the need to manage a private root CA within the environment.",
+   "Create two root CAs in different Regions for redundancy, each independently issuing end-entity certificates, with cross-signing between the roots for trust chain validation.",
+   "A long-lived root CA signs a subordinate CA that issues all end-entity certificates."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-102",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What storage model does S3 Object Lock implement to protect objects from deletion or modification?",
+  "explanation": "S3 Object Lock uses a Write-Once-Read-Many (WORM) model to protect objects. Once locked, objects cannot be deleted or overwritten for the specified retention period or until legal holds are removed. This model is commonly required for regulatory compliance (SEC 17a-4, FINRA, CFTC). Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Multi-Version-Concurrent-Control (MVCC) model that maintains multiple object versions with independent protection settings",
+   "Read-Write-Archive (RWA) model that transitions objects through lifecycle stages with increasing protection levels",
+   "Write-Once-Read-Many (WORM) model that prevents objects from being overwritten or deleted for a specified period",
+   "Immutable-Storage-Class (ISC) model that applies deletion protection based on the object's current storage tier"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-130",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Which components make up the three primary parts of the AWS Nitro System?",
+  "explanation": "The AWS Nitro System consists of three primary components: Purpose-built Nitro Cards (dedicated hardware with ASICs for I/O and control), the Nitro Security Chip (firmware protection and boot process), and the Nitro Hypervisor (provides CPU and memory isolation). These work together to secure EC2 instances. Reference: https://docs.aws.amazon.com/whitepapers/latest/security-design-of-aws-nitro-system/the-components-of-the-nitro-system.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Nitro Firmware, Nitro BIOS, and Nitro Kernel providing low-level system control and management",
+   "Nitro Controller, Nitro Storage, and Nitro Network providing distributed compute and storage capabilities",
+   "Nitro Processor, Nitro Memory, and Nitro I/O handling compute resources independently from customer workloads",
+   "Nitro Cards (purpose-built hardware), Nitro Security Chip, and Nitro Hypervisor for isolation and security"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-68",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security team needs to audit all uses of a specific KMS key, including what data was associated with each encryption. What should they review?",
+  "explanation": "KMS logs ALL API calls to CloudTrail, including key ID, encryption context (if provided), caller identity, and timestamps. Encryption context is visible in logs (it's not secret), making it invaluable for audit trails. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/logging-using-cloudtrail.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "KMS key metrics in CloudWatch, which include encryption context as a dimension",
+   "KMS access logs in S3, similar to S3 server access logging for buckets",
+   "AWS Config rules that track KMS key usage and associated resource configurations",
+   "CloudTrail logs, which record all KMS API calls including encryption context"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-55",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A bucket policy requires all uploaded objects to be encrypted. However, users report uploads are succeeding without encryption headers. What's likely the issue?",
+  "explanation": "With default encryption enabled, S3 automatically encrypts objects even without headers. The uploads 'succeed without headers' because S3 applies default encryption. To REQUIRE headers, add a Deny policy for uploads lacking encryption headers. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/default-bucket-encryption.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Bucket policies cannot enforce encryption; only IAM policies can require encryption headers",
+   "S3 Block Public Access is overriding the encryption requirements",
+   "Default encryption is enabled, which encrypts objects regardless of headers",
+   "The bucket policy syntax is incorrect for encryption enforcement"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-116",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What determines the maximum number of certificates a Private CA can issue and revoke?",
+  "explanation": "Your choice between complete and partitioned CRLs determines the maximum number of certificates the CA can issue and revoke. Complete CRLs have lower limits, while partitioned CRLs support higher certificate volumes by distributing revocations across multiple CRL files. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/revocation-setup.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The CA's key algorithm and strength configuration set during CA creation",
+   "The AWS region where the CA is hosted and its associated service quotas",
+   "Whether the CA uses complete or partitioned CRLs",
+   "The IAM permissions policy attached to principals issuing certificates"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-87",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "For asymmetric and HMAC keys with imported key material, can you import different key material into the same KMS key?",
+  "explanation": "For asymmetric and HMAC keys, when you import key material, the KMS key is PERMANENTLY associated with that key material. You can reimport the SAME key material, but you cannot import DIFFERENT key material into that KMS key. Only symmetric encryption keys support importing multiple different key materials for on-demand rotation. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys-considerations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Yes, but only once every 90 days to prevent confusion and ensure proper key management practices",
+   "No, the KMS key is permanently associated with the original imported key material for these key types",
+   "Yes, you can import different key material to perform key rotation and maintain backward compatibility",
+   "No, unless you first delete the KMS key and recreate it with a new key ID and policy"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-65",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "During rotation, an application needs to continue using the current credentials while new ones are being validated. Which staging labels manage this?",
+  "explanation": "Secrets Manager uses staging labels: AWSCURRENT (active version apps use), AWSPENDING (new version during rotation), and AWSPREVIOUS (previous version after rotation completes). This enables safe rotation and rollback. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/getting-started.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "PRIMARY, STAGING, and ROLLBACK for main, testing, and recovery versions",
+   "CURRENT, PENDING, and PREVIOUS to track version lifecycle during rotation",
+   "AWSCURRENT, AWSPENDING and AWSPREVIOUS",
+   "ACTIVE, ROTATING, and ARCHIVED for production, transitional, and backup states"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-120",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What encryption standard does CloudWatch Logs use by default for log data at rest?",
+  "explanation": "CloudWatch Logs automatically encrypts all log group data at rest using server-side encryption with 256-bit AES-GCM. This encryption is always enabled and cannot be disabled. Customers can optionally use AWS KMS keys for additional control over encryption keys. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/data-protection.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Server-side encryption with 256-bit AES-GCM, managed by the service",
+   "Client-side encryption requiring customers to encrypt log data before sending it to CloudWatch Logs",
+   "No encryption by default; customers must explicitly enable encryption using AWS KMS customer managed keys",
+   "Server-side encryption with 128-bit AES-CBC using AWS managed keys from AWS Key Management Service"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-38",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Your company's primary AWS region is us-east-1, but due to data residency regulations, you need to change the primary region for a multi-region KMS key to eu-central-1. The key currently has the primary in us-east-1 and replicas in eu-central-1, eu-west-1, and ap-southeast-1. What is the MOST important consideration when changing the primary region?",
+  "explanation": "The most critical requirement when calling UpdatePrimaryRegion is that both the current primary key and the replica key being promoted must be in the Enabled state before the operation begins. This is a hard prerequisite — the API call will fail if either key is disabled, pending deletion, or in any other non-enabled state. The operation is asynchronous and may take time to complete, after which the regional replica becomes the new primary and the former primary becomes a replica. Why the other options are incorrect: Applications need to update to the new key ID because the ARN changes: False on both counts. Multi-region keys share the same key ID across all regions (the key ID portion of the ARN is identical). The ARN does change its region segment to reflect the new primary region, but the key ID itself does not change, and applications using the key ID directly are unaffected.; All replica keys in other regions must be deleted and recreated after the primary region change: False. The primary region change only affects which regional key holds the primary designation. All other replicas remain intact and continue functioning. No deletion or recreation is needed.; The key material and key ID will change, requiring data re-encryption: False. The key material is identical across all regional copies of a multi-region key — that is the defining characteristic of multi-region keys. No re-encryption is needed, and no data becomes inaccessible after changing the primary region. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/multi-region-update.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The key material and key ID will change after updating the primary region, requiring data re-encryption.",
+   "Both the current primary key and the replica being promoted must be Enabled first.",
+   "Update applications to use the new key ID since the key ARN will change to reflect the new primary region.",
+   "Delete and recreate all replica keys in other regions after the primary region change completes."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-125",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Can you enable automatic key rotation for a KMS key with imported key material?",
+  "explanation": "Automatic key rotation is NOT supported for KMS keys with imported key material because AWS KMS cannot generate new key material for these keys. However, you can manually rotate keys by creating a new KMS key with new imported material. For symmetric encryption keys with imported material, you can use on-demand rotation to import multiple key materials. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys-considerations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, rotation requires generating new key material which AWS KMS cannot do for imported keys",
+   "Yes, automatic rotation is supported but requires reimporting the same key material every 365 days",
+   "No; use manual rotation or on-demand rotation for symmetric keys",
+   "Yes, but only for symmetric encryption keys and not for asymmetric or HMAC keys with imported material"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-56",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A partner without AWS access needs to send encrypted data that only your application can decrypt. The partner cannot call AWS APIs. Which approach enables this?",
+  "explanation": "Asymmetric KMS keys have a public/private key pair. You can download the public key and share it with external parties who don't have AWS access. They encrypt data with the public key (outside AWS), and your application decrypts with the private key via KMS. The private key never leaves KMS. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/symmetric-asymmetric.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a symmetric KMS key and have the partner use envelope encryption with a shared secret",
+   "Create an asymmetric KMS key and give the partner its public key",
+   "Create an asymmetric KMS key and share the private key with the partner for encryption",
+   "Create a symmetric KMS key and share the key material with the partner for local encryption"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-15",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A healthcare company is building a secure messaging application where two parties need to establish a shared secret for symmetric encryption without transmitting the secret over the network. Both parties have asymmetric KMS keys of type ECC_NIST_P256 with key usage KEY_AGREEMENT. How should they use AWS KMS to derive a shared secret?",
+  "explanation": "DeriveSharedSecret implements the Elliptic Curve Diffie-Hellman (ECDH) key agreement protocol: How it works: Party A calls DeriveSharedSecret specifying: Their own KMS key (private key stays in KMS); Party B's KMS key ID (KMS retrieves the public key); Returns a shared secret; Party B calls DeriveSharedSecret specifying: Their own KMS key (private key stays in KMS); Party A's KMS key ID (KMS retrieves the public key); Returns the same shared secret Key properties: The private keys never leave AWS KMS; Both parties derive the same shared secret independently; The shared secret can be used as a symmetric encryption key; Supported key specs: ECC_NIST_P256, ECC_NIST_P384, ECC_NIST_P521, ECC_SECG_P256K1 The other options are incorrect: using Encrypt and Decrypt with a public key is RSA-based key transport, not key agreement — it also requires transmitting encrypted material. Calling GenerateDataKey with the same KMS key produces the same data key only if you share the key, which defeats the purpose. Computing the shared secret locally using a downloaded public key means the private key material must leave KMS, which violates the security requirement. Reference: https://docs.aws.amazon.com/kms/latest/APIReference/API_DeriveSharedSecret.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Both parties call GenerateDataKey with the same KMS key and encryption context to derive an identical shared secret.",
+   "Party A calls GetPublicKey on Party B's KMS key, then uses the Diffie-Hellman algorithm locally to compute the shared secret outside of AWS KMS.",
+   "Each party calls DeriveSharedSecret with its own private key and the other party's public key; both get the same secret.",
+   "Party A encrypts a random value with Party B's public key using Encrypt; Party B decrypts it with their private key using Decrypt; the decrypted value is the shared secret."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-50",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A new KMS key is created without specifying a custom key policy. The key creator's IAM role doesn't have any KMS permissions in its identity policy. Can they use the key?",
+  "explanation": "The default key policy allows the AWS account (root user) full access and enables IAM policies to grant permissions. This prevents lockout and allows flexible permission management. The creator doesn't automatically get permissions unless granted. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html#key-policy-default (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Yes, the key creator automatically gets all permissions through an implicit creator policy",
+   "No, the creator must explicitly grant themselves permissions in the key policy",
+   "Yes; the default policy gives the account root access and enables IAM",
+   "No, but AWS Support can grant initial access if the creator is locked out"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-25",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company's compliance policy requires that all KMS customer managed keys used for encrypting production data are rotated every 90 days. The encryption keys are symmetric and were created natively in KMS without imported key material. How should they configure key rotation to meet this requirement?",
+  "explanation": "KMS supports configurable automatic key rotation periods for customer managed symmetric keys, ranging from 90 to 2560 days. When enabled, KMS automatically generates new cryptographic material on the specified schedule while retaining previous versions for decryption. The default period is 365 days but can be customized. AWS support exceptions are not needed for this. Manual Lambda-based rotation is unnecessarily complex when native rotation is available. Imported key material does not support automatic rotation. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a Lambda function triggered by EventBridge on a 90-day schedule that calls CreateKey followed by UpdateAlias to point the alias to the new key.",
+   "Enable automatic key rotation on each KMS key, which rotates the key material every 365 days by default, and request an AWS support exception to reduce the period.",
+   "Enable automatic key rotation on each KMS key and set the rotation period to 90 days.",
+   "Use KMS imported key material and schedule manual re-importation every 90 days, since automatic rotation does not support custom rotation periods for any key type."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-07",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security team manages Amazon EKS clusters that store database credentials and API keys as Kubernetes Secrets. By default, Kubernetes Secrets are only base64-encoded, not encrypted. The team needs to enable encryption at rest for Kubernetes Secrets using a customer-managed KMS key, ensuring that the secrets are encrypted in the etcd datastore. How should this be configured?",
+  "explanation": "EKS supports envelope encryption for Kubernetes Secrets by associating a customer-managed KMS key with the cluster. When enabled, the Kubernetes API server uses a data encryption key (DEK) to encrypt Secrets before storing them in etcd, and the DEK is encrypted by the KMS key. This is configured at the cluster level through the EKS API or console. Worker nodes do not manage etcd encryption; it is handled by the EKS-managed control plane. External Secrets Operator is a valid alternative but does not encrypt native Kubernetes Secrets in etcd. Reference: https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a KMS key and modify the EKS worker node IAM role to include kms:Encrypt and kms:Decrypt permissions, then enable the ETCD encryption provider on each worker node.",
+   "Enable EBS encryption for the EKS control plane etcd volumes using a customer-managed KMS key configured through the EKS cluster storage settings.",
+   "Enable envelope encryption on the EKS cluster by associating a customer-managed KMS key.",
+   "Use the Kubernetes External Secrets Operator to sync secrets from AWS Secrets Manager into the cluster, replacing native Kubernetes Secrets with references to externally managed secrets."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-131",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "When does CloudWatch Logs detect and mask sensitive data in log events?",
+  "explanation": "Sensitive data is detected and masked when log events are ingested into the log group. This means only log events ingested after you set a data protection policy are masked. Log events already in the log group before the policy was created are not masked. Detection and masking happen in real-time during ingestion. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/mask-sensitive-log-data.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Sensitive data is detected during queries and masked on-the-fly when users access the log data",
+   "Sensitive data is detected and masked when log events are ingested into the log group in real-time",
+   "Sensitive data is detected only when logs are exported to S3 or delivered to subscription destinations",
+   "Sensitive data is detected hourly by batch processing jobs and masked retroactively in stored logs"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-93",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "When you enable SNS topic encryption with a custom KMS key, what permissions must be granted in the key policy?",
+  "explanation": "For custom KMS keys, the key policy must grant the sns.amazonaws.com service principal permissions for kms:Decrypt and kms:GenerateDataKey. Best practice is to include conditions like aws:SourceArn to limit the key to specific SNS topics and kms:EncryptionContext:aws:sns:topicArn to ensure the key is used only with intended topics. Reference: https://docs.aws.amazon.com/sns/latest/dg/sns-enable-encryption-for-topic.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No special permissions needed; SNS automatically updates KMS key policies when encryption is enabled",
+   "Only kms:Decrypt permission for SNS service principal to decrypt messages during delivery to subscribers",
+   "Only kms:Encrypt permission for publishers to encrypt messages when calling the Publish API",
+   "The SNS service principal needs kms:Decrypt and kms:GenerateDataKey"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-52",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An application needs to ensure message integrity without encryption. The messages should be verified as authentic and unmodified. Which KMS key type should be used?",
+  "explanation": "KMS HMAC keys generate and verify Hash-based Message Authentication Codes. They ensure message integrity and authenticity without encryption. Both GenerateMac and VerifyMac happen entirely within KMS. Asymmetric signing would also work but HMAC is simpler for this use case. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/hmac.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Any KMS key type works since all encryption implicitly provides integrity verification",
+   "HMAC key to generate and verify message authentication codes for integrity",
+   "Symmetric encryption key with encryption context containing a hash of the message",
+   "Asymmetric signing key to sign messages and distribute the public key for verification"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-86",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A team needs to automate certificate renewal without manual intervention. Which ACM validation method should they use?",
+  "explanation": "DNS validation (adding CNAME records) is preferred for automation. As long as the CNAME record exists, ACM automatically renews certificates without manual intervention. Email validation requires responding to renewal emails. Reference: https://docs.aws.amazon.com/acm/latest/userguide/domain-ownership-validation.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "IAM validation using API keys that authenticate renewal requests automatically",
+   "HTTP validation by hosting a verification file that ACM checks during renewal",
+   "Email validation with auto-forwarding rules to an automated email processing system",
+   "DNS validation by adding CNAME records that enable fully automatic renewal"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-46",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An architect describes their encryption approach: 'Generate a data key, use its plaintext to encrypt our files locally, then store the encrypted data key with the ciphertext.' What is this called?",
+  "explanation": "Envelope encryption uses a two-tier approach: A data key encrypts your actual data locally (fast, unlimited size), then KMS encrypts that data key with your KMS key (never exceeds 4 KB). Store the encrypted data key with your ciphertext. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html#enveloping (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Dual encryption - encrypting both the key and data separately for defense in depth",
+   "Key wrapping - where the data key wraps around the encrypted data for protection",
+   "Hierarchical encryption - creating a key hierarchy with the KMS key at the root",
+   "Envelope encryption: a data key for data, a KMS key for the data key"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-96",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What IAM condition key can you use to limit the retention period range for S3 Object Lock in a bucket policy?",
+  "explanation": "The s3:object-lock-remaining-retention-days condition key allows you to set minimum and maximum allowable retention periods in bucket policies. For example, you can require retention between 1 and 365 days, preventing users from setting 10-year retention or no retention on sensitive objects. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-managing.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "s3:retention-period-limit combined with NumericLessThan and NumericGreaterThan condition operators",
+   "s3:object-lock-retention-range to specify minimum and maximum allowable retention periods in days or years",
+   "s3:max-retention-period and s3:min-retention-period as separate condition keys for upper and lower bounds",
+   "s3:object-lock-remaining-retention-days"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-106",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "When you configure a default retention period on an S3 bucket, how is it applied to new objects?",
+  "explanation": "When you set a default retention period on a bucket (e.g., 30 days), S3 automatically calculates a Retain Until Date for each new object by adding the duration to the object's creation timestamp. Object uploaded at 2PM gets protected until 2PM 30 days later. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "As a template: each object's Retain Until Date is its creation time plus the period",
+   "The bucket setting requires manual application; you must use S3 Batch Operations to apply retention to each object individually",
+   "The bucket setting creates a single shared expiration timestamp; all objects uploaded during that day share the same Retain Until Date",
+   "The bucket setting applies to current objects only; new objects uploaded after configuration require explicit retention periods"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-129",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What happens to PCR values when a Nitro Enclave is launched in debug mode?",
+  "explanation": "Enclaves launched using --debug-mode or --attach-console options generate attestation documents with PCR values made up entirely of zeroes. This makes them unsuitable for production use with KMS key policies that check PCR values. Debug mode should only be used during development. Reference: https://docs.aws.amazon.com/enclaves/latest/user/set-up-attestation.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "PCR values are calculated using a debug key instead of the production signing certificate",
+   "PCR values become all zeroes making the attestation document invalid for production KMS policies",
+   "PCR values are generated normally but an additional debug flag is set in the attestation document",
+   "PCR values are logged to CloudWatch Logs for debugging but remain cryptographically valid for attestation"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-79",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company wants to use KMS APIs and integrations but store keys in their own CloudHSM cluster for control. What should they configure?",
+  "explanation": "A Custom Key Store connects KMS to your CloudHSM cluster. You get KMS convenience (AWS service integrations, familiar APIs) with CloudHSM security (dedicated single-tenant HSMs, keys never leave your HSM). Reference: https://docs.aws.amazon.com/kms/latest/developerguide/custom-key-store-overview.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "IAM policies granting KMS service access to the CloudHSM cluster",
+   "CloudHSM client SDK configured with KMS as the key consumer",
+   "A Custom Key Store in KMS backed by the CloudHSM cluster",
+   "AWS PrivateLink endpoints connecting KMS to the CloudHSM cluster VPC"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-28",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A development team needs to install SSL/TLS certificates on EC2 instances running NGINX web servers. They want to use AWS Certificate Manager but discover that standard ACM certificates cannot be exported for use on EC2. What should they do to use ACM for EC2 instances?",
+  "explanation": "ACM now supports exportable public certificates. When you request an exportable certificate, ACM allows you to download both the certificate chain and the private key (protected by a passphrase), which can then be installed directly on EC2 instances running NGINX or any other web server. This directly solves the problem — standard ACM certificates cannot be exported, but exportable ACM certificates can. Note that unlike standard ACM certificates, renewal is not automatic and must be managed manually. Why the other options are incorrect: Requesting certificates from ACM Private CA and exporting via the GetCertificate API with CertificateArn: ACM Private CA issues private certificates for internal use — not publicly trusted certificates. The GetCertificate API retrieves the certificate body but does not export the private key for ACM-managed certificates. This approach is also the wrong tool for a public-facing NGINX web server.; Using Let's Encrypt with Certbot: This is a valid technical approach for obtaining free publicly trusted certificates, but the question explicitly asks how to use ACM for EC2 instances. Let's Encrypt is a third-party CA entirely outside of ACM.; Placing an ALB in front with standard ACM certificates and HTTP between ALB and EC2: This is a common and recommended pattern for web applications, but it does not install any certificate on the EC2 instance itself — TLS terminates at the ALB. The question specifically asks about installing SSL/TLS certificates on EC2 instances, which this option does not accomplish. Reference: https://docs.aws.amazon.com/acm/latest/userguide/acm-exportable-certificates.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure an Application Load Balancer in front of EC2 instances and use standard ACM certificates on the ALB, with HTTP between ALB and EC2.",
+   "Use Let's Encrypt with Certbot running on the EC2 instances to automatically request and renew certificates.",
+   "Request exportable public ACM certificates and export them with the private key.",
+   "Request certificates from ACM Private CA and export them using the GetCertificate API with the CertificateArn parameter."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-89",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "When replicating objects with S3 Object Lock to another bucket, what requirement exists for the destination bucket?",
+  "explanation": "When replicating locked objects, the destination bucket MUST have Object Lock enabled. S3 replicates the retention mode, retention period, and legal hold status from source objects. If an object is uploaded directly to the destination (not via replication), it uses the destination bucket's Object Lock configuration. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-managing.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The destination bucket must be in the same AWS Region as the source to preserve retention timestamps",
+   "The destination bucket must have Object Lock enabled; S3 replicates the retention metadata from source objects",
+   "The destination bucket must use Governance mode only; Compliance mode is not supported for replication scenarios",
+   "The destination bucket must have Object Lock disabled to prevent conflicts with replication metadata timestamps"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-35",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A CloudHSM cluster experiences an HSM hardware failure. The security team wants to restore cryptographic capacity quickly without recreating all keys manually. Which CloudHSM capability supports this recovery model?",
+  "explanation": "CloudHSM provides automatic cluster backups that support recovery when HSM instances fail and are replaced. This reduces operational overhead for restoring key material and cluster state. The other choices describe capabilities that CloudHSM does not provide natively. Reference: https://docs.aws.amazon.com/cloudhsm/latest/userguide/backup-restore.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Automatic export of all private keys to KMS on every configuration change for fallback operations.",
+   "Native multi-Region active-active key synchronization across independent CloudHSM clusters.",
+   "Automatic encrypted cluster backups that can be restored to replacement HSMs in the same Region.",
+   "Cross-account key replication that continuously copies key material to a standby account by default."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-47",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An S3 bucket uses SSE-KMS with encryption context {'bucket': 'prod-data', 'purpose': 'analytics'}. A Lambda tries to decrypt an object but doesn't specify encryption context. What happens?",
+  "explanation": "Encryption context is cryptographically bound to the ciphertext as additional authenticated data (AAD). You MUST provide the exact same encryption context for decryption - it's not optional metadata but a security control. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html#encrypt_context (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Decryption succeeds because encryption context is optional metadata not enforced cryptographically",
+   "Decryption fails because the encryption context must match exactly for successful decryption",
+   "Decryption fails with an access denied error rather than a decryption error",
+   "Decryption succeeds but the encryption context is logged as empty in CloudTrail"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-107",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What encryption mechanisms are activated for HDFS when you enable local disk encryption in EMR?",
+  "explanation": "When local disk encryption is enabled, EMR activates: 1) Secure Hadoop RPC set to Privacy (using SASL), and 2) Data encryption on HDFS block data transfer set to true with AES 256 encryption. These protect data exchanged between cluster instances. Note: This does not activate HDFS transparent encryption, which must be configured separately. Reference: https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-data-encryption-options.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Hadoop RPC privacy (SASL) and AES-256 HDFS block transfer encryption",
+   "HDFS Transparent Data Encryption (TDE) with zone encryption keys for all HDFS directories",
+   "Kerberos authentication for all HDFS operations and SSL/TLS encryption for all HDFS communications",
+   "LUKS encryption for all EBS volumes and dm-crypt for instance store volumes at the device level"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-41",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company imports encryption keys from their on-premises HSM into AWS KMS for use with AWS services. After 90 days, they notice the key material expired and encrypted data is inaccessible. Which statement about imported key material is correct?",
+  "explanation": "When importing key material into KMS, you can optionally set an expiration date. Once expired, the key material is deleted and you must re-import it to use the CMK again (AWS KMS doesn't retain a copy). You can also remove the expiration date before it expires. Important: Imported keys do NOT support automatic rotation - you must manually import new material to rotate. AWS-generated keys support automatic rotation and never expire. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys-considerations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Imported key material automatically expires after 90 days by default; AWS KMS will automatically re-import the material if the original import bundle is retained in S3",
+   "Key material expiration only applies to automatic key rotation; manually imported keys don't support expiration, so the issue is likely due to CMK policy restrictions",
+   "AWS-generated key material and imported key material both support automatic rotation; the expiration occurred because automatic rotation was not enabled at import time",
+   "Expiration is optional at import; after it passes, re-import the same material"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-27",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Your organization requires deep packet inspection of all traffic leaving the VPC to detect and block known malware command-and-control (C2) communication patterns. The solution must be able to inspect TLS-encrypted traffic to external domains. Which approach should you use?",
+  "explanation": "AWS Network Firewall supports Suricata-compatible IDS/IPS rules that can inspect traffic at the application layer. For encrypted traffic, Network Firewall supports TLS inspection (SSL/TLS decryption) by using a CA certificate stored in AWS Certificate Manager. This allows the firewall to decrypt, inspect for malware C2 patterns, and re-encrypt outbound HTTPS traffic. VPC Flow Logs only capture metadata (IPs, ports, bytes) and cannot inspect packet contents. Security groups operate at L3/L4 and cannot detect C2 patterns within allowed connections. Reference: https://docs.aws.amazon.com/network-firewall/latest/developerguide/stateful-rule-groups-ips.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure security group outbound rules to allow only specific IP addresses and block all other traffic.",
+   "Network Firewall with Suricata rules and TLS inspection using an imported CA.",
+   "Deploy a NAT Gateway with VPC traffic mirroring to a third-party IDS appliance.",
+   "Use VPC Flow Logs with machine learning anomaly detection to identify C2 traffic patterns."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-36",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A Security Engineer needs to configure alerts for various KMS key lifecycle events. They want to receive notifications when specific events occur. Which event can be most reliably detected using Amazon CloudWatch?",
+  "explanation": "Imported key material nearing its expiration date is the most reliably detected using CloudWatch because AWS KMS publishes a native CloudWatch metric called SecondsUntilKeyMaterialExpiration. You can create a CloudWatch alarm that triggers when this metric falls below a threshold (e.g., 7 days remaining), with SNS notification — no custom log parsing or metric filters needed. Why the other events are less reliable to detect via CloudWatch: A KMS key pending deletion still being used: This requires a multi-step setup — CloudTrail must deliver KMS logs to CloudWatch Logs, then a custom metric filter must match the specific error message, and finally an alarm is placed on the resulting custom metric. It works, but it is more complex and indirect than a native metric.; A KMS key policy was modified: Key policy modification events appear in CloudTrail logs as management events. While EventBridge can react to CloudTrail events, there is no native CloudWatch metric for this — it requires CloudTrail-based detection, not CloudWatch directly.; The daily request quota for a KMS key was exceeded: KMS request throttling is managed through AWS Service Quotas. There is no native CloudWatch metric published for KMS quota exhaustion. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/monitoring-cloudwatch.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The daily request quota for a KMS key was exceeded",
+   "A KMS key that is pending deletion is still being used",
+   "Imported key material nearing its expiration date",
+   "A KMS key policy was modified"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-132",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What happens when you delete a Private CA that has issued certificates?",
+  "explanation": "Deleting a CA does not automatically revoke issued certificates - they remain valid until their expiration. However, the CA can no longer issue new certificates, and it cannot publish updated CRLs or provide OCSP responses. This creates a management challenge, so plan CA deletion carefully. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/ca-best-practices.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Issued certificates stay valid until expiry, but no new ones or CRLs",
+   "The certificates become invalid immediately and clients will reject them due to missing CA",
+   "AWS retains the CA for 30 days in a deleted state allowing recovery of certificate data",
+   "All issued certificates are automatically revoked and added to the CA's final CRL"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-31",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "You have created a KMS key with imported key material and set an expiration date. The key is used to encrypt objects in an S3 bucket. The expiration date has now passed. Which statement CORRECTLY describes what happens when imported key material expires?",
+  "explanation": "When imported key material expires, AWS KMS deletes the key material but preserves the KMS key itself — the key ID, ARN, key policy, and all metadata remain intact. The key state transitions to PendingImport, which means the key cannot be used for any cryptographic operation (encrypt, decrypt, generate data key, etc.) until key material is reimported. The S3 objects remain encrypted and are temporarily inaccessible, but access can be fully restored by reimporting the original key material. Importing different key material will not work because the ciphertext was generated with the original material and the two will not match. Why the other options are incorrect: S3 automatically re-encrypts with a new AWS-generated key: S3 has no mechanism to automatically re-encrypt objects when a KMS key becomes unavailable. The objects remain as-is, still encrypted with the original key material's ciphertext.; Key metadata is permanently deleted and a new KMS key is required: AWS KMS does not delete the key metadata, ARN, or policies on expiration — only the key material is removed. Because the key itself persists, you can reimport the same key material and restore full functionality without creating a new key or re-encrypting any data.; S3 objects become permanently inaccessible: The inaccessibility is temporary, not permanent. Once the original key material is reimported, the key returns to the Enabled state and all previously encrypted objects can be decrypted normally. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys-conceptual.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The S3 objects remain encrypted but become permanently inaccessible.",
+   "The KMS key's key state changes to PendingImport and cannot be used for cryptographic operations.",
+   "The encrypted S3 objects are automatically re-encrypted with a new AWS-generated key.",
+   "The key material and all associated key metadata are permanently deleted by AWS KMS; you must create a new KMS key to restore access."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-124",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Which signing algorithm constraint applies to CA certificates in AWS Private CA?",
+  "explanation": "For RSA or ECDSA, the specified signing algorithm family must match the key algorithm family of the parent CA's private key. For example, an RSA CA can only sign with SHA256/384/512 RSA algorithms, not ECDSA algorithms. ML-DSA has the hash function defined in the algorithm itself. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/PCACertInstall.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "All CAs in a hierarchy must use identical signing algorithms to maintain trust chain integrity",
+   "It must match the key algorithm family of the parent CA's key",
+   "Signing algorithms must progressively increase in strength from root to subordinate CAs",
+   "Parent CAs must use the same key algorithm family as child CAs for certificate validation"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-112",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Why is it recommended to place the root CA in a separate AWS account from subordinate CAs?",
+  "explanation": "Creating the root CA in a separate AWS account from subordinate CAs provides additional protection and granular access controls through account-level isolation. This allows separation of control by account, with the tradeoff that you cannot use the console wizard to simplify subordinate CA signing. AWS strongly recommends MFA for accessing Private CA. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/ca-best-practices.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "To isolate the root CA with separate account-level access controls",
+   "To enable automatic failover if the subordinate CA account experiences service disruptions",
+   "To comply with PCI DSS requirements mandating separation of certificate authority infrastructure",
+   "To reduce cross-account data transfer costs when issuing certificates across organizational boundaries"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-88",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A multi-region application needs access to the same secret in us-east-1 and eu-west-1. How should this be configured?",
+  "explanation": "Secret replication automatically maintains copies in multiple regions. The primary secret is read-write; replicas are read-only and automatically synchronized. This supports DR and multi-region applications. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/create-manage-multi-region-secrets.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure secret replication from the primary region to eu-west-1 for automatic sync",
+   "Create separate secrets in each region and manually synchronize values during rotation",
+   "Deploy a global secret endpoint that routes requests to the nearest regional secret",
+   "Use multi-region KMS keys to encrypt a single secret accessible from both regions"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-103",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What advanced rotation capability do symmetric encryption keys with imported key material support?",
+  "explanation": "Symmetric encryption keys with imported key material support on-demand rotation. You can import multiple key materials into these keys. The current (most recent) key material is used for both encryption and decryption, while older (non-current) key materials can only be used for decryption. This enables key rotation without re-encrypting data. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys-considerations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Automatic annual rotation that generates new key material within AWS KMS HSMs without customer intervention",
+   "Cross-Region rotation that replicates key material to other Regions automatically when multi-Region keys are configured",
+   "On-demand rotation with several imported key materials",
+   "Scheduled rotation using AWS Systems Manager Automation to reimport key material from external sources periodically"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-09",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security engineer is standardizing encryption across the organization. The team currently uses an asymmetric RSA KMS key for digital signing and wants to reuse it for EBS volume encryption to simplify key management. They also want to understand how KMS key rotation affects existing encrypted volumes. Which statement is TRUE about EBS encryption with KMS keys?",
+  "explanation": "EBS only supports symmetric encryption KMS keys. Asymmetric KMS keys (such as RSA keys used for signing) cannot be used for EBS volume encryption because EBS encryption relies on envelope encryption, which requires a single key for both encryption and decryption. Why other options are incorrect: Re-encryption after key rotation: When automatic key rotation occurs, AWS KMS retains all previous key versions. Existing volumes continue using their original key material for decryption. No re-encryption is needed — rotation is transparent to applications and does not affect existing volumes.; The ebs.amazonaws.com service principal: EBS encryption grants are issued to the EC2 service, not to an ebs.amazonaws.com service principal. There is no separate EBS service principal for KMS key policies.; AWS managed key rotation frequency: The AWS managed key aws/ebs rotates annually (every 1 year), not every 3 years. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/services-ebs.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "You must grant the AWS service principal ebs.amazonaws.com permission to use your customer managed key through the key policy.",
+   "The AWS managed key aws/ebs is automatically rotated every 3 years and cannot be disabled or configured.",
+   "EBS encryption supports only symmetric encryption KMS keys; asymmetric keys cannot be used for EBS volume encryption.",
+   "When you enable automatic key rotation for a customer managed key used by EBS, all existing encrypted volumes are automatically re-encrypted with the new key material."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-01",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Your application runs in multiple AWS regions (us-east-1 and eu-west-1) for disaster recovery. You use AWS KMS to encrypt application data in S3 and DynamoDB. Security requirements mandate that the same key must be usable in both regions, encrypted data must remain accessible during a regional outage, and key policies must be centrally managed without per-region configuration. Which approach BEST meets these requirements?",
+  "explanation": "Multi-region KMS keys are the correct solution because they directly satisfy all three requirements: Same key in both regions: Multi-region keys share the same key ID (prefixed mrk-) and key material across primary and replica keys. Ciphertext encrypted in us-east-1 can be decrypted in eu-west-1 without re-encryption.; Accessible during regional outage: Each replica is a fully independent KMS key in its own region. If the primary region fails, applications use the local replica — no cross-region KMS calls are required.; Centrally managed key policy: Updating the key policy on the primary key automatically propagates to all replicas. No per-region policy management is needed. Why other options are incorrect: Separate CMKs with identical policies: These are distinct keys with different key IDs. Ciphertext encrypted with one key cannot be decrypted with another, even if the policies are identical. Policy changes must be applied to each region separately. Fails the \"same key\" and \"centrally managed\" requirements.; Cross-region KMS access from eu-west-1: AWS services like S3 and DynamoDB require the KMS key to be in the same region as the data. A cross-region key ARN is not accepted. Additionally, if us-east-1 is unavailable, eu-west-1 cannot perform any cryptographic operations. Fails the \"accessible during regional outage\" requirement.; Import the same key material into separate CMKs: Despite sharing key material, these are separate keys with different key IDs and ARNs. Key policy changes must be applied per region. The key material must be managed outside AWS, adding operational risk. Fails the \"centrally managed\" requirement. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/multi-region-keys-overview.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create separate CMKs in each region with identical key policies. Use S3 Cross-Region Replication (CRR) with SSE-KMS encryption to replicate objects between regions, specifying the destination region's CMK. Replicate DynamoDB global tables with region-specific KMS keys and use multi-region encryption.",
+   "Create a KMS key in us-east-1 and export the key material. Import the same key material into a separate CMK in eu-west-1, creating functionally identical keys in both regions. Configure applications to use the local key in each region while maintaining the same underlying cryptographic material.",
+   "Create a multi-region KMS key in us-east-1 as the primary key. Enable key replication to eu-west-1 to create a replica key. Configure S3 and DynamoDB to use the multi-region key ARN, which automatically resolves to the local replica key in each region. Update the key policy once on the primary key.",
+   "Create a KMS key in us-east-1 and grant cross-region access by adding eu-west-1 principals to the key policy. Configure S3 and DynamoDB in eu-west-1 to use the us-east-1 KMS key ARN for encryption, accepting the cross-region latency for cryptographic operations."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-64",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A team needs to implement client-side encryption across Java, Python, and JavaScript applications, all using the same KMS keys. What should they use?",
+  "explanation": "The AWS Encryption SDK is a client-side encryption library that implements envelope encryption consistently across Java, Python, JavaScript, and other languages. It integrates with KMS and supports custom key providers. Reference: https://docs.aws.amazon.com/encryption-sdk/latest/developer-guide/introduction.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "S3 client-side encryption libraries specific to each language with shared key configuration",
+   "KMS SDK for each language with custom envelope encryption implementation",
+   "ACM Private CA to issue encryption certificates usable across all applications",
+   "The AWS Encryption SDK, which works across languages with KMS"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-63",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A regulated financial application requires cryptographic modules validated to the highest security level. Which AWS service meets FIPS 140-2 Level 3?",
+  "explanation": "AWS CloudHSM is FIPS 140-2 Level 3 validated - the highest commonly achieved level, requiring physical tamper evidence and identity-based authentication. KMS uses FIPS 140-2 Level 2 (or Level 3 via Custom Key Store with CloudHSM). Reference: https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Secrets Manager using FIPS endpoints for all secret operations",
+   "AWS KMS which uses HSMs validated to FIPS 140-2 Level 3 for key storage",
+   "AWS CloudHSM which provides dedicated HSMs validated to FIPS 140-2 Level 3",
+   "AWS Certificate Manager with private CA using FIPS-validated cryptographic libraries"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-04",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An application uses AWS KMS to encrypt data in Amazon S3. During batch processing, an AWS Lambda function needs temporary access to decrypt objects, but the Lambda function execution role should not have permanent decrypt permissions in the KMS key policy. Access should be automatically revoked after the batch processing job completes. Which mechanism provides this temporary access?",
+  "explanation": "KMS grants provide temporary, delegated access to KMS key operations without modifying the key policy. Grants can be created programmatically before the batch job starts and retired when the job completes, providing time-limited access. This is the recommended mechanism for temporary cross-service encryption access. Modifying key policies for temporary access is operationally complex and not designed for short-lived access patterns. Adding and removing IAM policies introduces race conditions and is not a clean pattern for temporary access. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/grants.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a KMS grant that allows the Lambda execution role to perform Decrypt operations on the key, and retire the grant programmatically when the batch processing completes.",
+   "Modify the KMS key policy to add the Lambda execution role with a condition that limits access to a specific time window using aws:CurrentTime condition key.",
+   "Use STS to create temporary credentials for the Lambda function with a session policy that includes kms:Decrypt permission, limited to the batch processing duration.",
+   "Add a temporary IAM inline policy to the Lambda execution role that grants kms:Decrypt permission, and use a scheduled Lambda function to remove the policy after batch completion."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-66",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A KMS key was accidentally scheduled for deletion 5 days ago (waiting period is 7 days). Can the data encrypted with this key still be recovered?",
+  "explanation": "During the waiting period (7-30 days), the key is disabled but can be recovered by canceling the deletion. Once the waiting period expires, the key and all data encrypted with it become PERMANENTLY unrecoverable - there are no backups. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, once deletion is scheduled, the key is immediately disabled and data is unrecoverable",
+   "Yes, cancel the deletion within the waiting period to keep the key",
+   "Yes, but only by contacting AWS Support to restore the key before the waiting period expires",
+   "No, but AWS automatically backs up key material so data can be recovered after deletion"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-74",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Lambda functions retrieve secrets on every invocation, causing high latency and Secrets Manager API throttling. How can this be optimized?",
+  "explanation": "The Secrets Manager Lambda extension retrieves and caches secrets locally in the Lambda environment. This reduces latency and API calls. The cache is automatically refreshed based on the secret's TTL. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/retrieving-secrets_lambda.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Implement a DynamoDB cache layer that stores decrypted secrets for Lambda functions",
+   "Configure Lambda provisioned concurrency to keep secrets pre-loaded in warm instances",
+   "Store secrets in Lambda environment variables encrypted with KMS for faster access",
+   "Use the Secrets Manager Lambda extension to cache secrets"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-40",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An enterprise needs to issue and manage X.509 certificates for internal applications across multiple AWS regions. The solution must support automated certificate renewal and cross-region certificate availability. Which approach meets these requirements?",
+  "explanation": "Private CAs are regional resources - you cannot copy them between regions. The correct approach is to create a root CA in one region (highly secured, rarely used), then deploy subordinate CAs in each region where you need to issue certificates. The root CA signs each subordinate CA certificate. ACM in each region then requests certificates from the local subordinate CA with automatic renewal. This provides a unified trust hierarchy with regional certificate issuance. ACM public certificates can't be exported (Option \"Use AWS Certificate Manager (ACM) to provision...\". Option \"Deploy AWS Private Certificate Authority (Private CA)...\" creates completely independent PKIs without a unified trust chain. Option \"Use ACM to import existing certificates from...\" requires manual redistribution and ACM doesn't auto-renew imported certificates. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/ca-hierarchy.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use ACM to import existing certificates from an external CA, enable automatic renewal notifications via SNS, and create Lambda functions to redistribute renewed certificates to all regions",
+   "Deploy AWS Private Certificate Authority (Private CA) in each region with completely independent CA hierarchies, configure each region's CA separately, and synchronize CRLs across regions using S3 replication",
+   "Use AWS Certificate Manager (ACM) to provision public certificates with automatic renewal, then export the certificates and manually import them into each region where they're needed",
+   "A root CA in one Region, subordinate CAs per Region, and ACM in each Region issuing from the local CA"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-122",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Which IAM permissions are required to place or remove a legal hold on an object?",
+  "explanation": "The s3:PutObjectLegalHold permission is required for BOTH placing and removing legal holds. To place a hold, you PUT with status=ON. To remove it, you PUT with status=OFF. Legal holds can be freely placed and removed by any user with this permission. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "s3:PutObjectLegalHold for both placing and removing legal holds; removal is treated as a PUT operation with OFF status",
+   "s3:PutObjectLegalHold to place a legal hold; s3:DeleteObjectLegalHold to remove a legal hold from objects",
+   "s3:ModifyObjectLock to place legal holds; s3:RemoveObjectLock combined with root account access to remove legal holds",
+   "s3:PutObjectRetention to place legal holds; s3:BypassGovernanceRetention to remove legal holds from any protected objects"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-11",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Your company's security policy requires that all encryption keys used in AWS must use key material generated by your on-premises HSM. You need to create a KMS key with imported key material for encrypting data in Amazon S3. What is the CORRECT sequence of steps to create a KMS key with imported key material?",
+  "explanation": "The correct sequence for importing key material is: Create a KMS key with no key material - Origin must be EXTERNAL (this prevents AWS from generating key material); Download the wrapping public key and import token - The wrapping key protects your key material in transit; the import token binds the import to your specific KMS key; Encrypt your key material - Use the downloaded wrapping public key to encrypt your key material generated externally; Import the key material - Upload the encrypted key material along with the import token Option \"1) Generate key material on your HSM,...\" is incorrect because origin must be EXTERNAL, not AWS_KMS. Option \"1) Create a KMS key with origin...\" describes certificate-based authentication, not key import. Option \"1) Download the KMS wrapping key from...\" has steps out of order (you must create the KMS key first to get the wrapping key specific to that key). Reference: https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys-conceptual.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "1) Download the KMS wrapping key from AWS, 2) Create key material on your HSM, 3) Create a KMS key with origin EXTERNAL, 4) Import the wrapped key material",
+   "1) Create a key with origin EXTERNAL, 2) download the wrapping key and import token, 3) wrap the material, 4) import it",
+   "1) Generate key material on your HSM, 2) Create a KMS key with origin AWS_KMS, 3) Import the key material, 4) Enable the key",
+   "1) Create a KMS key with origin EXTERNAL, 2) Generate a CSR (Certificate Signing Request), 3) Have your HSM sign the CSR, 4) Upload the signed certificate to complete the import"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-30",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An S3 bucket stores millions of small objects encrypted with SSE-KMS. Each PutObject and GetObject generates a separate KMS API call, resulting in high KMS costs. The team wants to reduce costs without changing the encryption type. What should they enable?",
+  "explanation": "S3 Bucket Keys introduce a data key hierarchy where S3 generates a bucket-level key from the KMS key and reuses it for a time-limited period. This dramatically reduces KMS GenerateDataKey requests. S3 Bucket Keys work transparently with SSE-KMS, require no application code changes, and can be enabled on existing buckets without re-encrypting data. Key rotation frequency does not affect per-request KMS API call volume. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-key.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Increase the KMS automatic key rotation interval from one year to three years, reducing the total number of backing key versions and the frequency of re-encryption API calls for new objects.",
+   "Switch from SSE-KMS to SSE-S3 managed encryption, which uses Amazon-managed keys and eliminates all KMS GenerateDataKey API calls during object upload and download operations.",
+   "Enable S3 Bucket Keys, which generate a short-lived bucket-level data key from KMS and reuse it for multiple objects, reducing the per-object KMS API calls significantly.",
+   "Implement client-side encryption with the AWS Encryption SDK and enable data key caching to reuse derived data keys across multiple encrypt operations, reducing per-object KMS API calls."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-82",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A Secrets Manager rotation fails midway. Applications were using the secret before rotation started. What is the current state?",
+  "explanation": "If rotation fails, AWSCURRENT remains intact so applications continue working. AWSPENDING stays until cleanup or next rotation. You should monitor CloudWatch for rotation failures and investigate promptly. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/troubleshoot_rotation.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The secret is rolled back to AWSPREVIOUS automatically for safety",
+   "Secrets Manager deletes the secret and creates a new one with the original value",
+   "AWSCURRENT version remains intact and functional; AWSPENDING is left incomplete",
+   "Both AWSCURRENT and AWSPENDING versions are invalidated; applications cannot authenticate"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-90",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What metric does CloudWatch Logs emit when sensitive data matching data protection policy identifiers is detected?",
+  "explanation": "CloudWatch Logs emits the LogEventsWithFindings metric in the AWS/Logs namespace when sensitive data is detected. This is a vended metric (free of charge) that you can use to create CloudWatch alarms and visualize detection patterns. It helps you monitor how often sensitive data appears in your logs. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/mask-sensitive-log-data.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "DataProtectionViolations metric in the CloudWatch/Security namespace for centralized security monitoring",
+   "SensitiveDataDetected metric in the AWS/Logs namespace with dimensions for log group and data identifier type",
+   "MaskedLogEvents metric in the AWS/DataProtection namespace with counts of masked log entries per identifier",
+   "LogEventsWithFindings in the AWS/Logs namespace, a free metric"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-49",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company stores database credentials in their application code. Security requires moving to a secrets management solution with automatic rotation. Which service should they use?",
+  "explanation": "Secrets Manager is designed for secrets requiring rotation. It has native rotation for RDS, Redshift, and DocumentDB, plus Lambda-based custom rotation. Parameter Store lacks built-in rotation; KMS rotates encryption keys, not credentials. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Key Management Service with automatic key rotation enabled for credential encryption",
+   "AWS Secrets Manager with built-in rotation support for RDS and custom Lambda rotation",
+   "AWS Systems Manager Parameter Store with SecureString parameters and Lambda-based rotation",
+   "AWS Certificate Manager with automatic certificate renewal for database authentication"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-76",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company needs to protect SSL/TLS private keys and run Oracle TDE with FIPS 140-2 Level 3 compliance. Which AWS service should they use?",
+  "explanation": "CloudHSM is ideal for SSL/TLS offloading (private keys protected in HSM), Oracle TDE, SQL Server TDE, and CA operations. These use cases require FIPS 140-2 Level 3 or applications that need PKCS#11/JCE interfaces. Reference: https://docs.aws.amazon.com/cloudhsm/latest/userguide/use-cases.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Secrets Manager for SSL private keys and Parameter Store for Oracle TDE passwords",
+   "AWS Certificate Manager for SSL certificates and KMS for Oracle TDE",
+   "AWS KMS with customer managed keys for SSL certificates and Oracle TDE encryption",
+   "AWS CloudHSM for SSL/TLS offloading and Oracle Transparent Data Encryption"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-94",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What happens when you upload a new version of an object that already has a protected version with Object Lock?",
+  "explanation": "When you PUT a new version of an object that has a protected version, S3 creates the new version successfully. Different versions of the same object can have different retention modes and periods. The existing protected version maintains its independent lock settings. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The new version is created; the old one keeps its own lock",
+   "The upload fails because Object Lock prevents any modifications to objects with the same key name",
+   "The existing version's retention period is extended to match the new version's retention configuration",
+   "The new version inherits the retention settings from the existing protected version automatically for consistency"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-67",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security administrator loses the Crypto Officer credentials for a CloudHSM cluster. AWS Support is contacted for key recovery. What can AWS do?",
+  "explanation": "ONLY you have access to your CloudHSM keys. AWS cannot access, recover, or see your keys under any circumstances. If you lose Crypto Officer credentials, the keys are permanently inaccessible. This is a key security feature. Reference: https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS can provision a new HSM and transfer keys from the cluster's encrypted backup",
+   "Nothing; AWS cannot access or recover the keys",
+   "AWS can recover the keys from their backup systems with proper authorization",
+   "AWS can reset the Crypto Officer password and restore access within 24 hours"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-23",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Your organization's compliance team requires that all access to an S3 bucket containing sensitive logs must use TLS/SSL encryption in transit. You need to add a policy statement to the bucket policy that enforces this requirement. Which policy statement correctly enforces TLS/SSL for all access to the bucket?",
+  "explanation": "The correct approach to enforce TLS/SSL on S3 is to use an explicit Deny statement with aws:SecureTransport: false. This condition evaluates to true when the request is sent over HTTP (unencrypted), and the Deny effect blocks it. Because explicit Deny always takes precedence over Allow in IAM policy evaluation, this guarantees no unencrypted access regardless of what other policies may allow. The Resource must include both the bucket ARN (for bucket-level operations) and the bucket ARN with /* (for object-level operations) to cover all S3 actions. Why other options are incorrect: Allow with aws:SecureTransport: true: This only allows TLS requests but does not deny non-TLS requests. Without an explicit Deny, non-TLS requests could still be permitted by other Allow statements in IAM policies or bucket policies. Allowing TLS is not the same as denying non-TLS.; Deny with only the object resource ( /*): This omits the bucket-level resource ARN. Bucket-level operations like ListBucket or GetBucketAcl would not be covered by this statement, leaving a gap in TLS enforcement.; Deny with aws:SecureTransport: true: This is backwards — it denies requests that DO use TLS, which would block all HTTPS access while allowing unencrypted HTTP access. This is the opposite of the intended behavior. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "{ \"Sid\": \"DenyNonTLS\", \"Effect\": \"Deny\", \"Principal\": \"*\", \"Action\": \"s3:*\", \"Resource\": [ \"arn:aws:s3:::my-logs-bucket\", \"arn:aws:s3:::my-logs-bucket/*\" ], \"Condition\": { \"Bool\": { \"aws:SecureTransport\": \"false\" } } }",
+   "{ \"Sid\": \"DenyNonTLS\", \"Effect\": \"Deny\", \"Principal\": \"*\", \"Action\": \"s3:*\", \"Resource\": \"arn:aws:s3:::my-logs-bucket/*\", \"Condition\": { \"Bool\": { \"aws:SecureTransport\": \"false\" } } }",
+   "{ \"Sid\": \"DenyInsecure\", \"Effect\": \"Deny\", \"Principal\": \"*\", \"Action\": \"s3:*\", \"Resource\": [ \"arn:aws:s3:::my-logs-bucket\", \"arn:aws:s3:::my-logs-bucket/*\" ], \"Condition\": { \"Bool\": { \"aws:SecureTransport\": \"true\" } } }",
+   "{ \"Sid\": \"AllowOnlyTLS\", \"Effect\": \"Allow\", \"Principal\": \"*\", \"Action\": \"s3:*\", \"Resource\": [ \"arn:aws:s3:::my-logs-bucket\", \"arn:aws:s3:::my-logs-bucket/*\" ], \"Condition\": { \"Bool\": { \"aws:SecureTransport\": \"true\" } } }"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-20",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A government agency hosts their public DNS zone in Amazon Route 53. They are required to implement DNSSEC signing for their domain to protect DNS responses from spoofing and to allow resolvers to verify the authenticity of DNS records. Which steps are required to enable DNSSEC signing for a Route 53 public hosted zone?",
+  "explanation": "Route 53 DNSSEC signing requires an asymmetric customer managed KMS key with the ECC_NIST_P256 key spec, and the key must be in the us-east-1 Region. After enabling signing, you must add the Delegation Signer (DS) record to the parent zone at your domain registrar to establish the chain of trust. Symmetric keys cannot be used for DNSSEC. ACM certificates are for TLS, not DNS signing. Resolver DNSSEC validation is for validating signed responses, not for signing your own zone. Reference: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-configuring-dnssec.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create a symmetric KMS key in any Region, enable DNSSEC signing on the hosted zone referencing the symmetric key, and add the DS record to the parent zone.",
+   "Enable Route 53 Resolver DNSSEC validation on the hosted zone, which automatically generates signing keys and publishes DS records to the parent zone registrar.",
+   "Create an asymmetric KMS key with ECC_NIST_P256 key spec in us-east-1, enable DNSSEC signing on the hosted zone, and add the DS record to the parent zone registrar.",
+   "Import a third-party RSA 2048-bit signing key into AWS Certificate Manager, enable DNSSEC on the hosted zone with the imported certificate, and update the NS records."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-29",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A data analytics team wants to encrypt data at rest and in transit for their Amazon EMR cluster processing sensitive healthcare data. They need to understand how EMR integrates with AWS KMS for encryption. Which statement about EMR encryption with KMS is TRUE?",
+  "explanation": "EMR supports two KMS-based encryption modes for S3 data (EMRFS): SSE-KMS, where S3 encrypts data server-side using KMS, and CSE-KMS, where the EMR cluster encrypts data client-side before it is sent to S3. CSE-KMS provides stronger data sovereignty guarantees because the data is encrypted before it ever leaves the cluster. Why the other options are incorrect: EMRFS via KMS but requiring LUKS for local disk encryption: EMR natively supports KMS for both EMRFS (S3) and local disk (EBS volume) encryption through the EMR security configuration. Manual LUKS configuration at the OS level is not required.; Each cluster node calling KMS directly for every read/write operation: EMR uses envelope encryption. KMS generates a data key once per context; that data key is cached on the cluster node and used for the actual encrypt/decrypt operations. Direct KMS calls are not made for every individual read or write, which would introduce unacceptable latency at scale.; The same KMS key cannot be used for both local disk and EMRFS encryption: This is false — EMR security configurations allow the same customer managed KMS key to be specified for both local disk (EBS) encryption and EMRFS S3 encryption, simplifying key management. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/services-emr.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "EMR supports encrypting EMRFS data in S3 using KMS, but local disk encryption requires LUKS encryption configured at the OS level.",
+   "EMR supports SSE-KMS and CSE-KMS for S3 data; CSE-KMS encrypts before data leaves the cluster.",
+   "When using KMS for EMR encryption, each EMR cluster node retrieves the data encryption key directly from KMS for every read/write operation.",
+   "You can use the same KMS key for encrypting both local disk volumes and EMRFS data in S3."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-17",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company stores their Amazon RDS PostgreSQL database credentials in AWS Secrets Manager. They need to configure automatic rotation so that the database password is changed every 30 days without application downtime, using the single-user rotation strategy. What infrastructure does Secrets Manager require for automatic rotation?",
+  "explanation": "Secrets Manager automatic rotation uses a Lambda function that handles the four-step rotation process: createSecret, setSecret, testSecret, and finishSecret. For RDS databases, the Lambda function must be deployed in a VPC with network access to the database instance or use a VPC endpoint for Secrets Manager. Secrets Manager provides managed Lambda function templates for common databases. Rotation does not use IAM for direct database connections, SSM Automation documents, or Step Functions state machines. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "An SSM Automation document that defines the rotation steps including connecting to the database, changing the password, and updating the secret value in Secrets Manager.",
+   "A Step Functions state machine that orchestrates the multi-step rotation process including generating a new password, updating RDS, and verifying the new credentials.",
+   "An IAM role with permissions to connect to the RDS instance and execute ALTER USER SQL commands, which Secrets Manager assumes during the rotation process.",
+   "A Lambda rotation function deployed in a VPC with network connectivity to the RDS instance, which Secrets Manager invokes to update the secret and database password."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-62",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A global application needs data encrypted in us-east-1 to be decryptable in eu-west-1 without cross-region API calls. What KMS feature should they use?",
+  "explanation": "Multi-Region keys are interoperable KMS keys in different regions with the same key material. Data encrypted in one region can be decrypted in another using the related multi-Region key, without cross-region calls. Useful for DR and global apps. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/multi-region-keys-overview.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Global KMS keys that are accessible from all regions through a global endpoint",
+   "Key aliases that point to different regional keys with synchronized key material",
+   "Multi-Region keys that share key material and can decrypt each other's ciphertext",
+   "Cross-region key replication that automatically copies the key to all enabled regions"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-71",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A CloudFront distribution needs an ACM certificate. The team created the certificate in eu-west-1 where their application runs. What happens?",
+  "explanation": "CloudFront is a global service and can ONLY use ACM certificates from us-east-1 (N. Virginia). Regional services like ALB/NLB require certificates in the same region as the load balancer. Reference: https://docs.aws.amazon.com/acm/latest/userguide/acm-regions.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "CloudFront automatically replicates the certificate to edge locations worldwide",
+   "Request it in us-east-1; CloudFront only uses certificates from there",
+   "CloudFront can use certificates from any region as long as they're in the same account",
+   "The certificate works but with higher latency due to cross-region certificate validation"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-99",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What happens to log data encrypted with a KMS key if you later disassociate that key from the log group?",
+  "explanation": "After disassociating a KMS key, CloudWatch Logs can still read previously encrypted data as long as the key remains enabled and CloudWatch has permissions. Newly ingested data uses the default CloudWatch Logs encryption method. However, if the KMS key is later disabled or deleted, previously encrypted logs become unreadable. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/encrypt-log-data-kms.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Previously encrypted data remains encrypted with the KMS key and can still be read; new logs use default encryption",
+   "All encrypted log data becomes inaccessible until you associate a new KMS key with the log group",
+   "All log data including historical logs is immediately re-encrypted with default CloudWatch encryption for continuity",
+   "CloudWatch automatically migrates encrypted data to default encryption over a 24-hour transition period"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-92",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "When you associate an AWS KMS key with a CloudWatch Logs log group, which log data gets encrypted with that key?",
+  "explanation": "When you associate a KMS key with a log group, only newly ingested data after the association is encrypted using that key. Previously ingested data remains encrypted with whatever method was used when it was ingested (either default CloudWatch encryption or a previous KMS key). Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/encrypt-log-data-kms.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Only data ingested after the key is associated with the log group",
+   "Only log data exported to S3 is encrypted with the KMS key; data stored in CloudWatch uses default encryption",
+   "All log data in the log group including historical data is re-encrypted with the new KMS key automatically",
+   "All log data in the log group regardless of ingestion time; CloudWatch immediately re-encrypts historical data"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-91",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What is the primary benefit of using custom key stores (CloudHSM or External Key Stores) over standard KMS keys?",
+  "explanation": "The primary benefit of custom key stores is that you OWN and CONTROL the key material and the HSMs/key managers. This may be required by certain regulatory frameworks that don't allow multi-tenant services to hold keys. However, custom key stores have higher management burden and cost, don't support all KMS features, and are NOT more secure than standard KMS - just different control models. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/key-store-overview.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Custom key stores enable you to own and control the key material and HSMs, which some regulations require",
+   "Custom key stores provide faster cryptographic operations and lower latency for high-throughput applications",
+   "Custom key stores automatically replicate key material across Regions for improved disaster recovery capabilities",
+   "Custom key stores support all key types including asymmetric keys and HMAC keys not available in standard KMS"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-110",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Which AWS service has built-in support for validating Nitro Enclave attestation documents?",
+  "explanation": "AWS KMS has built-in support for Nitro Enclave attestation. KMS can ingest attestation documents and validate PCR measurements against condition keys (kms:RecipientAttestation:ImageSha384, etc.) in key policies. This allows you to restrict KMS operations to specific enclaves based on their measurements. Reference: https://docs.aws.amazon.com/enclaves/latest/user/set-up-attestation.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Key Management Service has built-in ability to ingest and validate attestation documents",
+   "AWS Certificate Manager validates attestation documents when issuing certificates to enclaves",
+   "AWS Secrets Manager can validate attestation documents when enclaves retrieve secrets",
+   "AWS Systems Manager Parameter Store validates attestation for secure parameter retrieval"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-70",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An administrator schedules a KMS key for deletion with a 7-day waiting period. On day 4, they realize the key is still needed. What can they do?",
+  "explanation": "During the waiting period (7-30 days), you can cancel deletion. The key returns to disabled state - you must explicitly enable it to use it again. After the waiting period, deletion is permanent with no recovery option. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Nothing - once scheduled, deletion cannot be canceled and the key is already disabled",
+   "Contact AWS Support to expedite restoration before the 7-day period expires",
+   "Restore the key from the automatic backup that KMS creates before scheduling deletion",
+   "Cancel the deletion; the key becomes disabled, then re-enable it"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-126",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Can you disable secrets encryption after enabling it on an Amazon EKS cluster?",
+  "explanation": "You cannot disable secrets encryption after enabling it on an EKS cluster. This action is irreversible. Once enabled, all secrets (and in v1.28+ all API data) remain encrypted. This is an important consideration before enabling encryption on existing clusters. Reference: https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, secrets encryption is irreversible once enabled and cannot be disabled",
+   "Yes, but requires cluster recreation with a new control plane and etcd database",
+   "Yes, by updating the cluster configuration and re-encrypting secrets with default encryption",
+   "Yes, but only if you decrypt all existing secrets first using kubectl commands"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-45",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A database requires zero-downtime credential rotation. With single-user rotation, there's a brief window where the old password is invalidated before apps get the new one. What strategy avoids this?",
+  "explanation": "Alternating users strategy maintains two database users (e.g., user1, user2). Rotation updates the INACTIVE user's password. Apps using the CURRENT user continue working. After rotation, apps switch to the newly-rotated user. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets_strategies.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Immediate rotation that updates all applications simultaneously using blue-green deployment",
+   "Alternating users rotation maintaining two database users and rotating the inactive one",
+   "Coordinated rotation with application health checks before invalidating old credentials",
+   "Cached rotation where applications cache credentials for 24 hours during rotation windows"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-118",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Can an object version have both a retention period and a legal hold simultaneously?",
+  "explanation": "Yes, an object version can have BOTH a retention period AND a legal hold. They work independently. If retention expires while legal hold is active, the object remains protected. If you remove the legal hold but retention is still active, the object remains protected. This provides layered, defense-in-depth protection. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, you must choose either retention period or legal hold; they are mutually exclusive protection mechanisms",
+   "No, legal holds automatically override and replace any existing retention periods on the object version",
+   "Yes, but only in Governance mode; Compliance mode does not support combining retention periods with legal holds",
+   "Yes, an object can have both; removing one does not affect the other, providing layered protection"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-44",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security team is designing a multi-region disaster recovery strategy for encrypted applications. They need to ensure KMS keys can failover to another region automatically. Which solution provides this capability?",
+  "explanation": "Multi-region keys in KMS provide related keys in different regions with the same key material and key ID. Data encrypted with the primary key can be decrypted using replica keys in other regions without re-encryption. This enables cross-region disaster recovery and data migration. Single-region keys require re-encryption when moving data across regions. AWS KMS doesn't have automatic key replication or global keys features - multi-region keys must be explicitly created and managed. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/multi-region-keys-overview.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use AWS Key Management Service global keys feature that creates a single logical key spanning multiple regions with automatic failover when a region becomes unavailable",
+   "Enable automatic key replication in KMS, which synchronizes key material across all enabled regions and maintains consistent Key IDs for cross-region encrypted object access",
+   "Create a multi-region KMS key with primary key in us-east-1 and replica keys in us-west-2 and eu-west-1, enabling seamless decryption of data encrypted in any region using the replica keys",
+   "Create identical single-region KMS keys in each region with the same key policies, then use AWS Backup to automatically replicate encrypted data and re-encrypt with the target region's key during restore"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-54",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A key policy allows cross-account access to Account B. The security team wants to restrict access to only specific roles in Account B. Which condition key helps?",
+  "explanation": "Use kms:CallerAccount to verify the caller's account, and combine with aws:PrincipalArn conditions to restrict to specific roles. This provides fine-grained cross-account access control beyond just allowing the entire account. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/policy-conditions.html#conditions-kms-caller-account (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "kms:CallerAccount together with aws:PrincipalArn for the roles",
+   "aws:SourceAccount to verify which account is making the KMS API request",
+   "kms:CrossAccountAccess to enable fine-grained cross-account permission controls",
+   "kms:PrincipalOrgID to verify the caller is in the same AWS Organization"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-72",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A user with s3:BypassGovernanceRetention permission wants to delete an object protected by Governance mode. What additional step is required?",
+  "explanation": "To bypass Governance mode retention, users must have s3:BypassGovernanceRetention permission AND explicitly include the x-amz-bypass-governance-retention:true header in their API request. The S3 console automatically includes this header if you have the permission. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "They must create a support ticket with AWS to temporarily disable Object Lock on the specific object",
+   "Send the x-amz-bypass-governance-retention:true header with the delete",
+   "They must wait for the retention period to expire; the permission only allows viewing protected objects",
+   "They must first move the object to a different S3 bucket that doesn't have Object Lock enabled"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-108",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Which S3 Inventory fields help you identify Object Lock configuration for objects in a bucket?",
+  "explanation": "S3 Inventory reports Object Lock information using three fields: (1) ObjectLockRetentionMode (GOVERNANCE or COMPLIANCE), (2) ObjectLockRetainUntilDate (expiration timestamp), and (3) ObjectLockLegalHoldStatus (ON or OFF). These fields help you audit and manage locked objects across your buckets. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-managing.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "ObjectProtectionLevel, ObjectRetentionDuration, and ObjectComplianceStatus fields indicate the lock configuration and remaining time",
+   "ObjectWORMMode, ObjectLockTimestamp, and ObjectLegalStatus fields report the lock type and protection end date",
+   "ObjectLockRetentionMode, ObjectLockRetainUntilDate, ObjectLockLegalHoldStatus",
+   "ObjectLockEnabled, ObjectVersionProtected, and ObjectRetentionExpiry fields show whether objects have active lock settings"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-21",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company stores sensitive user profiles in Amazon DynamoDB. Their security policy requires that the encryption key used for the table data at rest is a customer managed KMS key with a specific key policy, and all encryption operations must be auditable through CloudTrail. How should they configure DynamoDB encryption?",
+  "explanation": "DynamoDB supports server-side encryption at rest with customer managed KMS keys. When a CMK is specified, all read and write operations trigger KMS API calls that are logged in CloudTrail, providing full auditability. Customer managed keys allow custom key policies for fine-grained access control. The default AWS owned key does not appear in CloudTrail. Client-side encryption adds application complexity. AWS managed keys ( aws/dynamodb) do not support custom key policies. Reference: https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/EncryptionAtRest.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable DynamoDB encryption at rest using the default AWS owned key, then create a CloudTrail trail with DynamoDB data events to capture all encryption-related API calls.",
+   "Configure DynamoDB to use an AWS managed KMS key ( aws/dynamodb) and customize the key policy to restrict access, since AWS managed keys support custom key policies.",
+   "Implement client-side encryption using the AWS Encryption SDK before writing items to DynamoDB, and configure CloudTrail to capture all KMS API calls for the encryption key.",
+   "Specify a customer managed KMS key when creating or updating the DynamoDB table encryption settings."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-119",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Which prerequisite must be enabled on an S3 bucket before you can use Object Lock?",
+  "explanation": "S3 Object Lock requires S3 Versioning to be enabled on the bucket. Object Lock works by protecting specific object versions - when you lock an object, Amazon S3 stores the lock metadata with that version. You cannot enable Object Lock without versioning. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "S3 Intelligent-Tiering must be enabled to automatically optimize storage costs for long-term locked objects",
+   "S3 Lifecycle policies must be configured to manage the retention periods and deletion of expired locked objects",
+   "S3 Versioning must be enabled because Object Lock protects specific object versions, not just object keys",
+   "S3 Transfer Acceleration must be enabled to support the Object Lock API operations and metadata storage"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-77",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company uses Aurora PostgreSQL, Redshift, and self-hosted MongoDB on EC2. Which databases have native Secrets Manager rotation support?",
+  "explanation": "Secrets Manager provides managed rotation for RDS (including Aurora), Redshift, and DocumentDB. Self-hosted databases like MongoDB on EC2 require custom Lambda functions for rotation. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Only Aurora PostgreSQL has native support; Redshift and MongoDB require custom rotation",
+   "All three have native rotation support as they're running on AWS infrastructure",
+   "Aurora PostgreSQL and Redshift; MongoDB needs a Lambda",
+   "None have native support; all database rotation requires custom Lambda functions"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-05",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Your organization requires that all KMS API calls must originate from within your corporate VPCs. You need to create a key policy condition that enforces this requirement. The VPCs have IDs vpc-11111111 and vpc-22222222, and you have a KMS VPC endpoint with ID vpce-1a2b3c4d. Which condition block correctly restricts KMS key usage to only requests originating from within these VPCs?",
+  "explanation": "There are two valid approaches to restrict KMS key access to VPC-only: aws:sourceVpce — restricts to a specific VPC endpoint. Use when you want to ensure requests come through a particular endpoint ID.; aws:sourceVpc — restricts to specific VPCs by ID. Use when you have multiple VPC endpoints across VPCs and want to allow any of them. Both condition keys only carry values when a request arrives through a VPC endpoint. Requests from the public internet produce null values, causing the condition to evaluate to false and deny access. Why the other options are incorrect: Restricting by private IP range with aws:sourceIP: For requests routed through VPC endpoints, aws:sourceIP does not contain the private IP address — it is empty or null. IP-based conditions do not work for VPC endpoint traffic and would not provide the intended restriction.; Using kms:ViaService with an EC2 service endpoint: kms:ViaService restricts key usage to requests that originate from a specific AWS service (e.g., when EC2 calls KMS on your behalf). It does not restrict based on network origin or VPC membership, so it cannot enforce VPC-only access. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/vpce-policy-condition.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "\"Condition\": { \"StringEquals\": { \"aws:sourceVpce\": \"vpce-1a2b3c4d\" } }",
+   "\"Condition\": { \"IpAddress\": { \"aws:sourceIP\": [\"10.0.0.0/8\"] } }",
+   "\"Condition\": { \"StringEquals\": { \"aws:sourceVpc\": [\"vpc-11111111\", \"vpc-22222222\"] } }",
+   "\"Condition\": { \"StringEquals\": { \"kms:ViaService\": \"ec2.us-east-1.amazonaws.com\" } }"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-13",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company stores sensitive healthcare records in Amazon DynamoDB. They need end-to-end encryption where data is encrypted before it leaves the application, ensuring that even DynamoDB service operators cannot read the plaintext data. Decryption should only be possible by authorized application components. Which approach provides this level of protection?",
+  "explanation": "The AWS Database Encryption SDK (formerly DynamoDB Encryption Client) provides client-side encryption that encrypts data before it is sent to DynamoDB. This ensures end-to-end protection where DynamoDB never sees plaintext data. Server-side encryption at rest protects data on disk but DynamoDB still processes plaintext during read and write operations. Customer managed KMS keys control access but do not prevent service-level access to data in transit. DAX provides caching acceleration, not client-side encryption. Reference: https://docs.aws.amazon.com/database-encryption-sdk/latest/devguide/what-is-database-encryption-sdk.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The AWS Database Encryption SDK to encrypt attributes client-side.",
+   "Use Amazon DynamoDB Accelerator (DAX) with in-transit encryption enabled to encrypt data between the application and the DAX cluster before it reaches DynamoDB.",
+   "Enable DynamoDB encryption at rest with an AWS managed KMS key, which encrypts all data transparently and prevents any DynamoDB operators from accessing plaintext.",
+   "Configure DynamoDB encryption at rest using a customer managed KMS key with a restrictive key policy that grants decrypt access only to the application IAM role."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-100",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "How does S3 handle a simple DELETE request (without version ID) on an object protected by Object Lock?",
+  "explanation": "For a simple DELETE (no version ID) on a locked object, S3 returns 200 OK and inserts a delete marker. The protected object version remains intact. For a permanent DELETE (with version ID), S3 returns 403 Forbidden. This behavior allows lifecycle and deletion workflows to continue. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Amazon S3 creates a special 'pending deletion' marker that becomes active when protection expires",
+   "Amazon S3 queues the delete request and processes it after the retention period expires automatically",
+   "Amazon S3 returns a 403 Forbidden error and prevents any delete marker from being created",
+   "Amazon S3 returns 200 OK and inserts a delete marker, but the protected version remains intact"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-73",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A developer needs to install an SSL certificate on EC2 instances running nginx. The certificate must be ACM-managed. What are their options?",
+  "explanation": "Standard ACM public certificates cannot have private keys exported. However, 'exportable public certificates' allow private key export, as do certificates from ACM Private CA. Alternatively, put an ALB in front of EC2. Reference: https://docs.aws.amazon.com/acm/latest/userguide/acm-exportable-certificates.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure nginx to authenticate to ACM and retrieve the certificate at runtime",
+   "Export the private key from any ACM certificate using the ExportCertificate API",
+   "ACM certificates cannot be used on EC2; they must use certificates from other CAs",
+   "Use exportable ACM certificates, or exportable ACM Private CA certificates"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-24",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company uses AWS Private Certificate Authority to issue certificates for internal services. They need to implement certificate revocation so that clients can verify whether a certificate has been revoked before establishing a TLS connection. Which revocation mechanisms does AWS Private CA support?",
+  "explanation": "AWS Private CA supports two revocation mechanisms that can be enabled independently or together: Certificate Revocation Lists (CRLs) are published to an S3 bucket and contain a list of revoked certificate serial numbers. The OCSP responder is a fully managed service that responds to real-time revocation status queries from clients. OCSP provides faster revocation checking since clients do not need to download and parse a full CRL. Using both provides defense in depth for clients that may support only one mechanism. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/revocation-setup.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Certificate revocation is not supported; you must re-issue all certificates when a compromise occurs.",
+   "Only Certificate Revocation Lists (CRLs) published to an S3 bucket.",
+   "Both CRL (published to S3) and OCSP (via a managed OCSP responder).",
+   "Only OCSP (Online Certificate Status Protocol) through a managed OCSP responder."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-34",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An application needs to encrypt files larger than 100 MB before storing them in S3. Direct encryption with KMS has a 4 KB plaintext data limit for the Encrypt API. How should the application encrypt these large files?",
+  "explanation": "Envelope encryption is the standard pattern for encrypting data larger than 4 KB with KMS. The application calls GenerateDataKey, which returns both a plaintext data key and a KMS-encrypted copy. The application uses the plaintext key to encrypt the data locally (client-side), stores the encrypted data key alongside the encrypted data, and discards the plaintext key from memory. To decrypt, the application calls KMS Decrypt on the encrypted data key, then uses the resulting plaintext key to decrypt the data locally. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html#enveloping (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Upload the file to S3 with SSE-KMS enabled, which handles large file encryption transparently.",
+   "Use CloudHSM to generate a data key and encrypt the file, then store the encrypted key in KMS.",
+   "Split the file into 4 KB chunks, encrypt each chunk individually using the KMS Encrypt API, and reassemble the encrypted chunks.",
+   "Envelope encryption: GenerateDataKey, encrypt locally, store the encrypted key, discard the plaintext key."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-32",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company needs to ensure every object uploaded to an S3 bucket is encrypted with a specific customer managed KMS key. Objects uploaded with a different key or with SSE-S3 should be rejected. How should they enforce this?",
+  "explanation": "S3 default encryption applies to objects uploaded without specifying encryption, but does NOT prevent users from uploading objects with a different key or SSE-S3. To enforce a specific KMS key, a bucket policy Deny statement with the s3:x-amz-server-side-encryption-aws-kms-key-id condition key is needed. This rejects any PutObject where the specified key does not match. The combination of default encryption and policy enforcement ensures both a fallback default and strict enforcement. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/specifying-kms-encryption.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Configure only S3 default encryption with the KMS key, which applies the key to objects uploaded without an encryption header but does not reject objects explicitly encrypted with a different key.",
+   "Create an IAM policy on the uploading roles requiring the x-amz-server-side-encryption-aws-kms-key-id header to match the designated key ARN, which prevents those roles from using other keys.",
+   "Configure S3 default encryption with the KMS key AND add a bucket policy Deny statement that rejects PutObject requests lacking the correct x-amz-server-side-encryption-aws-kms-key-id header.",
+   "Enable S3 Object Lock in Compliance mode on the bucket, which enforces that all objects are stored with server-side encryption using the bucket's default KMS key and prevents any key changes."
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-69",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company wants to use SSL certificates on their Application Load Balancer. The CFO asks about ACM certificate costs. What should you tell them?",
+  "explanation": "ACM public certificates are FREE when used with integrated AWS services (CloudFront, ELB, API Gateway). You only pay for the AWS resources. ACM Private CA certificates have associated monthly fees. Reference: https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Public certificates are free with integrated services; you pay only for resources",
+   "$0.75 per certificate per month for public certificates used with AWS services",
+   "$400 per certificate per year, aligned with commercial CA pricing",
+   "$10 per certificate per month, with volume discounts available for 100+ certificates"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-58",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security engineer needs to allow specific compliance auditors to view unmasked sensitive data in CloudWatch Logs. What IAM permission must be granted?",
+  "explanation": "Only users with the logs:Unmask IAM permission can view unmasked data in log groups with data protection policies. Without this permission, users see masked data at all egress points. This allows granular control over who can see sensitive information while still allowing broad access to logs for troubleshooting. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/mask-sensitive-log-data.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The cloudwatch:UnmaskSensitiveData permission combined with logs:FilterLogEvents for query access",
+   "The logs:Unmask permission for the protected log groups",
+   "The logs:GetLogEvents permission with a resource-based policy condition allowing unmasked access",
+   "The logs:DescribeLogGroups permission with kms:Decrypt for the associated KMS key used for masking"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-60",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An application needs to migrate encrypted data from one KMS key to another without ever exposing plaintext to the application. Which API should be used?",
+  "explanation": "ReEncrypt decrypts ciphertext under one key and re-encrypts it under another key entirely within KMS. The plaintext is never exposed to the caller, making it ideal for key migration or changing encryption contexts securely. Reference: https://docs.aws.amazon.com/kms/latest/APIReference/API_ReEncrypt.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "GenerateDataKey with the new key to create new data keys for re-encryption",
+   "CopyEncryptedData API that handles key migration transparently in KMS",
+   "Decrypt with the old key then Encrypt with the new key in a single atomic transaction",
+   "ReEncrypt, which decrypts and re-encrypts inside KMS"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-134",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "How can you share an AWS Private CA across multiple AWS accounts?",
+  "explanation": "AWS Private CA administrators can share CAs across accounts using AWS Resource Access Manager (RAM) or resource-based policies. RAM sharing allows authorized principals in other accounts to issue certificates from the shared CA without duplicating CA infrastructure or exporting private keys. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/pca-resource-sharing.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create identical CAs in each account using the same configuration parameters for consistency",
+   "Use AWS Resource Access Manager (RAM) to share the CA, allowing principals to issue certificates",
+   "Use AWS Organizations to automatically replicate the CA to all member accounts in the organization",
+   "Export the CA private key to S3 with cross-account access and import it into each account"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-53",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company needs certificates for internal microservices that communicate within their VPC. These certificates shouldn't be publicly trusted. What should they use?",
+  "explanation": "ACM Private CA creates a private certificate authority for internal resources. Private certificates are trusted within your organization but not publicly. This is ideal for internal microservices, IoT devices, and VPN authentication. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/PcaWelcome.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Self-signed certificates managed outside of ACM for internal-only trust",
+   "ACM Private CA to issue private certificates for internal services",
+   "ACM public certificates with restricted access using certificate transparency logs",
+   "ACM public certificates configured with private DNS names instead of public domains"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-39",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A financial services company runs Apache Spark jobs on Amazon EMR that process sensitive transaction data across multiple nodes. To comply with data protection regulations, they must encrypt all data exchanged between cluster nodes. How should they configure inter-node encryption?",
+  "explanation": "EMR security configurations provide a centralized way to enable encryption in-transit, which automatically configures TLS encryption for inter-node communication across Spark, HDFS, MapReduce, and other frameworks. This is far simpler than manually configuring Spark settings or deploying IPsec. Note: VPC encryption in transit is a different feature that provides Nitro-based automatic encryption but requires supported instance types. Reference: https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-data-encryption.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Modify the Spark configuration to set spark.authenticate.enableSaslEncryption=true and spark.network.crypto.enabled=true, then manually configure certificates for each worker node",
+   "Deploy AWS Certificate Manager Private CA to issue certificates for each EMR node, then configure IPsec tunnels between all node pairs using AWS VPN",
+   "Configure VPC encryption in transit to enforce automatic encryption of all network traffic between EC2 instances within the same VPC subnet where the EMR cluster runs",
+   "Enable encryption in-transit in the EMR security configuration, which activates TLS for inter-node communication in Spark, HDFS, and other frameworks automatically"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-81",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A custom rotation Lambda function has been written for Secrets Manager. Which four steps must it implement to complete rotation?",
+  "explanation": "Rotation Lambda uses four steps: createSecret (creates new version with AWSPENDING), setSecret (updates service with new credentials), testSecret (verifies new credentials work), finishSecret (moves AWSPENDING to AWSCURRENT). Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotate-secrets_lambda.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "authenticate, generateCredential, validateCredential, storeCredential for the secret lifecycle",
+   "generateNewSecret, disableOldSecret, activateNewSecret, deleteOldSecret for credential swap",
+   "createSecret, setSecret, testSecret, finishSecret to handle the rotation workflow stages",
+   "initializeRotation, updateDatabase, verifyConnection, completeRotation for database secrets"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-123",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What type of connectivity do Nitro Enclaves have with their parent EC2 instance?",
+  "explanation": "Nitro Enclaves have only secure local socket connectivity with their parent instance. They have no persistent storage, no interactive access (cannot SSH), and no external networking. Users cannot access enclave data from the parent instance, even as root/admin. This isolation ensures sensitive data security. Reference: https://docs.aws.amazon.com/enclaves/latest/user/nitro-enclave.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Full network access through a dedicated virtual ethernet interface with firewall rules applied",
+   "VPN-encrypted tunnel connection allowing controlled internet access for certificate validation",
+   "Only a local socket channel; no storage, shell or external network",
+   "Direct memory access to parent instance memory for high-performance data processing operations"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-80",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company has existing certificates from DigiCert they want to use with their Application Load Balancer. Can these be used with ACM?",
+  "explanation": "You can import third-party certificates into ACM along with their private keys and certificate chain. Imported certificates work with ACM-integrated services. However, you're responsible for renewal - ACM won't auto-renew imported certificates. Reference: https://docs.aws.amazon.com/acm/latest/userguide/import-certificate.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, ALB only accepts certificates issued directly by ACM's certificate authority",
+   "Yes, import the certificate, private key, and chain into ACM for use with ALB",
+   "No, but you can terminate SSL at EC2 instances behind the ALB instead",
+   "Yes, but only if DigiCert is on AWS's approved certificate authority list"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-42",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security team needs to give an external contractor's IAM role temporary access to decrypt data with a KMS key for a 2-week audit. They don't want to modify the key policy or create permanent IAM policies. What mechanism should be used?",
+  "explanation": "KMS grants provide temporary, delegated access to specific KMS operations without modifying key policies or IAM policies. Grants can be created for any IAM principal (users, roles) and retired when no longer needed. This is ideal for time-limited access like audits or contractor engagements. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/grants.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create temporary IAM credentials for the contractor with an expiration date",
+   "Add the contractor's role ARN to the key policy and remove it after the audit",
+   "Share the key with the contractor's AWS account using Resource Access Manager (RAM)",
+   "Create a KMS grant for the contractor's IAM role with Decrypt permission"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-133",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Can you export key material that you previously imported into AWS KMS?",
+  "explanation": "You CANNOT export any key material that you imported into AWS KMS. AWS KMS cannot return the imported key material to you in any form. This is why you must maintain a copy of your imported key material outside of AWS (preferably in an HSM or key manager) so you can reimport it if needed. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys-considerations.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "No, unless you encrypted the original import using a customer-managed KMS key that still exists",
+   "No, AWS KMS cannot return imported key material in any form; you must maintain external copies",
+   "Yes, using the ExportKeyMaterial API with proper IAM permissions and MFA authentication enabled",
+   "Yes, but only within 30 days of import and only to the AWS account that performed the import"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-128",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What requirements must a KMS key meet to be used for EKS secrets encryption?",
+  "explanation": "The KMS key for EKS secrets encryption must be: 1) Symmetric, 2) Can encrypt and decrypt data, 3) Created in the same AWS region as the cluster, and 4) If from a different account, the IAM principal must have access to the key. Multi-region keys are not required. Reference: https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Customer managed key, configured for ABAC, has CloudTrail logging enabled, supports cross-account access",
+   "Symmetric key, can encrypt and decrypt data, created in same region as cluster, principal has access",
+   "Asymmetric key, can sign and verify data, created in any region, shared via AWS RAM",
+   "Multi-region key, supports automatic rotation, has grants enabled, minimum 2048-bit RSA"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-75",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A legacy Java application needs to integrate with CloudHSM for cryptographic operations. Which interface should the development team use?",
+  "explanation": "CloudHSM supports industry-standard APIs: PKCS#11 (C/C++), JCE (Java), and Microsoft CNG (Windows). JCE integrates naturally with Java applications and provides standard Java KeyStore functionality. Reference: https://docs.aws.amazon.com/cloudhsm/latest/userguide/use-hsm.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "REST API calls to CloudHSM endpoints using standard HTTP client libraries",
+   "PKCS#11 library since Java applications must use C-based cryptographic interfaces",
+   "Java Cryptography Extension (JCE) provider for seamless Java KeyStore integration",
+   "AWS SDK for Java with CloudHSM-specific extensions for cryptographic calls"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-26",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A Security Engineer discovers that a KMS key used by multiple applications was accidentally scheduled for deletion with the minimum 7-day waiting period. The key encrypts data in DynamoDB, S3, and EBS volumes. It's now day 5 of the waiting period. Which statement is TRUE about this situation?",
+  "explanation": "When a KMS key is in the Pending deletion state, AWS KMS suspends all key management operations on it — including automatic key rotation. Key rotation cannot occur for a key that is scheduled to be deleted, so no new key material is generated during the waiting period. This is the only statement that is unambiguously true. Why the other options are incorrect: The key can be used for decryption but not encryption during the waiting period: False. A key in the Pending deletion state cannot be used for any cryptographic operation — neither encryption nor decryption. All KMS API calls that require the key to be in an enabled state (Encrypt, Decrypt, GenerateDataKey, etc.) return a KMSInvalidStateException.; GetPublicKey remains available during the waiting period: False. The Pending deletion state blocks all KMS API operations, including GetPublicKey. Any attempt to call it returns a KMSInvalidStateException. Note that if a party already downloaded the public key before the deletion was scheduled, they could use it externally — but the API itself is not available during the waiting period.; Encrypted data is automatically re-encrypted before deletion completes: False. AWS KMS never automatically re-encrypts data. If the key is deleted, all data encrypted with it becomes permanently undecryptable. This is precisely why the waiting period exists — to give teams time to identify dependencies and cancel the deletion via CancelKeyDeletion if needed. Note that cancellation restores the key to Disabled state, not Enabled; it must be manually re-enabled. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS KMS will not automatically rotate the key material while it's in the \"Pending deletion\" state.",
+   "The key can still be used for decryption operations during the waiting period, but not encryption operations.",
+   "All encrypted data (DynamoDB, S3, EBS) will be automatically re-encrypted with a different key before the deletion completes.",
+   "For asymmetric keys, the GetPublicKey API remains available during the waiting period so external parties can still encrypt data using the public key."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-111",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "How should you distribute the root CA certificate to establish trust for your Private PKI?",
+  "explanation": "For a private PKI, your organization's IT must ensure that each browser or system has added the private root CA certificate to its trust store. Without this, certification paths cannot be validated, resulting in client errors. This is typically done through Group Policy, MDM, or manual installation. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/ca-hierarchy.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use ACM to automatically deploy the root certificate to all AWS services in your account",
+   "Manually add the root certificate to the trust stores of browsers and systems in your environment",
+   "Enable automatic trust store updates through AWS Systems Manager for all domain-joined computers",
+   "Publish the root certificate to AWS Secrets Manager and configure automatic distribution to EC2 instances"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-08",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company runs hundreds of microservices on Amazon EKS that communicate using mutual TLS (mTLS). They need to issue short-lived certificates (valid for 24 hours) to each service at scale, minimizing the risk from compromised certificates and eliminating the need for certificate revocation infrastructure. Which solution provides scalable short-lived certificate issuance?",
+  "explanation": "AWS Private CA offers a short-lived certificate mode optimized for high-volume issuance of certificates with validity periods up to seven days at a reduced cost compared to general-purpose mode. Short-lived certificates minimize the risk from compromise because they expire quickly, reducing the need for revocation infrastructure. Integration with service mesh tools like AWS App Mesh or Istio provides automated certificate rotation. ACM public certificates cannot be issued with 24-hour validity and are not designed for mTLS between internal services. Reference: https://docs.aws.amazon.com/privateca/latest/userguide/short-lived-certificates.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use ACM to issue public certificates for each microservice with automatic renewal, and configure EKS pods to retrieve certificates from ACM using IAM Roles for Service Accounts.",
+   "Use AWS Private CA configured in short-lived certificate mode.",
+   "Use AWS Secrets Manager to store pre-generated TLS certificate-key pairs with 24-hour rotation, and configure EKS pods to retrieve their certificates at startup using the Secrets Manager CSI driver.",
+   "Deploy cert-manager on EKS with a self-signed CA issuer that generates 24-hour certificates for each pod, storing the CA private key in a Kubernetes secret encrypted with KMS."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-83",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A high-volume bucket using SSE-KMS is generating excessive KMS API costs and CloudTrail events. How can this be optimized?",
+  "explanation": "S3 Bucket Keys generate a bucket-level data key from your KMS key, used to encrypt individual object data keys. This dramatically reduces KMS API calls (up to 99% reduction) and associated CloudTrail events while maintaining SSE-KMS security. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-key.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Reduce the bucket's request rate to stay within KMS free tier limits",
+   "Enable S3 Bucket Keys to cut KMS calls by up to 99%",
+   "Switch to SSE-S3 which doesn't use KMS and has no per-request costs",
+   "Configure KMS key caching in the S3 service to reduce API calls"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-48",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An AWS service receives a KMS grant to use a key. The security team wants to ensure the service can only operate on resources with a specific tag. What grant feature enables this?",
+  "explanation": "Grant constraints like EncryptionContextEquals require specific encryption context values for operations. By requiring the tag value in the encryption context, you ensure operations only work for properly tagged resources (assuming the tag is included in context). Reference: https://docs.aws.amazon.com/kms/latest/developerguide/grant-manage.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Grant constraints on encryption context that include the tag",
+   "Grant policies that attach IAM-style tag conditions to the grant permissions",
+   "Grant constraints with tag conditions specifying required resource tags",
+   "Grant scope that limits operations to resources matching a tag-based ARN pattern"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-43",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security team wants to prevent log group administrators from deleting log data while still allowing CloudWatch Logs to decrypt logs for viewing. What is the minimum KMS key policy permission CloudWatch Logs requires?",
+  "explanation": "CloudWatch Logs requires kms:Encrypt (for ingesting new logs), kms:Decrypt (for reading logs), kms:ReEncrypt* (for key rotation), kms:GenerateDataKey* (for envelope encryption), and kms:Describe* (for key metadata) permissions. These permissions should be granted to the logs.region.amazonaws.com service principal in the KMS key policy. Reference: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/encrypt-log-data-kms.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Only kms:Decrypt permission is needed for CloudWatch Logs to decrypt and display log data to authorized users",
+   "Only kms:GenerateDataKey permission is required since CloudWatch uses envelope encryption for all operations",
+   "CloudWatch Logs requires kms:CreateGrant permission to delegate decryption capabilities to log group administrators",
+   "kms:Encrypt, Decrypt, ReEncrypt*, GenerateDataKey* and Describe*"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-97",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A CloudHSM cluster has Crypto Officer (CO) and Crypto User (CU) accounts. Which operations can each perform?",
+  "explanation": "Crypto Officer (CO) manages HSM users and keys (create, delete, share) but CANNOT perform cryptographic operations. Crypto User (CU) performs cryptographic operations (encrypt, decrypt, sign) using keys they have access to. Reference: https://docs.aws.amazon.com/cloudhsm/latest/userguide/cli-users.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "CO performs encryption and signing; CU manages users and keys for the cluster",
+   "Both CO and CU can perform all operations but with different audit logging levels",
+   "CO manages users and keys; CU performs crypto operations",
+   "CO has full access to all operations; CU is restricted to read-only operations"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-84",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A compliance requirement mandates 'two independent layers of encryption' for data at rest. Which S3 option satisfies this?",
+  "explanation": "DSSE-KMS applies two distinct layers of AES-256 encryption, each using a unique data key derived from your KMS key. This meets compliance requirements for multi-layer encryption without implementing client-side encryption. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingDSSEncryption.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Two separate SSE-KMS keys configured for primary and backup encryption",
+   "SSE-KMS with a customer managed key plus client-side encryption for two layers",
+   "SSE-S3 combined with S3 Object Lock for layered protection",
+   "DSSE-KMS, which applies two layers of encryption"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-10",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A financial services company uses AWS CloudHSM for cryptographic operations in their payment processing system. They need to ensure high availability of the HSM cluster so that key operations continue if a single Availability Zone becomes unavailable. The solution must maintain the same key material across all HSM instances. How should the cluster be configured?",
+  "explanation": "A CloudHSM cluster can span multiple Availability Zones by adding HSM instances in different AZs. The cluster automatically synchronizes keys, users, and policies across all HSMs in the cluster. If one HSM or AZ becomes unavailable, the CloudHSM client automatically routes requests to available HSMs. Deploying separate clusters would not share key material automatically. CloudHSM does not have an AWS-managed high availability feature that provisions standby HSMs; you must explicitly add HSMs to additional AZs. Reference: https://docs.aws.amazon.com/cloudhsm/latest/userguide/clusters.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Add HSM instances to the CloudHSM cluster in at least two different Availability Zones, as the cluster automatically synchronizes key material across all HSMs in the cluster.",
+   "Deploy two separate CloudHSM clusters in different Availability Zones and configure application-level failover between the clusters using Route 53 health checks.",
+   "Deploy a CloudHSM cluster with a single HSM and enable the AWS-managed high availability feature that automatically provisions a standby HSM in a different AZ.",
+   "Enable CloudHSM automated backups with cross-Region replication and configure the application to restore from backup in a different AZ if the primary HSM becomes unavailable."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-16",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A financial services company has a regulatory requirement mandating that cryptographic keys must be generated and stored in dedicated, single-tenant FIPS 140-2 Level 3 validated hardware under the company's exclusive control. They need to use these keys for TLS offloading on their web servers. Which service meets this requirement?",
+  "explanation": "AWS CloudHSM provides single-tenant, dedicated hardware security modules (HSMs) that are validated to FIPS 140-2 Level 3. Customers have exclusive control over the HSMs, including key generation, storage, and management. CloudHSM supports TLS offloading through integration with web servers (like NGINX and Apache) via PKCS#11 or the OpenSSL dynamic engine. While AWS KMS also uses FIPS 140-2 Level 3 validated HSMs, KMS is a multi-tenant managed service where customers do not have direct exclusive control over the underlying hardware. Reference: https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "AWS Certificate Manager for TLS certificate management with automated rotation.",
+   "AWS KMS with a customer managed key.",
+   "AWS KMS with an external key store (XKS) connecting to an on-premises HSM.",
+   "AWS CloudHSM, single-tenant HSMs under the company's exclusive control."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-19",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A healthcare company is building a HIPAA-compliant application that processes sensitive patient data in AWS Nitro Enclaves. They need to establish TLS connections from within the enclave to external APIs and want to use AWS Certificate Manager to manage certificates. Which statement is TRUE about using ACM with Nitro Enclaves?",
+  "explanation": "ACM for Nitro Enclaves works through a local agent that runs inside the enclave. The agent communicates with ACM via a vsock connection to the parent EC2 instance, which acts as a proxy to the ACM API. ACM delivers the certificate and an encrypted private key; the private key is only decrypted inside the enclave's isolated secure memory and never exists in plaintext outside of it. This architecture allows the enclave to establish TLS connections while keeping key material cryptographically protected throughout its lifecycle. Why the other options are incorrect: Enclaves directly call the ACM API: Nitro Enclaves have no direct network access to external AWS APIs. All communication with ACM goes through the agent-to-vsock-to-parent-instance path, not via a direct API call from within the enclave.; Certificates must be exported as PEM files and manually loaded at build time: This would defeat the entire security model. Exporting a private key and bundling it into the enclave image or loading it at build time exposes the key material outside the enclave's protected boundary.; ACM integration is not supported; only self-signed certificates can be used: ACM integration is explicitly supported and is the AWS-recommended approach for managing TLS certificates in Nitro Enclave workloads. Reference: https://docs.aws.amazon.com/enclaves/latest/user/nitro-enclave-refapp.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Certificates from ACM must be exported as PEM files and manually loaded into the Nitro Enclave at build time.",
+   "ACM for Nitro Enclaves runs an agent in the enclave, talking to the parent instance over vsock.",
+   "Nitro Enclaves can directly call the ACM API to retrieve private certificates from ACM Private CA.",
+   "Nitro Enclaves can only use self-signed certificates generated within the enclave; ACM integration is not supported."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-115",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An S3 bucket allows both HTTP and HTTPS access. How do you enforce HTTPS-only access?",
+  "explanation": "Use a bucket policy with 'Deny' effect when 'aws:SecureTransport': 'false'. This blocks HTTP requests while allowing HTTPS. Default encryption protects data at rest but doesn't enforce transport security. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable S3 Block Public Access which automatically enforces HTTPS",
+   "Enable S3 versioning which only works with HTTPS connections",
+   "Configure default encryption which requires secure transport for all operations",
+   "Add a bucket policy with Deny when aws:SecureTransport is false"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-14",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A high-throughput application encrypts millions of small messages per minute using the AWS Encryption SDK with KMS. The application's KMS API call rate is approaching the per-second request quota, causing occasional ThrottlingException errors that impact message processing latency. How should they reduce KMS API calls while maintaining security?",
+  "explanation": "The AWS Encryption SDK supports data key caching, which allows the application to reuse generated data keys for multiple encryption operations within configurable limits for maximum age, maximum bytes, and maximum messages. This dramatically reduces KMS GenerateDataKey calls while maintaining envelope encryption security. Increasing quotas is a short-term fix that does not scale indefinitely. CloudHSM requires significant architectural changes. SSE-S3 only applies to S3 storage, not application-level message encryption. Reference: https://docs.aws.amazon.com/encryption-sdk/latest/developer-guide/data-key-caching.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Enable data key caching in the AWS Encryption SDK.",
+   "Switch to S3 server-side encryption with S3-managed keys (SSE-S3) which eliminates KMS API calls entirely by using Amazon-managed encryption keys for all operations.",
+   "Replace KMS with CloudHSM for encryption operations, which provides dedicated HSM capacity without shared API rate limits and supports higher throughput per device.",
+   "Request a KMS API quota increase through AWS Service Quotas to accommodate the high call volume and add exponential backoff retry logic for remaining throttled requests."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-22",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A company needs to digitally sign software artifacts before distributing them to customers. The signing process must use an RSA key pair where the private key never leaves a FIPS 140-2 validated HSM, and customers verify signatures using the corresponding public key. Which KMS key configuration supports this use case?",
+  "explanation": "KMS asymmetric keys with SIGN_VERIFY key usage are designed for digital signing. The private key remains within the KMS HSMs (FIPS 140-2 validated) and is used via the Sign API. The public key can be downloaded and distributed to customers for offline signature verification. HMAC produces message authentication codes, not public-key digital signatures. ENCRYPT_DECRYPT usage keys cannot be used for signing operations. GenerateDataKeyPair generates data key pairs outside HSM protection, which does not meet the requirement. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/symmetric-asymmetric.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Create an asymmetric KMS key with RSA key spec and SIGN_VERIFY usage, use the Sign API to sign artifacts, and distribute the public key for customer verification.",
+   "Create an asymmetric KMS key with RSA key spec and ENCRYPT_DECRYPT usage, then use the Encrypt API with the private key to produce signatures for each artifact.",
+   "Create a symmetric KMS key and use the GenerateMac API to produce an HMAC signature for each artifact, distributing the same symmetric key to customers for verification.",
+   "Import an RSA private key into KMS as an asymmetric key and use the GenerateDataKeyPair API to derive signing keys for each artifact individually."
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-117",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Can you shorten or extend the retention period of an object protected by Object Lock?",
+  "explanation": "You can ALWAYS extend retention periods (specify later Retain Until Date). You can shorten retention periods ONLY in Governance mode with s3:BypassGovernanceRetention permission and the bypass header. In Compliance mode, shortening is NEVER allowed - only the owning AWS account deletion can remove Compliance protection early. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "You can shorten retention periods in Compliance mode but not in Governance mode for security reasons",
+   "Both, in Governance mode, with s3:BypassGovernanceRetention",
+   "You cannot modify retention periods in either mode once set; you must delete and recreate the object",
+   "You can only extend the retention period by specifying a later Retain Until Date; shortening is never allowed"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-03",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A European government agency wants to use AWS services but has a regulatory requirement that all encryption keys must be stored and managed within their own on-premises hardware security modules (HSMs) located within national borders. AWS must never have access to the key material, but the agency still wants to use AWS KMS APIs for encryption operations. Which KMS feature satisfies this requirement?",
+  "explanation": "KMS external key store (XKS) allows connecting AWS KMS to an external key manager such as on-premises HSMs through an XKS proxy. The key material never leaves the agency HSMs, and all cryptographic operations are performed on the external hardware. This satisfies data sovereignty requirements while providing the convenience of KMS API integration. KMS imported key material transfers key material to AWS (even if temporarily), which may not satisfy the requirement that AWS never has access to the keys. CloudHSM stores keys within the AWS environment. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/keystore-external.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Deploy AWS CloudHSM with a cluster connected to the on-premises HSMs through a VPN tunnel, and use CloudHSM as the key store for KMS operations.",
+   "Configure AWS KMS custom key store backed by a CloudHSM cluster deployed in the agency preferred Region, keeping key material within the AWS CloudHSM FIPS-validated boundary.",
+   "Use AWS KMS with imported key material from the on-premises HSMs, which ensures the key material originated from the agency HSMs and can be deleted from AWS on demand.",
+   "A KMS external key store (XKS) connected to the on-premises HSMs through an XKS proxy."
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-e5-105",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "What is the only way to delete an object in Compliance mode before its retention period expires?",
+  "explanation": "The ONLY way to delete an object in Compliance mode before retention expiry is to delete the entire AWS account. This extreme measure emphasizes the strength of Compliance mode - it's designed for regulatory requirements where no user, including root, can bypass protection. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use S3 Batch Operations with a compliance override token granted by AWS Artifact for regulated workloads",
+   "Use the root account credentials with the s3:BypassComplianceRetention permission and force-delete flag",
+   "Delete the entire AWS account that owns the bucket; there is no other way to remove Compliance protection",
+   "Contact AWS Support to request emergency deletion with proper business justification and compliance approval"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-104",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Can you disable Object Lock or suspend versioning on a bucket after Object Lock has been enabled?",
+  "explanation": "Once Object Lock is enabled on a bucket, you CANNOT disable Object Lock or suspend versioning for that bucket. This is a permanent decision. Plan carefully before enabling Object Lock, as it cannot be reversed. Reference: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-configure.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Yes, but you must first delete all object versions and then contact AWS Support to disable it",
+   "No; Object Lock cannot be disabled, and versioning cannot be suspended",
+   "Yes, but only if all objects with retention periods have expired and no legal holds are active",
+   "No for Object Lock, but versioning can be suspended while keeping Object Lock enabled for new uploads"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-33",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "Account A stores a database credential in AWS Secrets Manager encrypted with a customer managed KMS key. A Lambda function in Account B needs to retrieve this secret at runtime. What is required for cross-account access?",
+  "explanation": "Cross-account Secrets Manager access requires two policy updates: a resource-based policy on the secret allowing the cross-account principal to call GetSecretValue, and a KMS key policy granting kms:Decrypt to the same principal. The AWS managed key ( aws/secretsmanager) does not support cross-account access; a customer managed key is required. Secrets Manager does not integrate with RAM. Multi-Region replication copies within the same account to other Regions, not across accounts. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/auth-and-access_examples_cross.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Replicate the secret to Account B using Secrets Manager multi-Region replication, which creates a read replica of the secret in Account B's Region for local retrieval by the Lambda function.",
+   "Add a resource-based policy to the secret granting Account B's Lambda role GetSecretValue permission, and update the KMS key policy to allow Account B's role to call Decrypt.",
+   "Use AWS Resource Access Manager (RAM) to share the Secrets Manager secret resource with Account B, allowing Account B's Lambda role to call GetSecretValue directly on the shared resource.",
+   "Create a proxy Lambda function in Account A that retrieves the secret value from Secrets Manager and exposes it through an API Gateway endpoint that Account B's Lambda function calls at runtime."
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-02",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A startup is designing their encryption strategy for AWS. They have three distinct use cases:; Use Case A: Encrypt S3 objects with minimal operational overhead; they don't need to manage keys or audit key usage.; Use Case B: Encrypt RDS databases with keys they can audit, rotate automatically, and use across multiple AWS services; they need CloudTrail logs of key usage.; Use Case C: Protect highly sensitive data with keys where they control the key material, can set expiration dates, and can delete the key material at any time to render data unrecoverable. Which key types should be used for each use case?",
+  "explanation": "The correct mapping is AWS owned keys → AWS managed keys → Customer managed keys with imported key material.; Use Case A (minimal overhead, no audit required) → AWS owned keys. AWS owned keys are fully managed by AWS with zero operational overhead, no monthly cost, and no CloudTrail visibility into key usage — exactly what this use case requires. In the S3 context, this is what SSE-S3 uses under the hood. The question asks for key types, so \"AWS owned keys\" is the correct answer; SSE-S3 is an encryption method, not a key type.; Use Case B (audit, automatic rotation, multi-service, CloudTrail) → AWS managed keys. AWS managed keys (e.g., aws/rds) are created and managed by AWS in your account. They appear in CloudTrail, rotate automatically every year, and can be used across AWS services — all with low operational overhead and no key management cost.; Use Case C (control key material, set expiration, render data unrecoverable) → Customer managed keys with imported key material. Importing your own key material is the only way to set an expiration date on the key material and delete it on demand. Deleting the imported material immediately renders all data encrypted with it permanently unrecoverable — this level of control is not possible with AWS owned or AWS managed keys. Why the SSE-S3 / SSE-KMS option is incorrect: It mixes S3 encryption methods (SSE-S3, SSE-KMS) with a KMS key type (Customer managed keys) in the same list. These are different layers of the stack and cannot be compared like-for-like. SSE-S3 is a valid S3 encryption method for Use Case A, but it is implemented using AWS owned keys — making the \"AWS owned keys\" answer both more precise and more consistent in terminology. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use Case A: AWS managed keys, Use Case B: Customer managed keys, Use Case C: AWS owned keys",
+   "A: AWS owned keys; B: AWS managed keys; C: customer managed keys with imported material",
+   "Use Case A: Customer managed keys, Use Case B: AWS managed keys, Use Case C: AWS owned keys",
+   "Use Case A: SSE-S3, Use Case B: SSE-KMS with AWS managed key, Use Case C: Customer managed keys"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-e5-85",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A compliance audit asks how Secrets Manager protects secrets at rest. How should you describe the encryption mechanism?",
+  "explanation": "Secrets Manager uses envelope encryption with AWS KMS. A data key encrypts the secret, then a KMS key encrypts the data key. You can use the default Secrets Manager KMS key or specify a customer managed key. Reference: https://docs.aws.amazon.com/secretsmanager/latest/userguide/security-encryption.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Envelope encryption with an AWS managed or customer managed KMS key",
+   "Secrets are encrypted using AES-256 symmetric encryption with keys stored in Secrets Manager",
+   "Secrets are stored in encrypted S3 buckets with server-side encryption using S3-managed keys",
+   "Secrets are encrypted using the AWS Encryption SDK with local key caching for performance"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-101",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "When connecting an external key store with public endpoint connectivity, what does AWS KMS validate?",
+  "explanation": "When connecting with public endpoint connectivity, AWS KMS sends a GetHealthStatus request to validate: (1) The proxy URI endpoint is accessible, (2) The proxy URI path is correct, (3) The proxy authentication credential is valid. A successful response confirms the endpoint/path are accurate and the proxy authenticated the request. Reference: https://docs.aws.amazon.com/kms/latest/developerguide/about-xks-connecting.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The proxy URI, path and credential, via a GetHealthStatus request",
+   "The external key manager's FIPS 140-2 certification level and compliance with AWS security standards",
+   "The network latency between AWS KMS and the proxy, and the proxy's capacity to handle concurrent requests",
+   "The SSL certificate validity, proxy response time, and available bandwidth for cryptographic operations"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-e5-59",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A security engineer configures IAM policies to grant kms:Encrypt to a role. The role still can't encrypt with the target KMS key. What might be missing?",
+  "explanation": "KMS requires key policies for access. Unlike most AWS services, IAM policies ALONE cannot grant KMS access. The key policy must either allow the specific principal OR allow IAM policies to grant permissions (via the 'Enable IAM policies' statement). Reference: https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "The role also needs kms:GenerateDataKey permission for the encryption to work",
+   "The role needs to be in the same account as the KMS key for IAM policies to work",
+   "The key policy must also allow the role; IAM alone is not enough",
+   "The KMS key must have a key alias configured before IAM policies can reference it"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-51",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "An application stores encrypted data keys for batch processing later. It doesn't need to encrypt data immediately when generating the keys. Which API should it use?",
+  "explanation": "GenerateDataKeyWithoutPlaintext returns only the encrypted data key, not the plaintext. Use this when you need to store the key for later but don't need to encrypt immediately. Call Decrypt when you're ready to use the key. Reference: https://docs.aws.amazon.com/kms/latest/APIReference/API_GenerateDataKeyWithoutPlaintext.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "GenerateDataKey followed immediately by shredding the plaintext from memory",
+   "GenerateDataKey with a flag to suppress the plaintext key from the response",
+   "GenerateDataKeyWithoutPlaintext to receive only the encrypted data key",
+   "CreateDataKey with delayed activation to prevent immediate plaintext access"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-e5-06",
+  "domain": "Data Protection",
+  "skill": "5.x",
+  "question": "A DevOps team needs to provision SSL/TLS certificates through AWS Certificate Manager for applications deployed across multiple AWS accounts and Regions. They want certificates to be automatically renewed without manual intervention and need the validation process to work even when the domain email infrastructure is managed by a third party. Which validation method should they use?",
+  "explanation": "ACM DNS validation requires adding a CNAME record to the domain DNS zone. Once the record is in place, ACM can automatically validate and renew certificates without any manual intervention, making it ideal for automation. DNS validation works regardless of who manages the domain email infrastructure. Email validation requires manual approval for each renewal cycle. ACM does not support HTTP validation; that is a feature of other certificate providers like Let us Encrypt. Reference: https://docs.aws.amazon.com/acm/latest/userguide/dns-validation.html (Adapted from the AWS Security Specialty Study Guide by Radu Lupan, MIT License.)",
+  "options": [
+   "Use ACM HTTP validation by placing a validation file at a specific URL path on the web server, which ACM checks periodically for automatic renewal.",
+   "Use ACM email validation, which sends approval emails to domain contacts registered in WHOIS and the standard admin and postmaster addresses, providing the fastest initial validation.",
+   "Use ACM DNS validation by adding CNAME records to the domain DNS zone.",
+   "Use ACM private certificate authority (Private CA) to issue certificates, which does not require external domain validation and supports automatic renewal across all accounts."
+  ],
+  "correct": [
+   2
+  ]
+ }
+]

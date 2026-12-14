@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "scs-r5-19",
+  "domain": "Data Protection",
+  "skill": "5.3.1",
+  "question": "A database password in Secrets Manager is rotated, and the application briefly fails because it cached the old password. Which design reduces this problem?",
+  "explanation": "Applications should read the secret at runtime, cache it for a short time and refresh it when authentication fails. Disabling rotation and hardcoding the password reduce security.",
+  "options": [
+   "Rotate the password manually once a year at night",
+   "Store the password in the application's configuration file and redeploy it after rotation",
+   "Disable rotation so that the password never changes",
+   "Read it at runtime, cache briefly and retry on auth failure"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r3-05",
+  "domain": "Infrastructure Security",
+  "skill": "3.2.1",
+  "question": "An Image Builder pipeline includes test components. What happens when one of the tests fails?",
+  "explanation": "Image Builder distributes an image only after the build, validate and test phases succeed. A failed test stops the pipeline before distribution, and build instances are terminated on failure by default.",
+  "options": [
+   "The image is distributed with a warning tag that marks it as untested",
+   "The failed test is skipped, and the image is distributed in the next scheduled build cycle",
+   "The image is not distributed",
+   "The build instance is kept running so that the image is distributed manually"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r2-09",
+  "domain": "Incident Response",
+  "skill": "2.1.3",
+  "question": "Before running a fault injection experiment that stops instances in production, what does AWS recommend?",
+  "explanation": "The FIS documentation warns that experiments perform real actions and recommends planning and testing in pre-production first. Stop conditions and alarms should be used, not removed. Experiments run in the account that owns the targets or through supported multi-account setups, not only from the management account.",
+  "options": [
+   "Run the experiment directly in production without any stop conditions, so that the results are realistic",
+   "Run it in pre-production first, because FIS performs real actions on resources",
+   "Disable CloudWatch alarms during the experiment so that they do not stop it",
+   "Run the experiment only from the management account of the organization"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r5-10",
+  "domain": "Data Protection",
+  "skill": "5.2.1",
+  "question": "A company must keep AWS from ever accessing its plaintext encryption keys and must perform cryptographic operations with keys in an HSM cluster it manages directly, using standard PKCS#11 libraries in its applications. Which service fits?",
+  "explanation": "CloudHSM provides single-tenant HSMs that applications use through standard interfaces such as PKCS#11, and the customer manages the keys and users. AWS managed keys are controlled by AWS. Secrets Manager stores secrets, not HSM-backed keys used in place. ACM issues certificates.",
+  "options": [
+   "AWS CloudHSM, used directly by the applications",
+   "AWS Secrets Manager with the keys stored as secrets and rotated every 30 days",
+   "AWS KMS with an AWS managed key such as aws/ebs for each application",
+   "AWS Certificate Manager with private certificates for each application"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r3-12",
+  "domain": "Infrastructure Security",
+  "skill": "3.2.6",
+  "question": "A company wants its CI/CD pipeline to fail the build when the application's dependencies contain critical known vulnerabilities. Which approach fits best?",
+  "explanation": "An automated scan stage that fails on critical findings catches vulnerable dependencies before they ship. Manual reading is unreliable. Monthly scans in production are too late. Freezing dependencies stops security fixes from arriving.",
+  "options": [
+   "Add a manual approval step where a developer reads the dependency list",
+   "Disable dependency updates so that new vulnerabilities are never introduced",
+   "Scan the production instances once a month after deployment is finished",
+   "Add a pipeline stage that scans dependencies and stops on critical findings"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r1-07",
+  "domain": "Detection",
+  "skill": "1.1.5",
+  "question": "Every week an auditor needs evidence that all EBS volumes are encrypted. The company wants this assessment to run automatically and keep a history of results. Which solution is best?",
+  "explanation": "The encrypted-volumes managed rule evaluates each volume when it changes, and Config keeps the compliance history as evidence. Inspector scans software vulnerabilities, not volume encryption. CloudTrail data events for EBS direct APIs log snapshot access, not volume encryption state. Screenshots are manual and weak evidence.",
+  "options": [
+   "Run a weekly Inspector assessment on all instances",
+   "Enable the AWS Config managed rule encrypted-volumes and keep the Config history",
+   "Use Trusted Advisor's security checks in each account and save a screenshot of the results every week",
+   "Enable CloudTrail data events for EBS"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r1-16",
+  "domain": "Detection",
+  "skill": "1.2.5",
+  "question": "An analyst wants to correlate VPC Flow Logs, CloudTrail and GuardDuty findings in one set of visualizations that the SOC can share, while data stays in its existing sources such as Athena and OpenSearch. Which service fits best?",
+  "explanation": "Managed Grafana queries data in place through data source plugins such as Athena, OpenSearch and CloudWatch, and builds shared dashboards. Copying all data into SPICE every minute does not keep it in place, and QuickSight cannot refresh that often. Trusted Advisor and Systems Manager Explorer do not show security logs.",
+  "options": [
+   "AWS Trusted Advisor dashboards",
+   "Amazon QuickSight with all data copied into SPICE every minute",
+   "AWS Systems Manager Explorer",
+   "Amazon Managed Grafana with Athena and OpenSearch data sources"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-d3-43",
+  "domain": "Infrastructure Security",
+  "skill": "3.3.2",
+  "question": "A company has a Direct Connect connection without MACsec support and must encrypt all traffic between its data center and its VPCs. Which solution meets this need?",
+  "explanation": "Running an IPsec Site-to-Site VPN over Direct Connect adds encryption while keeping the private path. Another connection adds redundancy, not encryption. VPC peering connects VPCs only. NAT gateways do not encrypt traffic.",
+  "options": [
+   "A NAT gateway in each VPC",
+   "A Site-to-Site VPN over the Direct Connect connection",
+   "A second Direct Connect connection in another location",
+   "VPC peering between the data center and the VPC"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r5-17",
+  "domain": "Data Protection",
+  "skill": "5.2.4",
+  "question": "The Data Lifecycle Manager team wants to protect EBS-backed AMIs and EBS snapshots with automated policies and copy them to another account. Which statement is correct?",
+  "explanation": "DLM automates the creation, retention, copying and deletion of EBS snapshots and EBS-backed AMIs, including cross-Region and cross-account copies. It cannot manage instance store-backed AMIs or snapshots created by other means, and it works in any account.",
+  "options": [
+   "DLM can manage snapshots that were created manually outside its policies",
+   "DLM can manage instance store-backed AMIs and S3 objects in the same lifecycle policy",
+   "DLM works only in the management account of an organization",
+   "DLM manages EBS snapshots and EBS-backed AMIs and can copy them"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r5-13",
+  "domain": "Data Protection",
+  "skill": "5.2.3",
+  "question": "A company stores logs in S3. They must be in S3 Standard for 30 days, in S3 Glacier Flexible Retrieval until day 365 and then deleted. What should it configure?",
+  "explanation": "Lifecycle rules transition objects between storage classes and expire them on a schedule. Object Lock prevents deletion. Intelligent-Tiering does not delete objects. A custom function is unnecessary work.",
+  "options": [
+   "A Lambda function that runs every night and copies the older objects to S3 Glacier",
+   "An S3 Intelligent-Tiering configuration with the archive tiers turned off",
+   "A Lifecycle rule: transition at day 30, expiration at day 365",
+   "An S3 Object Lock retention period of 365 days in governance mode"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r1-10",
+  "domain": "Detection",
+  "skill": "1.2.1",
+  "question": "A team must record every read of objects in a bucket that contains medical images, including the identity of the caller, for a compliance audit. What should they enable?",
+  "explanation": "Object-level actions such as GetObject are data events, which a trail does not log by default and which identify the caller. Management events cover bucket-level operations such as PutBucketPolicy. Storage Lens gives aggregated usage metrics. Config records bucket configuration, not reads.",
+  "options": [
+   "CloudTrail management events only",
+   "AWS Config recording for S3 bucket resources",
+   "CloudTrail data events for the bucket",
+   "S3 Storage Lens"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r6-02",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.1.1",
+  "question": "A security team wants a central account to receive CloudTrail logs and Config data from all accounts, where only a few people have access. Which account is this in AWS guidance?",
+  "explanation": "A dedicated log archive account in the Security OU stores logs centrally with tightly restricted access. The management account should stay minimal. Sandbox and workload accounts are where activity is produced, not where evidence is kept.",
+  "options": [
+   "The log archive account",
+   "A sandbox account in the Sandbox OU",
+   "The management account",
+   "A production workload account"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r3-20",
+  "domain": "Infrastructure Security",
+  "skill": "3.3.3",
+  "question": "Remote users connect to AWS through AWS Client VPN. The security team wants users to authenticate through the corporate SAML identity provider. Which Client VPN authentication option fits?",
+  "explanation": "Client VPN supports SAML-based federated authentication, which uses the corporate IdP. Mutual certificate authentication alone does not use the IdP. Local Windows accounts are not a directory. Client VPN always requires authentication, and a server certificate in ACM.",
+  "options": [
+   "Mutual authentication with a self-signed certificate on each laptop only",
+   "No authentication, with security groups that limit the client CIDR range",
+   "Active Directory authentication with the local Windows accounts on the laptops",
+   "Federated authentication with SAML"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r4-12",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.1",
+  "question": "A Lambda function in account A must be invoked by an EventBridge rule in account B. Which policy allows this?",
+  "explanation": "A Lambda resource-based policy grants other accounts or services permission to invoke the function, ideally scoped with aws:SourceArn or aws:SourceAccount. SCPs never grant permissions. The execution role controls what the function can do, not who calls it. The KMS key policy is unrelated.",
+  "options": [
+   "An SCP attached to account A that allows lambda:InvokeFunction for all principals in the organization",
+   "A permissions boundary on the function's execution role",
+   "The function's resource-based policy, scoped to account B's rule",
+   "A KMS key policy for the function's environment variables"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r4-19",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.4",
+  "question": "A developer's request to read an S3 object is denied. The identity policy allows s3:GetObject, and the bucket is in the same account. Which tool can show which policy denies the request?",
+  "explanation": "The Policy Simulator evaluates identity policies, and can include resource policies, to show whether an action is allowed or denied and which statement caused it. Inspector, Trusted Advisor and Macie do not evaluate a specific user's request.",
+  "options": [
+   "AWS Trusted Advisor, which checks bucket permissions",
+   "The IAM Policy Simulator",
+   "Amazon Macie, which classifies the object's data and reports the access",
+   "Amazon Inspector, which scans the bucket for vulnerabilities"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r4-25",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.5",
+  "question": "A company finds a role that has not been used for 200 days and has broad permissions. What is the recommended action?",
+  "explanation": "Unused roles with broad permissions are risk with no benefit, so they should be removed after confirmation. Unused roles can still be assumed if the trust policy allows it. More permissions or renaming do not reduce risk.",
+  "options": [
+   "Remove it, or its permissions, after checking with the owner",
+   "Add more permissions so that it is useful again",
+   "Keep the role, because roles that have been unused for 180 days can no longer be assumed",
+   "Rename the role so attackers cannot find it"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r4-04",
+  "domain": "Identity and Access Management",
+  "skill": "4.1.2",
+  "question": "A company wants to give external partners temporary download access to specific S3 objects for one hour, without creating AWS identities for them. What should it use?",
+  "explanation": "A presigned URL grants time-limited access to a specific object using the signer's permissions, with no identity needed for the user. A temporarily public bucket exposes everything. IAM access keys do not expire automatically. An open distribution exposes the objects.",
+  "options": [
+   "A CloudFront distribution with no restrictions in front of the bucket",
+   "S3 presigned URLs created with credentials that can read the objects",
+   "IAM users for each partner with access keys that expire after one hour",
+   "A bucket policy that allows public read access for one hour, removed afterwards"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r4-18",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.3",
+  "question": "A policy contains an Allow for s3:GetObject on a bucket and a Deny for s3:* with the condition aws:SecureTransport false. A request arrives over HTTP. What is the result?",
+  "explanation": "An explicit Deny always overrides an Allow. Over HTTP, aws:SecureTransport is false, so the Deny applies. Specificity does not change the outcome, conditions apply to S3, and the encryption type is irrelevant.",
+  "options": [
+   "Allowed, because conditions are ignored for S3 actions",
+   "Allowed, because the Allow is more specific than the Deny",
+   "Denied only if the object is encrypted with SSE-KMS",
+   "Denied, because the explicit Deny applies"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r3-10",
+  "domain": "Infrastructure Security",
+  "skill": "3.2.5",
+  "question": "A company wants administrators to get shell access to EC2 instances in private subnets without opening inbound ports, without bastion hosts and with all sessions logged. What should it use?",
+  "explanation": "Session Manager needs no inbound ports or bastions, is controlled with IAM and can log session activity to S3 or CloudWatch Logs. The other options open inbound ports or share keys.",
+  "options": [
+   "Systems Manager Session Manager with session logging to S3 or CloudWatch Logs",
+   "SSH from the internet with security groups that allow port 22 from 0.0.0.0/0",
+   "Remote Desktop with network ACLs that allow port 3389 from the office",
+   "A bastion host in a public subnet with shared SSH keys for all administrators"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r2-16",
+  "domain": "Incident Response",
+  "skill": "2.2.4",
+  "question": "A Lambda function's environment variables contained a database password, and the function's code was exposed. What is the correct response?",
+  "explanation": "The exposed password must be changed, and storing it in Secrets Manager removes it from code and configuration. Re-encrypting does not change the exposed value. Memory and log groups do not address the exposure.",
+  "options": [
+   "Delete the CloudWatch log group of the function",
+   "Increase the function's memory so that it runs faster than an attacker",
+   "Encrypt the environment variables with a new customer managed KMS key and keep the same password",
+   "Rotate the password, store it in Secrets Manager and read it at runtime"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r5-01",
+  "domain": "Data Protection",
+  "skill": "5.1.1",
+  "question": "An Application Load Balancer must accept only TLS 1.3 connections from clients. What should the team configure?",
+  "explanation": "Policies named TLS13-1-3-* allow only TLS 1.3. ALB does not support custom security policies. Security groups cannot see TLS versions. ELBSecurityPolicy-2016-08 allows older protocols.",
+  "options": [
+   "A TLS13-1-3 security policy on the HTTPS listener",
+   "A custom security policy that lists only the TLS 1.3 cipher suites the team chose by hand",
+   "A security group rule that blocks clients which try to negotiate TLS 1.2 or older versions",
+   "The ELBSecurityPolicy-2016-08 policy, which is the default for listeners created with the CLI"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r4-01",
+  "domain": "Identity and Access Management",
+  "skill": "4.1.1",
+  "question": "A Cognito identity pool must let visitors browse a public catalog stored in S3 before they sign in, with very limited permissions. How should this be configured?",
+  "explanation": "Identity pools support unauthenticated (guest) identities with their own narrow role. Reusing or sharing the authenticated role gives guests too much. A public bucket removes control over the data.",
+  "options": [
+   "Use the authenticated role for all visitors and remove its permissions after sign-in",
+   "Enable guest access with a separate unauthenticated role that has narrow permissions",
+   "Give unauthenticated users the same role as authenticated users so that their access is consistent",
+   "Make the catalog bucket public and disable the identity pool to simplify the design"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r2-10",
+  "domain": "Incident Response",
+  "skill": "2.1.3",
+  "question": "A company wants to confirm that responders can actually reach a member account during an incident by using the pre-deployed incident response role. What is the best way to validate this?",
+  "explanation": "Only an exercise that really assumes the role and runs the planned steps proves that the trust policy, permissions, SCPs and the responders' own access work together. A successful deployment does not test access paths. Permanent administrator access removes least privilege. Looking at the role without using it does not validate anything.",
+  "options": [
+   "Assume that the role works because the StackSet deployment reported success",
+   "Run a scheduled exercise in which responders assume the role and run read-only investigation steps",
+   "Grant responders permanent AdministratorAccess so that the role does not need testing",
+   "Check the role in the IAM console of the management account only once a year without assuming it"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r5-15",
+  "domain": "Data Protection",
+  "skill": "5.2.3",
+  "question": "An FSx for Lustre scratch file system holds important results. The team wants daily backups. What must they know?",
+  "explanation": "FSx for Lustre backups are supported for persistent file systems not linked to an S3 repository; scratch file systems do not support them. Automatic daily backups are off by default (retention 0). AWS Backup can back up supported file systems.",
+  "options": [
+   "Daily backups are enabled by default with 90 days of retention for all file systems",
+   "Backups are supported only when the file system is linked to an S3 data repository",
+   "Scratch file systems do not support backups, so a persistent file system is needed",
+   "Backups can be created only with the AWS CLI and never with AWS Backup"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r6-04",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.1.2",
+  "question": "A company wants to apply its own custom SCPs and CloudFormation templates to accounts every time Account Factory creates an account in Control Tower. Which solution is designed for this?",
+  "explanation": "Customizations for AWS Control Tower deploys custom templates and SCPs when accounts are created or updated. The other options do not deploy resources to new accounts.",
+  "options": [
+   "Amazon Inspector delegated administration",
+   "AWS Config aggregators",
+   "Customizations for AWS Control Tower",
+   "IAM Access Analyzer archive rules"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r4-16",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.2",
+  "question": "A role is assumed with the session tag Team=red marked as transitive. The session then assumes another role. What happens to the tag?",
+  "explanation": "Transitive session tags persist into chained sessions. Passing a key that matches an inherited transitive tag would fail, but the inheritance itself is the point. Tags do not become boundaries.",
+  "options": [
+   "It is converted into a permissions boundary",
+   "It is passed on to the chained session",
+   "It causes the chained AssumeRole call to fail in all cases",
+   "It is removed and must be passed again"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r3-21",
+  "domain": "Infrastructure Security",
+  "skill": "3.3.4",
+  "question": "A three-tier application has web, application and database tiers. The database must not be reachable from the internet and must not reach the internet. What is the best subnet design?",
+  "explanation": "Isolated subnets have no route to the internet in either direction. Public subnets have an internet route. A NAT gateway gives outbound internet access, which is not allowed. Sharing a subnet with the web tier weakens segmentation.",
+  "options": [
+   "Use isolated subnets with no route to an internet gateway or NAT gateway",
+   "Place the database in the same subnet as the web tier to simplify routing",
+   "Place the database in public subnets with security groups that block all of the inbound traffic",
+   "Place the database in private subnets with a NAT gateway for outbound traffic"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r6-05",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.1.3",
+  "question": "A company does not want AWS AI services to store or use its content to improve the services, in any account or Region. What should it use?",
+  "explanation": "An AI services opt-out policy opts accounts out of content use for service improvement, recorded in every Region. Denying Bedrock calls blocks use entirely. Tag and backup policies do not control content use.",
+  "options": [
+   "A backup policy with no rules defined for AI services",
+   "A tag policy that requires a NoAI tag on every resource",
+   "An SCP that denies all Amazon Bedrock API calls",
+   "An AI services opt-out policy at the organization root"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r2-17",
+  "domain": "Incident Response",
+  "skill": "2.2.4",
+  "question": "An S3 bucket was made public by mistake, and objects were copied by unknown users. Which step comes first to contain the event?",
+  "explanation": "Block Public Access stops public access at once, regardless of the bucket policy or ACLs. Deleting the bucket destroys evidence. Versioning and storage class changes do not stop access.",
+  "options": [
+   "Delete all objects in the bucket and the bucket itself",
+   "Turn on S3 Block Public Access for the bucket, or for the account",
+   "Change the storage class of the objects to S3 Glacier Flexible Retrieval",
+   "Enable S3 Versioning on the bucket"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r1-04",
+  "domain": "Detection",
+  "skill": "1.1.3",
+  "question": "A company stores security events from AWS services and from on-premises firewalls. The analytics team wants them in one data lake in a standard open schema, partitioned by Region and account, without building ETL pipelines for the AWS sources. Which service should they use?",
+  "explanation": "Security Lake collects logs from AWS sources automatically, converts them to OCSF in Apache Parquet, and stores them in S3, partitioned by Region and account. Custom sources such as on-premises firewalls can also be added in OCSF. Detective is for investigation, not a data lake. CloudTrail Lake stores CloudTrail and some other audit events, not a general lake. Audit Manager collects audit evidence.",
+  "options": [
+   "Amazon Detective",
+   "Amazon Security Lake",
+   "AWS CloudTrail Lake",
+   "AWS Audit Manager"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-d1-30",
+  "domain": "Detection",
+  "skill": "1.2.6",
+  "question": "A security team suspects data exfiltration through DNS tunneling from instances in a VPC that uses the Route 53 Resolver. Which log source shows the queried domain names?",
+  "explanation": "Resolver query logs record each DNS query made by resources in the VPC. Flow logs do not record traffic to the Amazon-provided DNS server, and they do not contain domain names. CloudTrail does not log DNS queries. ELB logs cover requests to the load balancer.",
+  "options": [
+   "Route 53 Resolver query logs",
+   "VPC Flow Logs",
+   "CloudTrail management events",
+   "Elastic Load Balancing access logs"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r6-13",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.2.3",
+  "question": "A Firewall Manager security group policy is set to audit only. What happens to noncompliant security groups?",
+  "explanation": "Audit-only policies report noncompliance without remediation; automatic remediation must be enabled for Firewall Manager to change resources. Deletion, replacement and sharing do not happen in audit mode.",
+  "options": [
+   "They are reported but not changed",
+   "They are deleted automatically",
+   "They are replaced by the policy's primary security group",
+   "They are shared with the administrator account"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r2-05",
+  "domain": "Incident Response",
+  "skill": "2.1.2",
+  "question": "A company wants to limit the blast radius if credentials in one workload are compromised. Which design choice best supports this goal before an incident occurs?",
+  "explanation": "Accounts are the strongest isolation boundary in AWS; a compromise in one account does not give access to another, and SCPs limit what is possible in each. Subnets separate network traffic but not IAM access. Broad IAM users and shared roles widen the blast radius.",
+  "options": [
+   "Use one shared IAM role for all workloads so that the activity is easy to audit",
+   "Give each workload team its own IAM user with permissions for all workloads",
+   "Place every workload in one large shared account and use separate VPC subnets to isolate them",
+   "Place each workload and environment in its own AWS account, grouped into OUs with SCPs"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r4-23",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.5",
+  "question": "IAM Access Analyzer reports a finding that an S3 bucket is shared with an external account. The sharing is intended for a partner. What should the team do?",
+  "explanation": "Archiving marks an intended finding as reviewed without deleting it, and an archive rule automatically archives future findings that match the partner. Deleting the bucket, disabling the analyzer or removing all policies are unnecessary.",
+  "options": [
+   "Archive it, or add an archive rule for the partner",
+   "Delete the bucket and create it again to remove the finding",
+   "Disable the access analyzer in the account for the bucket's Region",
+   "Remove all bucket policies from every bucket in the account"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r5-08",
+  "domain": "Data Protection",
+  "skill": "5.2.1",
+  "question": "A regulation requires two independent layers of server-side encryption for objects in S3. Which option meets this?",
+  "explanation": "DSSE-KMS applies two independent layers of AES-256 encryption. SSE-S3, SSE-KMS and SSE-C apply one layer.",
+  "options": [
+   "SSE-KMS with Bucket Keys",
+   "SSE-S3",
+   "DSSE-KMS",
+   "SSE-C"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r6-07",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.1.4",
+  "question": "Why do organizations use a delegated administrator for security services rather than the management account?",
+  "explanation": "Delegation limits use of the highly privileged management account. Billing does not depend on it, services can run in the management account, and delegated administrators are member accounts that are subject to SCPs.",
+  "options": [
+   "Because security services cannot be enabled in the management account",
+   "To keep daily security work out of the management account",
+   "Because delegated administrators can bypass all SCPs",
+   "Because delegated administrator accounts are free of charge, while the management account is billed"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r3-04",
+  "domain": "Infrastructure Security",
+  "skill": "3.1.4",
+  "question": "AWS WAF logs must be streamed to a third-party analytics platform in near real time. Which logging destination supports delivery to many third-party HTTP endpoints?",
+  "explanation": "AWS WAF can send logs to CloudWatch Logs, S3 or Data Firehose, and Firehose can deliver to many third-party HTTP endpoints. SQS, EBS and ElastiCache are not WAF logging destinations.",
+  "options": [
+   "Amazon EBS gp3 volume",
+   "Amazon ElastiCache",
+   "Amazon Data Firehose",
+   "Amazon SQS standard queue"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r5-07",
+  "domain": "Data Protection",
+  "skill": "5.1.3",
+  "question": "Which statement about traffic between supported Nitro-based EC2 instances is correct?",
+  "explanation": "Supported Nitro instance types automatically encrypt in-transit traffic between them within a VPC or peered VPCs, with no certificates to manage. It does not cover all internet traffic and is not limited to cross-Region traffic.",
+  "options": [
+   "All EC2 traffic is encrypted automatically by Nitro, including traffic to the internet",
+   "Nitro encryption works only for traffic between instances in different Regions",
+   "Nitro encryption requires a certificate from ACM on each instance",
+   "Supported types encrypt traffic between them automatically within a VPC"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-d4-23",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.1",
+  "question": "A role's trust policy allows the principal \"arn:aws:iam::111122223333:root\". What does this mean?",
+  "explanation": "Specifying the account root in a trust policy delegates to the account: its administrators decide with IAM policies which principals can assume the role. It does not mean only the root user, and it does not open the role to everyone.",
+  "options": [
+   "Principals in that account that IAM policies there allow to assume it",
+   "No one can assume the role until a resource policy is added",
+   "Every AWS account in the world can assume the role, as long as the caller signs the request",
+   "Only the root user of account 111122223333 can assume the role"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r1-13",
+  "domain": "Detection",
+  "skill": "1.2.3",
+  "question": "A security team must keep AWS WAF logs for 400 days at low cost but must also be able to query recent logs interactively. Which destination meets both needs?",
+  "explanation": "Firehose to S3 is low-cost storage that can be kept for 400 days or more with Lifecycle rules, and Athena queries it on demand. CloudWatch Logs can keep the data, but ingestion and storage cost more at high WAF volumes. SQS keeps messages for at most 14 days. WAF traffic logs are not CloudTrail events.",
+  "options": [
+   "An Amazon SQS queue with the maximum retention period",
+   "Amazon CloudWatch Logs with a 400-day retention period and no other storage",
+   "AWS CloudTrail Lake",
+   "Amazon Data Firehose delivering to Amazon S3, queried with Athena"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-d3-35",
+  "domain": "Infrastructure Security",
+  "skill": "3.2.7",
+  "question": "A retrieval-augmented generation (RAG) application sometimes gives answers that are not supported by the retrieved documents. Which Bedrock Guardrails feature helps detect this?",
+  "explanation": "Contextual grounding checks compare a response with the source and the query, and can flag or block answers that are ungrounded or irrelevant. Word filters, denied topics and prompt attack filters address other risks.",
+  "options": [
+   "Contextual grounding checks",
+   "Prompt attack filters",
+   "Word filters with a custom list",
+   "Denied topics for off-topic questions"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r6-11",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.2.2",
+  "question": "Developers often misspell tag keys, for example costcenter and CostCentre. What can detect and prevent this across accounts?",
+  "explanation": "Tag policies define allowed tag keys with capitalization and values, and report or enforce compliance. Resource groups use existing tags. KMS key policies and lifecycle rules do not standardize tags.",
+  "options": [
+   "Tag policies that define each key exactly",
+   "A KMS key policy that requires the tags on every request",
+   "S3 Lifecycle rules filtered by tags",
+   "Resource groups created by each developer for their own resources"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r6-17",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.3.2",
+  "question": "An auditor needs AWS's SOC 2 report and ISO 27001 certificate for the company's compliance file. Where can they be downloaded?",
+  "explanation": "AWS Artifact provides on-demand access to AWS compliance reports and certifications, and to agreements. Audit Manager collects evidence from the customer's own environment. Config and Security Hub evaluate customer resources.",
+  "options": [
+   "AWS Audit Manager",
+   "AWS Security Hub CSPM",
+   "AWS Config",
+   "AWS Artifact"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r2-11",
+  "domain": "Incident Response",
+  "skill": "2.1.4",
+  "question": "An incident response workflow has several steps: isolate an instance, take snapshots, wait for them to complete, tag the resources and notify the team. Some steps can fail and must be retried. Which service is best suited to orchestrate these steps?",
+  "explanation": "Step Functions coordinates multi-step workflows with branching, waits, retries and error handling, and calls Lambda functions or AWS APIs directly. SQS is a queue, not an orchestrator. CloudFormation provisions infrastructure. SNS only sends notifications.",
+  "options": [
+   "Amazon SQS",
+   "AWS CloudFormation",
+   "Amazon Simple Notification Service",
+   "AWS Step Functions"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r6-15",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.2.4",
+  "question": "A shared Service Catalog portfolio is imported by another account. The central team updates a product. What happens?",
+  "explanation": "Shared portfolios are references that stay in sync with the original, and recipients cannot change products or constraints in them. No re-import is needed.",
+  "options": [
+   "The importing account sees the update",
+   "The importing account must import the portfolio again to see the new version",
+   "Updates are never propagated to shared portfolios",
+   "The importing account can edit the product in the shared portfolio"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r5-23",
+  "domain": "Data Protection",
+  "skill": "5.3.4",
+  "question": "A company plans a new design that needs sensitive data in SNS messages to be redacted. Which approach does AWS recommend now that SNS message data protection is closed to new customers?",
+  "explanation": "AWS recommends a Lambda function with Bedrock Guardrails for new customers. SNS message data protection is not available to new customers. CloudWatch Logs policies apply to log groups. Dead-letter queues do not redact data.",
+  "options": [
+   "An SQS dead-letter queue that removes sensitive fields automatically",
+   "SNS message data protection, enabled by AWS Support on request",
+   "A Lambda function that redacts with Bedrock Guardrails",
+   "A CloudWatch Logs data protection policy attached directly to the SNS topic"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r6-09",
+  "domain": "Security Foundations and Governance",
+  "skill": "6.1.5",
+  "question": "Which task still requires the root user credentials of an account?",
+  "explanation": "Some tasks, such as reopening a closed account or changing a standalone account's email and password, still need root credentials. Creating roles, instances and buckets can be done by IAM principals.",
+  "options": [
+   "Creating an IAM role for an application",
+   "Creating an S3 bucket with versioning",
+   "Reopening a closed standalone account",
+   "Launching an EC2 instance from an AMI"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r3-01",
+  "domain": "Infrastructure Security",
+  "skill": "3.1.1",
+  "question": "A company serves static files from an S3 bucket to users worldwide. It wants DDoS resilience at the edge and to keep the bucket private. Which design meets these goals with the least effort?",
+  "explanation": "CloudFront spreads traffic across edge locations, includes Shield Standard protection, and OAC keeps the bucket private. A public bucket with Transfer Acceleration exposes the bucket. NLBs cannot target S3 buckets this way. Public replicas in every Region are costly and still public.",
+  "options": [
+   "Replicate the bucket to every Region and use Route 53 latency routing to the public bucket endpoints",
+   "Serve the files through CloudFront with origin access control, which also brings Shield Standard protection at the edge",
+   "Make the bucket public and enable S3 Transfer Acceleration so that requests use the AWS edge network",
+   "Put the bucket behind a Network Load Balancer with security groups that allow all IP addresses"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r5-11",
+  "domain": "Data Protection",
+  "skill": "5.2.2",
+  "question": "An auditor asks for proof that CloudTrail log files were not changed or deleted after delivery. What should be enabled and used?",
+  "explanation": "Integrity validation creates signed digest files with SHA-256 hashes, and the AWS CLI validates logs against them. Access logs record requests but do not prove integrity. Insights detects unusual API activity. Lifecycle rules change storage class.",
+  "options": [
+   "CloudTrail log file integrity validation",
+   "An S3 Lifecycle rule that moves logs to Glacier",
+   "S3 server access logging enabled on the CloudTrail log bucket",
+   "CloudTrail Insights on the organization trail"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-d4-30",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.2",
+  "question": "A policy should allow users to add only the tags Project and Environment to resources, and no other tag keys. Which condition key restricts this?",
+  "explanation": "aws:TagKeys lists the tag keys in the request, and ForAllValues ensures every key is in the allowed list. PrincipalTag describes the caller. ResourceTag with Null checks for an existing tag. CalledVia relates to service chains.",
+  "options": [
+   "aws:CalledVia with ForAnyValue:StringEquals",
+   "aws:ResourceTag with Null set to true",
+   "aws:TagKeys with ForAllValues:StringEquals",
+   "aws:PrincipalTag with StringEquals"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-d1-33",
+  "domain": "Detection",
+  "skill": "1.3.1",
+  "question": "A Lambda function runs successfully, but no log group or log streams appear in CloudWatch Logs. What is the most likely cause?",
+  "explanation": "Lambda writes logs with its execution role, and the permissions in AWSLambdaBasicExecutionRole are required. Concurrency settings do not affect logging. Functions outside a VPC can still reach CloudWatch Logs. CloudTrail data events record Invoke calls and are unrelated to function logs.",
+  "options": [
+   "The execution role is missing CloudWatch Logs permissions such as logs:PutLogEvents",
+   "CloudTrail data events for Lambda are not enabled for the function",
+   "The function has no reserved concurrency configured, so its logs are throttled",
+   "The function is not attached to a VPC with a CloudWatch Logs endpoint"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r1-03",
+  "domain": "Detection",
+  "skill": "1.1.2",
+  "question": "A security team wants to be alerted when an AWS service issue affects resources in its accounts, for example a scheduled retirement of an EC2 host that runs a security appliance. What is the most direct way to receive these events?",
+  "explanation": "AWS Health publishes account-specific events, including scheduled maintenance and retirements, to EventBridge. These are not API calls, so CloudTrail will not show them. GuardDuty reports threats, not hardware events. A Config rule would detect only the result, after the instance has stopped.",
+  "options": [
+   "Create an AWS Config rule that checks the EC2 instance state",
+   "Create an EventBridge rule that matches AWS Health events and targets an SNS topic",
+   "Enable GuardDuty and filter for findings about hardware issues",
+   "Create a CloudTrail trail and an alarm that searches it for EC2 host retirement API calls"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r2-01",
+  "domain": "Incident Response",
+  "skill": "2.1.1",
+  "question": "A company is writing its incident response playbooks. For a new design, which AWS service should NOT be chosen as the incident management tool, because AWS no longer accepts new customers for it?",
+  "explanation": "AWS stopped accepting new customers for Incident Manager on November 7, 2025; existing customers can keep using it, but a new design should use other tools. OpsCenter, Automation and EventBridge are all available and commonly form the backbone of an AWS incident response process.",
+  "options": [
+   "AWS Systems Manager Incident Manager",
+   "Amazon EventBridge for routing security findings to responders",
+   "AWS Systems Manager OpsCenter for operational work items",
+   "AWS Systems Manager Automation for runbooks"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r3-08",
+  "domain": "Infrastructure Security",
+  "skill": "3.2.2",
+  "question": "A Lambda function must write objects to an S3 bucket. Where should this permission be defined?",
+  "explanation": "The execution role is the identity that the function assumes when it runs, so its policies grant access to other services. The function's resource-based policy controls who can invoke the function. CORS is for browsers. Access keys in environment variables are long-term credentials and should be avoided.",
+  "options": [
+   "In the function's resource-based policy",
+   "In the bucket's CORS configuration",
+   "In the function's execution role",
+   "In an environment variable of the function that holds an access key"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r1-15",
+  "domain": "Detection",
+  "skill": "1.2.4",
+  "question": "A security team wants a summary of findings that groups failed controls by account and resource type across the organization. Where should they build it?",
+  "explanation": "Insights in Security Hub CSPM are saved groupings of findings, for example by account, resource type or control, and they cover all members in the administrator account. Inspector dashboards show vulnerability findings in one place, not control failures. Health and Event history do not hold control results.",
+  "options": [
+   "The AWS Health Dashboard organizational view",
+   "CloudTrail Event history in the management account",
+   "Amazon Inspector dashboards opened separately in each member account",
+   "Security Hub CSPM custom insights in the administrator account"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r3-14",
+  "domain": "Infrastructure Security",
+  "skill": "3.3.1",
+  "question": "A web server's security group allows inbound TCP 443 from 0.0.0.0/0. The subnet's custom network ACL allows inbound 443 and outbound 443 only. Clients cannot complete connections. What is missing?",
+  "explanation": "Network ACLs are stateless, so the responses to clients, which go to ephemeral ports, need an outbound rule. Security groups are stateful and allow return traffic automatically. Clients reach a public web server through the internet gateway, not a NAT gateway.",
+  "options": [
+   "An outbound security group rule for TCP 1024-65535 to the clients",
+   "A route to a NAT gateway for the return traffic of the clients",
+   "An outbound network ACL rule for TCP 1024-65535 to the clients",
+   "An inbound security group rule for TCP 1024-65535 from the clients"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-d2-15",
+  "domain": "Incident Response",
+  "skill": "2.2.1",
+  "question": "Forensic evidence must be retained until a legal case is closed, but the end date is not known. Which S3 feature fits this requirement?",
+  "explanation": "A legal hold has no expiry and stays until someone with s3:PutObjectLegalHold removes it, which fits an unknown end date. A 99-year compliance retention cannot be shortened later. Lifecycle and replication do not prevent deletion.",
+  "options": [
+   "An Object Lock retention period of 99 years in compliance mode",
+   "An S3 Lifecycle rule that transitions the objects to Glacier Deep Archive",
+   "An Object Lock legal hold on the objects",
+   "S3 Replication to a second bucket in another Region"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r4-06",
+  "domain": "Identity and Access Management",
+  "skill": "4.1.3",
+  "question": "A security engineer wants to find out why users fail to sign in to the AWS Management Console. Where can failed console sign-in attempts be found?",
+  "explanation": "CloudTrail records ConsoleLogin events, including failed attempts with an error message. The console has no VPC in the customer account. S3 access logs and Config items do not record sign-ins.",
+  "options": [
+   "In CloudTrail ConsoleLogin events",
+   "In VPC Flow Logs for the subnet of the console sign-in endpoint",
+   "In AWS Config configuration items for each IAM user",
+   "In S3 server access logs of the account's bucket"
+  ],
+  "correct": [
+   0
+  ]
+ },
+ {
+  "id": "scs-r4-07",
+  "domain": "Identity and Access Management",
+  "skill": "4.1.3",
+  "question": "An application using a Cognito user pool receives an error when calling an API with an access token that was issued two days ago. Other requests with new tokens work. What is the most likely cause?",
+  "explanation": "Access tokens have a limited lifetime, and apps use refresh tokens to get new ones. Tokens are reused until expiry, user pools are not recreated with the same ID, and passwords should never be sent in each request.",
+  "options": [
+   "Access tokens are valid only for a single request and then become invalid",
+   "The API requires the user's password in each request header instead of tokens",
+   "The user pool was deleted and recreated with the same pool ID, so the earlier token is now invalid",
+   "The access token expired, so the app must use its refresh token"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r5-02",
+  "domain": "Data Protection",
+  "skill": "5.1.2",
+  "question": "EC2 instances in a private subnet with no internet access must read objects from S3 in the same Region at no extra data processing charge. What should be added?",
+  "explanation": "Gateway endpoints for S3 have no charge and work through route-table entries. Interface endpoints cost extra. NAT gateways and internet gateways add charges or internet exposure.",
+  "options": [
+   "A NAT gateway in a public subnet with a route from the private subnet to it",
+   "An S3 gateway VPC endpoint with a route in the subnet's route table",
+   "An internet gateway attached to the VPC and a route from the private subnet",
+   "An S3 interface VPC endpoint with private DNS enabled in every Availability Zone"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-d2-28",
+  "domain": "Incident Response",
+  "skill": "2.2.3",
+  "question": "GuardDuty Malware Protection for EC2 found malware on an instance. Which statement about the evidence is correct?",
+  "explanation": "Snapshot retention applies only when malware is detected and a finding is generated. GuardDuty-initiated scans run at most once every 24 hours per resource. On-demand scans can run on any instance, even without a finding.",
+  "options": [
+   "GuardDuty keeps snapshots of every scanned volume for 90 days, even when no malware is found",
+   "GuardDuty-initiated scans can run on the same instance every 10 minutes to track the malware",
+   "Volume snapshots are kept only when malware is found and a finding is generated",
+   "On-demand scans can only run on instances that already have a GuardDuty finding"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r1-12",
+  "domain": "Detection",
+  "skill": "1.2.2",
+  "question": "The CloudWatch agent configuration must be identical on 2,000 EC2 instances and must be changed centrally. Where should the configuration be stored?",
+  "explanation": "The agent can load its configuration from a Parameter Store parameter, and Systems Manager can push the change to the whole fleet. User data runs only at launch. Manual downloads do not scale. CloudFormation outputs are not read by the agent.",
+  "options": [
+   "In an S3 bucket from which each instance owner downloads the file manually after launch",
+   "In the user data of each launch template, copied by hand into every new template version",
+   "In a CloudFormation output value",
+   "In Systems Manager Parameter Store, loaded with the AmazonCloudWatch-ManageAgent document"
+  ],
+  "correct": [
+   3
+  ]
+ },
+ {
+  "id": "scs-r4-20",
+  "domain": "Identity and Access Management",
+  "skill": "4.2.4",
+  "question": "An access denied error message says that no identity-based policy allows the action. What does this indicate?",
+  "explanation": "This message means the action was not allowed by any identity policy (an implicit deny). Explicit denies in SCPs, resource policies or session policies are reported differently, often naming the policy type.",
+  "options": [
+   "The resource policy explicitly denies the action",
+   "No identity policy allows the action (an implicit deny)",
+   "An SCP in the organization explicitly denies the action for the account",
+   "The session policy explicitly denies the action"
+  ],
+  "correct": [
+   1
+  ]
+ },
+ {
+  "id": "scs-r5-20",
+  "domain": "Data Protection",
+  "skill": "5.3.3",
+  "question": "Which statement correctly compares KMS keys with AWS-generated key material and keys with imported key material?",
+  "explanation": "Automatic rotation requires AWS_KMS origin keys. Both kinds of key work with integrated services and use the same algorithms. Only imported material can be given an expiration date.",
+  "options": [
+   "Only keys with imported material can be used with AWS services such as S3 and EBS",
+   "Keys with imported material have stronger encryption than AWS-generated keys",
+   "Only keys with AWS-generated material support automatic rotation",
+   "Keys with AWS-generated material can expire automatically on a set date"
+  ],
+  "correct": [
+   2
+  ]
+ },
+ {
+  "id": "scs-r3-07",
+  "domain": "Infrastructure Security",
+  "skill": "3.2.2",
+  "question": "An application on EC2 needs to read from one S3 bucket. What is the recommended way to give it credentials?",
+  "explanation": "An instance profile delivers temporary role credentials through the instance metadata service, rotated automatically. Long-term keys in files or user data can leak, and root keys should never be used. Making the bucket public exposes the data to everyone.",
+  "options": [
+   "Allow public read access to the bucket so that the instance needs no credentials at all",
+   "Attach an instance profile with a role that allows s3:GetObject on that bucket",
+   "Create an IAM user and store its access keys in a file on the instance's root volume",
+   "Store the root user's access keys in the instance user data with a reminder to rotate them"
+  ],
+  "correct": [
+   1
+  ]
+ }
+]
